@@ -1,0 +1,51 @@
+cluster_id,cluster_name,num_careers
+1,Artificial Intelligence,10
+2,Software Development,10
+3,Data Science,10
+4,Cybersecurity,10
+5,Cloud Computing,10
+6,FinTech,10
+7,HealthTech,10
+8,EdTech,10
+9,Renewable Energy,10
+10,Space Technology,10
+11,Web3 & Blockchain,10
+12,Creative Media,10
+13,Digital Marketing,10
+14,Product Management,10
+15,Business & Consulting,10
+16,Finance & Banking,10
+17,Healthcare,10
+18,Legal,10
+19,Government & Policy,10
+20,Robotics,10
+21,Telecommunications,10
+22,Manufacturing,10
+23,Automotive,10
+24,Real Estate,10
+25,Agriculture & AgriTech,10
+26,Media & Journalism,10
+27,Sports & Fitness,10
+28,E-Commerce,10
+29,Human Resources,10
+30,Gaming,10
+31,Hospitality & Tourism,10
+32,Fashion & Retail,10
+33,Insurance,10
+34,Logistics & Supply Chain,10
+35,Environmental Science,10
+36,Pharma & Biotech,10
+37,Architecture & Construction,10
+38,Research & Academia,10
+39,Aviation,10
+40,NGO & Social Impact,10
+41,Wellness & Mental Health,10
+42,Content & Writing,10
+43,Astronomy & Physics,10
+44,Maritime,10
+45,Defense & Security,10
+46,Shared Services,10
+47,Food & Beverage,10
+48,Music & Entertainment,10
+49,Coaching & Training,10
+50,Quantum Computing,10

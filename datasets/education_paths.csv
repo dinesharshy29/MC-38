@@ -1,0 +1,501 @@
+career_id,career_name,degree_required,top_certifications,recommended_courses,estimated_learning_months
+1,AI Engineer,Bachelor,CISSP;Product Management Cert,Great Learning;Stanford Online,11
+2,ML Engineer,PhD,Cybersecurity Cert;CISSP,Upgrad Program;LinkedIn Learning,5
+3,NLP Scientist,Bachelor,Full Stack Cert;IELTS,Simplilearn;LinkedIn Learning,23
+4,Computer Vision Engineer,Master/PhD,Scrum Master;PMP,BITS Pilani Online;Simplilearn,9
+5,AI Research Scientist,Diploma,Data Science Cert;Full Stack Cert,MIT OCW;Udemy Web Dev,4
+6,Deep Learning Engineer,Bachelor/Master,PMP;CFA,NPTEL DS;Coursera ML,21
+7,MLOps Engineer,Professional Degree,CISSP;CFA,edX AI;IIT Online,20
+8,AI Ethics Consultant,Bachelor/Master,Azure;Scrum Master,edX AI;Coursera ML,12
+9,Robotics AI Developer,Professional Degree,Product Management Cert;Google Cloud,Simplilearn;LinkedIn Learning,14
+10,Conversational AI Designer,Diploma,Scrum Master;Data Science Cert,Upgrad Program;MIT OCW,8
+11,Software Engineer,Master,AI/ML Cert;AWS Certified,Simplilearn;Unacademy,6
+12,Full Stack Developer,Bachelor,Scrum Master;Full Stack Cert,Great Learning;BITS Pilani Online,17
+13,Frontend Developer,Diploma,AWS Certified;CFA,Upgrad Program;Great Learning,9
+14,Backend Developer,Diploma,Full Stack Cert;CFA,Stanford Online;MIT OCW,15
+15,Mobile App Developer,Bachelor/Master,Product Management Cert;CISSP,edX AI;IIT Online,9
+16,DevOps Engineer,Diploma,AI/ML Cert;Six Sigma,LinkedIn Learning;Khan Academy,21
+17,Site Reliability Engineer,Diploma,IELTS;Cybersecurity Cert,Upgrad Program;Stanford Online,22
+18,Software Architect,Master/PhD,Azure;Cybersecurity Cert,LinkedIn Learning;Stanford Online,21
+19,QA Engineer,Master,AI/ML Cert;Six Sigma,LinkedIn Learning;MIT OCW,15
+20,Embedded Systems Developer,PhD,AI/ML Cert;CFA,Upgrad Program;IIT Online,18
+21,Data Scientist,Professional Degree,Azure;IELTS,Stanford Online;Great Learning,6
+22,Data Analyst,Professional Degree,PMP;IELTS,Upgrad Program;Stanford Online,24
+23,Business Intelligence Analyst,Master,Cybersecurity Cert;CISSP,NPTEL DS;MIT OCW,9
+24,Data Engineer,Professional Degree,Scrum Master;Product Management Cert,MIT OCW;Great Learning,6
+25,Statistician,PhD,PMP;Google Cloud,Unacademy;IIT Online,5
+26,Quantitative Analyst,Professional Degree,Cybersecurity Cert;CISSP,BITS Pilani Online;Stanford Online,6
+27,Analytics Manager,Diploma,Product Management Cert;Six Sigma,Upgrad Program;Unacademy,6
+28,Research Data Scientist,Diploma,AWS Certified;Digital Marketing Cert,MIT OCW;Khan Academy,11
+29,Decision Scientist,Bachelor,CISSP;Scrum Master,Udemy Web Dev;LinkedIn Learning,24
+30,Data Visualization Specialist,Bachelor/Master,Scrum Master;Product Management Cert,Udemy Web Dev;NPTEL DS,16
+31,Cybersecurity Analyst,Master/PhD,Digital Marketing Cert;AWS Certified,Great Learning;BITS Pilani Online,5
+32,Penetration Tester,Master,Cybersecurity Cert;CISSP,MIT OCW;Stanford Online,4
+33,Security Architect,Diploma,CISSP;Cybersecurity Cert,Stanford Online;edX AI,22
+34,SOC Analyst,Bachelor/Master,CFA;Six Sigma,BITS Pilani Online;edX AI,16
+35,Incident Response Specialist,Bachelor,Google Cloud;Product Management Cert,IIT Online;Stanford Online,20
+36,Cryptographer,Bachelor,Cybersecurity Cert;Azure,Udemy Web Dev;Khan Academy,17
+37,Security Consultant,Bachelor/Master,CISSP;Six Sigma,Coursera ML;Khan Academy,14
+38,Threat Intelligence Analyst,Diploma,Digital Marketing Cert;CFA,Khan Academy;IIT Online,9
+39,Cloud Security Engineer,Master/PhD,Azure;CISSP,MIT OCW;Udemy Web Dev,17
+40,Digital Forensics Analyst,Master/PhD,Google Cloud;AWS Certified,MIT OCW;Simplilearn,21
+41,Cloud Engineer,Bachelor,PMP;Cybersecurity Cert,edX AI;IIT Online,19
+42,Cloud Architect,Diploma,Cybersecurity Cert;Azure,NPTEL DS;Stanford Online,19
+43,Cloud Solutions Consultant,Bachelor/Master,AI/ML Cert;Digital Marketing Cert,Simplilearn;Upgrad Program,7
+44,AWS Specialist,Master,AI/ML Cert;Full Stack Cert,IIT Online;Great Learning,18
+45,Azure Administrator,Professional Degree,Six Sigma;Data Science Cert,NPTEL DS;Simplilearn,12
+46,GCP Engineer,Professional Degree,Cybersecurity Cert;CFA,Stanford Online;MIT OCW,9
+47,Cloud DevOps Engineer,Bachelor,Scrum Master;AI/ML Cert,BITS Pilani Online;IIT Online,20
+48,Cloud Migration Specialist,Master/PhD,AWS Certified;Scrum Master,Great Learning;Khan Academy,5
+49,Serverless Developer,Professional Degree,PMP;AI/ML Cert,Simplilearn;Udemy Web Dev,4
+50,Cloud Cost Analyst,Master,CISSP;Data Science Cert,MIT OCW;Upgrad Program,19
+51,FinTech Developer,Professional Degree,Full Stack Cert;AWS Certified,NPTEL DS;Unacademy,6
+52,Blockchain Developer,Professional Degree,IELTS;Data Science Cert,MIT OCW;Great Learning,11
+53,Quantitative Trader,PhD,IELTS;Scrum Master,Coursera ML;Unacademy,19
+54,Risk Analyst,Master/PhD,Full Stack Cert;Product Management Cert,Khan Academy;Stanford Online,18
+55,Payment Systems Engineer,Diploma,Azure;Data Science Cert,Stanford Online;MIT OCW,15
+56,RegTech Specialist,Bachelor/Master,Azure;CFA,LinkedIn Learning;Unacademy,18
+57,InsurTech Developer,Master/PhD,Cybersecurity Cert;IELTS,Coursera ML;Khan Academy,17
+58,DeFi Developer,PhD,IELTS;AI/ML Cert,BITS Pilani Online;Unacademy,21
+59,Financial Data Analyst,Diploma,Six Sigma;PMP,Simplilearn;Upgrad Program,23
+60,Algorithmic Trading Engineer,Diploma,Google Cloud;PMP,LinkedIn Learning;Udemy Web Dev,8
+61,Health Informatics Specialist,Master/PhD,CFA;Cybersecurity Cert,BITS Pilani Online;Great Learning,20
+62,Biomedical Engineer,Master,PMP;Azure,Khan Academy;Great Learning,10
+63,Clinical Data Analyst,PhD,Google Cloud;Data Science Cert,Simplilearn;IIT Online,3
+64,Telemedicine Developer,Professional Degree,AI/ML Cert;Cybersecurity Cert,Udemy Web Dev;Unacademy,13
+65,Health AI Researcher,Master/PhD,Cybersecurity Cert;AI/ML Cert,Coursera ML;MIT OCW,12
+66,Medical Device Engineer,Diploma,CFA;Google Cloud,LinkedIn Learning;Udemy Web Dev,19
+67,Genomics Data Scientist,PhD,CFA;IELTS,Udemy Web Dev;LinkedIn Learning,21
+68,Digital Health Product Manager,Professional Degree,Google Cloud;Six Sigma,Unacademy;LinkedIn Learning,12
+69,Pharmaceutical Data Scientist,Master/PhD,Azure;Data Science Cert,Unacademy;Upgrad Program,5
+70,Healthcare UX Designer,Bachelor/Master,AWS Certified;Data Science Cert,LinkedIn Learning;Unacademy,8
+71,EdTech Developer,Diploma,Scrum Master;Azure,Great Learning;NPTEL DS,8
+72,Instructional Designer,Master/PhD,Google Cloud;PMP,MIT OCW;NPTEL DS,11
+73,Learning Experience Designer,Bachelor,AI/ML Cert;Azure,Simplilearn;Udemy Web Dev,19
+74,Curriculum Technologist,Bachelor,Full Stack Cert;Six Sigma,edX AI;Great Learning,5
+75,Education Data Analyst,Bachelor/Master,CISSP;Digital Marketing Cert,Stanford Online;IIT Online,3
+76,E-Learning Developer,PhD,Six Sigma;Data Science Cert,LinkedIn Learning;Udemy Web Dev,23
+77,Gamification Specialist,Bachelor,Azure;Full Stack Cert,NPTEL DS;Simplilearn,9
+78,LMS Administrator,PhD,Digital Marketing Cert;Full Stack Cert,MIT OCW;Khan Academy,15
+79,Educational AI Developer,Bachelor/Master,Full Stack Cert;Product Management Cert,NPTEL DS;Coursera ML,10
+80,Assessment Designer,PhD,Azure;Digital Marketing Cert,Simplilearn;Coursera ML,10
+81,Solar Energy Engineer,Bachelor/Master,CFA;Full Stack Cert,Upgrad Program;Unacademy,15
+82,Wind Energy Engineer,PhD,Google Cloud;Product Management Cert,MIT OCW;Upgrad Program,19
+83,Energy Data Analyst,Professional Degree,Data Science Cert;AWS Certified,MIT OCW;Khan Academy,10
+84,Sustainability Consultant,Bachelor/Master,AWS Certified;Data Science Cert,Udemy Web Dev;MIT OCW,3
+85,Green Building Designer,Bachelor/Master,Google Cloud;Full Stack Cert,Unacademy;Stanford Online,24
+86,Energy Storage Engineer,Bachelor/Master,Product Management Cert;Scrum Master,Khan Academy;IIT Online,16
+87,Carbon Credit Analyst,Master/PhD,Data Science Cert;AI/ML Cert,NPTEL DS;IIT Online,14
+88,Clean Energy Policy Analyst,Master/PhD,Full Stack Cert;IELTS,BITS Pilani Online;NPTEL DS,23
+89,Smart Grid Engineer,PhD,Cybersecurity Cert;Scrum Master,Coursera ML;MIT OCW,24
+90,Environmental Engineer,Master/PhD,AI/ML Cert;CFA,MIT OCW;Great Learning,24
+91,Aerospace Engineer,Master/PhD,Google Cloud;Digital Marketing Cert,Unacademy;MIT OCW,20
+92,Satellite Systems Engineer,Master,Azure;Digital Marketing Cert,Unacademy;LinkedIn Learning,3
+93,Space Mission Analyst,Diploma,Full Stack Cert;Cybersecurity Cert,Udemy Web Dev;Upgrad Program,11
+94,Rocket Propulsion Engineer,Diploma,Google Cloud;Digital Marketing Cert,Unacademy;NPTEL DS,11
+95,Space Data Scientist,PhD,AWS Certified;Digital Marketing Cert,Stanford Online;Upgrad Program,20
+96,Orbital Mechanics Engineer,Bachelor,Digital Marketing Cert;CISSP,Simplilearn;Great Learning,16
+97,Space Policy Analyst,Master,Azure;Six Sigma,BITS Pilani Online;Unacademy,5
+98,Astrobiology Researcher,Master,Digital Marketing Cert;Azure,Upgrad Program;MIT OCW,15
+99,Launch Operations Engineer,Bachelor/Master,PMP;AWS Certified,edX AI;Stanford Online,21
+100,Space Communication Engineer,Master/PhD,IELTS;Product Management Cert,BITS Pilani Online;MIT OCW,16
+101,Blockchain Developer,Master,IELTS;AWS Certified,Upgrad Program;MIT OCW,9
+102,Smart Contract Engineer,Master/PhD,Product Management Cert;Azure,IIT Online;Stanford Online,16
+103,Web3 Frontend Developer,PhD,CISSP;Full Stack Cert,Unacademy;LinkedIn Learning,10
+104,Tokenomics Designer,Master/PhD,CFA;Google Cloud,Upgrad Program;MIT OCW,13
+105,DAO Specialist,PhD,AWS Certified;IELTS,Great Learning;Upgrad Program,24
+106,NFT Platform Developer,Master/PhD,Cybersecurity Cert;AWS Certified,edX AI;Upgrad Program,18
+107,Crypto Security Analyst,Master,Six Sigma;Data Science Cert,edX AI;Unacademy,23
+108,Protocol Engineer,Bachelor,Digital Marketing Cert;Azure,Udemy Web Dev;MIT OCW,15
+109,Consensus Algorithm Researcher,PhD,Six Sigma;IELTS,Coursera ML;Khan Academy,18
+110,Web3 Product Manager,Bachelor,IELTS;AWS Certified,edX AI;Udemy Web Dev,12
+111,UI/UX Designer,Bachelor/Master,AI/ML Cert;AWS Certified,Khan Academy;BITS Pilani Online,19
+112,Graphic Designer,PhD,Cybersecurity Cert;CISSP,Simplilearn;IIT Online,9
+113,Motion Graphics Artist,Bachelor,CFA;CISSP,Upgrad Program;MIT OCW,13
+114,3D Artist,Master,Product Management Cert;CFA,Udemy Web Dev;NPTEL DS,19
+115,Video Game Designer,Professional Degree,CFA;Digital Marketing Cert,Coursera ML;BITS Pilani Online,7
+116,Animation Director,Diploma,Product Management Cert;Cybersecurity Cert,NPTEL DS;Khan Academy,23
+117,Creative Director,Bachelor/Master,Digital Marketing Cert;PMP,BITS Pilani Online;Stanford Online,19
+118,Brand Strategist,Bachelor/Master,PMP;AI/ML Cert,BITS Pilani Online;NPTEL DS,9
+119,Visual Effects Artist,Bachelor/Master,CISSP;Six Sigma,Upgrad Program;Khan Academy,8
+120,Sound Designer,Master,Full Stack Cert;Azure,Great Learning;Udemy Web Dev,20
+121,Digital Marketing Manager,Bachelor/Master,Scrum Master;PMP,Khan Academy;MIT OCW,9
+122,SEO Specialist,Master,Scrum Master;CFA,Stanford Online;Coursera ML,19
+123,Content Strategist,Bachelor/Master,CFA;Full Stack Cert,Khan Academy;Simplilearn,17
+124,Social Media Manager,Master,Scrum Master;Azure,edX AI;MIT OCW,12
+125,Growth Hacker,Professional Degree,Full Stack Cert;Azure,Stanford Online;Unacademy,18
+126,PPC Specialist,Diploma,Full Stack Cert;Data Science Cert,IIT Online;Unacademy,4
+127,Email Marketing Manager,Professional Degree,Full Stack Cert;PMP,Great Learning;IIT Online,12
+128,Influencer Marketing Manager,Professional Degree,Data Science Cert;PMP,Great Learning;NPTEL DS,9
+129,Marketing Analytics Lead,Master/PhD,AI/ML Cert;Cybersecurity Cert,MIT OCW;Simplilearn,20
+130,Conversion Rate Optimizer,Bachelor/Master,Six Sigma;Scrum Master,Stanford Online;Upgrad Program,10
+131,Product Manager,Master/PhD,Cybersecurity Cert;AWS Certified,Simplilearn;edX AI,24
+132,Technical Product Manager,Master,Azure;PMP,BITS Pilani Online;Upgrad Program,14
+133,Growth Product Manager,PhD,Google Cloud;Digital Marketing Cert,IIT Online;Khan Academy,5
+134,Platform Product Manager,Bachelor,Azure;Digital Marketing Cert,Coursera ML;MIT OCW,12
+135,AI Product Manager,Master/PhD,Cybersecurity Cert;Product Management Cert,Udemy Web Dev;Coursera ML,8
+136,Product Analyst,Bachelor/Master,Google Cloud;IELTS,Udemy Web Dev;MIT OCW,17
+137,Product Design Lead,Diploma,Google Cloud;Azure,BITS Pilani Online;Simplilearn,16
+138,Chief Product Officer,Diploma,Data Science Cert;PMP,edX AI;BITS Pilani Online,4
+139,Product Operations Manager,PhD,AI/ML Cert;Data Science Cert,edX AI;Coursera ML,8
+140,Product Marketing Manager,Master,Cybersecurity Cert;Product Management Cert,MIT OCW;Stanford Online,15
+141,Management Consultant,PhD,Data Science Cert;Product Management Cert,IIT Online;Unacademy,8
+142,Strategy Analyst,Diploma,Six Sigma;Azure,Upgrad Program;Great Learning,7
+143,Business Analyst,Diploma,Six Sigma;AI/ML Cert,Simplilearn;BITS Pilani Online,4
+144,Operations Manager,PhD,IELTS;Digital Marketing Cert,Simplilearn;NPTEL DS,24
+145,Business Development Manager,Master,IELTS;Product Management Cert,Udemy Web Dev;IIT Online,20
+146,Change Management Consultant,Diploma,Data Science Cert;Cybersecurity Cert,Great Learning;IIT Online,21
+147,Process Improvement Analyst,Bachelor,Six Sigma;IELTS,edX AI;BITS Pilani Online,12
+148,Corporate Strategist,PhD,Product Management Cert;Six Sigma,MIT OCW;Unacademy,5
+149,Mergers & Acquisitions Analyst,PhD,PMP;Azure,Unacademy;Upgrad Program,12
+150,Organizational Development Specialist,Professional Degree,Product Management Cert;CFA,edX AI;Stanford Online,4
+151,Investment Banker,Bachelor/Master,AI/ML Cert;IELTS,Khan Academy;Simplilearn,6
+152,Financial Analyst,Professional Degree,AWS Certified;Google Cloud,LinkedIn Learning;MIT OCW,3
+153,Portfolio Manager,Bachelor,Google Cloud;Azure,Unacademy;Great Learning,15
+154,Credit Analyst,Master,CISSP;PMP,Great Learning;NPTEL DS,22
+155,Equity Research Analyst,Master,Cybersecurity Cert;Six Sigma,NPTEL DS;LinkedIn Learning,24
+156,Treasury Manager,Master,CISSP;AWS Certified,Coursera ML;Stanford Online,4
+157,Wealth Manager,Master,Google Cloud;Cybersecurity Cert,IIT Online;Udemy Web Dev,24
+158,Compliance Officer,Master,Digital Marketing Cert;IELTS,IIT Online;MIT OCW,20
+159,Actuarial Analyst,Master/PhD,Data Science Cert;AWS Certified,NPTEL DS;edX AI,11
+160,Tax Consultant,Diploma,PMP;Azure,Udemy Web Dev;edX AI,9
+161,Doctor (MBBS),Master,Product Management Cert;Azure,IIT Online;MIT OCW,13
+162,Surgeon,Professional Degree,Six Sigma;Full Stack Cert,Unacademy;Khan Academy,7
+163,Dentist,Master,AI/ML Cert;Six Sigma,Upgrad Program;edX AI,16
+164,Pharmacist,Diploma,CFA;Scrum Master,MIT OCW;Great Learning,7
+165,Clinical Psychologist,Bachelor/Master,Google Cloud;Six Sigma,Coursera ML;IIT Online,14
+166,Physiotherapist,Bachelor,Six Sigma;Full Stack Cert,MIT OCW;LinkedIn Learning,22
+167,Radiologist,Professional Degree,Six Sigma;Full Stack Cert,Upgrad Program;IIT Online,11
+168,Pathologist,Master/PhD,Digital Marketing Cert;Google Cloud,Simplilearn;BITS Pilani Online,3
+169,Pediatrician,Master/PhD,Azure;AWS Certified,NPTEL DS;Udemy Web Dev,3
+170,Dermatologist,Diploma,Full Stack Cert;Product Management Cert,Unacademy;IIT Online,10
+171,Corporate Lawyer,Master,Cybersecurity Cert;Scrum Master,IIT Online;LinkedIn Learning,10
+172,Intellectual Property Lawyer,Professional Degree,AI/ML Cert;Six Sigma,Simplilearn;BITS Pilani Online,18
+173,Cyber Law Specialist,Professional Degree,Scrum Master;AWS Certified,Upgrad Program;Simplilearn,4
+174,Litigation Lawyer,PhD,CISSP;Cybersecurity Cert,MIT OCW;edX AI,3
+175,Legal Analyst,PhD,PMP;Product Management Cert,Simplilearn;Great Learning,17
+176,Compliance Attorney,Master,IELTS;Azure,Udemy Web Dev;Great Learning,12
+177,Patent Attorney,Bachelor/Master,Full Stack Cert;Six Sigma,Khan Academy;LinkedIn Learning,23
+178,Tax Lawyer,Master/PhD,CISSP;Scrum Master,LinkedIn Learning;Udemy Web Dev,6
+179,Criminal Defense Lawyer,Diploma,Six Sigma;AWS Certified,Upgrad Program;MIT OCW,10
+180,Legal Tech Developer,Master,CFA;Google Cloud,Upgrad Program;Khan Academy,6
+181,Policy Analyst,Professional Degree,CISSP;Scrum Master,edX AI;Simplilearn,3
+182,Public Administration Officer,Diploma,AI/ML Cert;Google Cloud,edX AI;LinkedIn Learning,21
+183,Urban Planner,Master,Data Science Cert;Full Stack Cert,Udemy Web Dev;Coursera ML,18
+184,Diplomat,Bachelor/Master,AWS Certified;CFA,Unacademy;Upgrad Program,15
+185,Intelligence Analyst,Professional Degree,CFA;Digital Marketing Cert,BITS Pilani Online;Simplilearn,7
+186,Government Data Scientist,Master/PhD,Azure;Product Management Cert,Coursera ML;Great Learning,3
+187,Public Health Administrator,Bachelor,PMP;IELTS,Upgrad Program;Khan Academy,14
+188,Defense Analyst,Professional Degree,Scrum Master;PMP,LinkedIn Learning;Upgrad Program,15
+189,Civil Services Officer,Bachelor,Data Science Cert;CISSP,LinkedIn Learning;Unacademy,24
+190,Regulatory Affairs Specialist,Bachelor/Master,Six Sigma;Product Management Cert,BITS Pilani Online;Coursera ML,14
+191,Robotics Engineer,Master,Full Stack Cert;Scrum Master,LinkedIn Learning;NPTEL DS,10
+192,Automation Engineer,Diploma,Data Science Cert;Six Sigma,Great Learning;Khan Academy,12
+193,Control Systems Engineer,PhD,CISSP;AI/ML Cert,Upgrad Program;NPTEL DS,15
+194,Mechatronics Engineer,Diploma,AI/ML Cert;CFA,IIT Online;Coursera ML,22
+195,Industrial Robot Programmer,Master,CISSP;AWS Certified,Upgrad Program;NPTEL DS,17
+196,Robot Perception Engineer,Professional Degree,Digital Marketing Cert;Google Cloud,Coursera ML;edX AI,14
+197,Swarm Robotics Researcher,Bachelor/Master,Azure;PMP,edX AI;Udemy Web Dev,8
+198,Human-Robot Interaction Designer,PhD,CFA;Scrum Master,BITS Pilani Online;Stanford Online,18
+199,Drone Systems Engineer,Master,AI/ML Cert;Data Science Cert,Coursera ML;Khan Academy,24
+200,Robotic Process Automation Developer,Professional Degree,Cybersecurity Cert;AI/ML Cert,Upgrad Program;BITS Pilani Online,16
+201,Telecom Engineer,Master,IELTS;Cybersecurity Cert,Coursera ML;Upgrad Program,22
+202,Network Architect,PhD,PMP;AWS Certified,MIT OCW;Great Learning,3
+203,5G Specialist,Bachelor/Master,Full Stack Cert;Scrum Master,Simplilearn;LinkedIn Learning,10
+204,RF Engineer,Professional Degree,Product Management Cert;Scrum Master,Upgrad Program;Great Learning,14
+205,Fiber Optics Engineer,Bachelor/Master,CFA;Product Management Cert,MIT OCW;edX AI,3
+206,VoIP Engineer,Bachelor/Master,Six Sigma;Azure,Coursera ML;Udemy Web Dev,19
+207,Telecom Project Manager,Master,Azure;Google Cloud,Great Learning;Udemy Web Dev,20
+208,Network Security Analyst,Professional Degree,Azure;Digital Marketing Cert,IIT Online;Khan Academy,13
+209,Wireless Systems Designer,Bachelor,Scrum Master;Product Management Cert,edX AI;Great Learning,16
+210,Spectrum Management Analyst,PhD,CISSP;Cybersecurity Cert,Upgrad Program;edX AI,14
+211,Manufacturing Engineer,Diploma,Digital Marketing Cert;AWS Certified,Udemy Web Dev;Khan Academy,12
+212,Quality Control Manager,Master/PhD,CISSP;Data Science Cert,NPTEL DS;BITS Pilani Online,6
+213,Supply Chain Analyst,Master,Google Cloud;Six Sigma,MIT OCW;IIT Online,8
+214,Lean Manufacturing Specialist,Bachelor,Digital Marketing Cert;Azure,Khan Academy;BITS Pilani Online,8
+215,CNC Programmer,PhD,CFA;CISSP,LinkedIn Learning;Great Learning,16
+216,Industrial Designer,Bachelor/Master,PMP;AI/ML Cert,IIT Online;Udemy Web Dev,5
+217,Production Planner,Bachelor,Google Cloud;Azure,IIT Online;Simplilearn,19
+218,Plant Manager,Master/PhD,CISSP;AWS Certified,MIT OCW;Coursera ML,14
+219,Packaging Engineer,Professional Degree,Google Cloud;Scrum Master,NPTEL DS;IIT Online,23
+220,Process Engineer,Diploma,Google Cloud;AWS Certified,Unacademy;Coursera ML,6
+221,Automotive Engineer,Master,Scrum Master;Azure,MIT OCW;Unacademy,12
+222,EV Battery Engineer,Professional Degree,Scrum Master;Google Cloud,Stanford Online;Khan Academy,16
+223,Autonomous Vehicle Developer,Bachelor/Master,Azure;CISSP,edX AI;Udemy Web Dev,10
+224,Vehicle Dynamics Engineer,Master,AWS Certified;PMP,Upgrad Program;edX AI,20
+225,Automotive Software Developer,Professional Degree,AWS Certified;CISSP,Udemy Web Dev;LinkedIn Learning,3
+226,Powertrain Engineer,Bachelor/Master,CISSP;CFA,Great Learning;Stanford Online,16
+227,Connected Car Developer,Diploma,Scrum Master;Full Stack Cert,Unacademy;Stanford Online,24
+228,Automotive UX Designer,Bachelor/Master,PMP;Scrum Master,Great Learning;Udemy Web Dev,13
+229,EV Charging Infrastructure Engineer,Master,Full Stack Cert;CFA,edX AI;Coursera ML,5
+230,Vehicle Safety Engineer,PhD,AI/ML Cert;PMP,Upgrad Program;Khan Academy,20
+231,Real Estate Analyst,Diploma,Google Cloud;Six Sigma,Khan Academy;Simplilearn,22
+232,Property Manager,Professional Degree,PMP;IELTS,Upgrad Program;NPTEL DS,22
+233,Real Estate Developer,Bachelor/Master,Data Science Cert;PMP,LinkedIn Learning;NPTEL DS,20
+234,PropTech Developer,PhD,Data Science Cert;Digital Marketing Cert,MIT OCW;Stanford Online,4
+235,Urban Development Consultant,Diploma,Google Cloud;Digital Marketing Cert,Simplilearn;Unacademy,21
+236,Real Estate Investment Analyst,Master/PhD,Full Stack Cert;PMP,BITS Pilani Online;Udemy Web Dev,15
+237,Construction Project Manager,Bachelor/Master,IELTS;Cybersecurity Cert,Great Learning;IIT Online,22
+238,Interior Designer,Diploma,Data Science Cert;Six Sigma,MIT OCW;Udemy Web Dev,19
+239,Landscape Architect,Bachelor/Master,Full Stack Cert;CISSP,Upgrad Program;IIT Online,22
+240,Building Information Modeler,Diploma,Digital Marketing Cert;CFA,BITS Pilani Online;Stanford Online,18
+241,Agricultural Scientist,Bachelor,Azure;CISSP,IIT Online;edX AI,3
+242,AgriTech Developer,Master/PhD,Product Management Cert;Full Stack Cert,Unacademy;Stanford Online,18
+243,Precision Farming Specialist,Master,Full Stack Cert;Data Science Cert,edX AI;IIT Online,24
+244,Agricultural Data Analyst,Master,CFA;Azure,Stanford Online;Upgrad Program,24
+245,Food Technologist,Diploma,Data Science Cert;AWS Certified,IIT Online;Simplilearn,19
+246,Soil Scientist,PhD,AWS Certified;Product Management Cert,BITS Pilani Online;IIT Online,15
+247,Agri-Business Manager,Master,Full Stack Cert;Data Science Cert,Stanford Online;IIT Online,4
+248,Drone Agriculture Specialist,Bachelor/Master,AWS Certified;Full Stack Cert,Unacademy;Khan Academy,8
+249,Hydroponics Engineer,PhD,Cybersecurity Cert;Full Stack Cert,NPTEL DS;Udemy Web Dev,21
+250,Agricultural Economist,Bachelor/Master,AI/ML Cert;CISSP,Udemy Web Dev;edX AI,12
+251,Journalist,Master/PhD,CISSP;Scrum Master,IIT Online;LinkedIn Learning,10
+252,News Producer,Diploma,Azure;CFA,Coursera ML;Great Learning,14
+253,Investigative Reporter,Bachelor/Master,PMP;AI/ML Cert,IIT Online;MIT OCW,17
+254,Documentary Filmmaker,Professional Degree,Six Sigma;Scrum Master,Stanford Online;Khan Academy,21
+255,Podcast Producer,Professional Degree,Six Sigma;Azure,LinkedIn Learning;Simplilearn,11
+256,Media Analyst,PhD,AWS Certified;CISSP,Stanford Online;Simplilearn,14
+257,Video Journalist,Diploma,IELTS;Full Stack Cert,IIT Online;Great Learning,11
+258,Photojournalist,PhD,Full Stack Cert;Azure,IIT Online;Coursera ML,8
+259,News Editor,PhD,Azure;AWS Certified,Stanford Online;Unacademy,14
+260,Media Relations Specialist,Master,Data Science Cert;CFA,edX AI;Udemy Web Dev,9
+261,Sports Analyst,Professional Degree,Data Science Cert;Cybersecurity Cert,Udemy Web Dev;Khan Academy,13
+262,Sports Data Scientist,Bachelor,Product Management Cert;PMP,LinkedIn Learning;MIT OCW,18
+263,Fitness Technology Developer,Master,Scrum Master;PMP,Stanford Online;edX AI,20
+264,Sports Marketing Manager,Diploma,AI/ML Cert;Google Cloud,Unacademy;Simplilearn,15
+265,Athletic Trainer,Diploma,Six Sigma;PMP,Stanford Online;Coursera ML,15
+266,Esports Manager,Bachelor,Full Stack Cert;Google Cloud,Upgrad Program;Khan Academy,5
+267,Sports Psychologist,Master,Scrum Master;Azure,edX AI;IIT Online,5
+268,Sports Medicine Doctor,Master/PhD,Cybersecurity Cert;AI/ML Cert,Unacademy;Stanford Online,24
+269,Performance Analyst,Master,AI/ML Cert;Cybersecurity Cert,LinkedIn Learning;MIT OCW,6
+270,Sports Event Manager,Master/PhD,Digital Marketing Cert;Data Science Cert,IIT Online;Unacademy,8
+271,E-Commerce Manager,Diploma,Digital Marketing Cert;PMP,Khan Academy;BITS Pilani Online,16
+272,Marketplace Developer,Master/PhD,CFA;Azure,Stanford Online;Great Learning,16
+273,Supply Chain Optimizer,Master,Six Sigma;Azure,IIT Online;Stanford Online,13
+274,Pricing Analyst,Master,AI/ML Cert;IELTS,NPTEL DS;Stanford Online,7
+275,E-Commerce Data Analyst,Master,Scrum Master;Cybersecurity Cert,Great Learning;LinkedIn Learning,24
+276,Fulfillment Operations Manager,Professional Degree,IELTS;Product Management Cert,Udemy Web Dev;IIT Online,5
+277,Last-Mile Delivery Specialist,PhD,Google Cloud;Product Management Cert,IIT Online;Unacademy,14
+278,Catalog Manager,Bachelor,Digital Marketing Cert;AI/ML Cert,MIT OCW;Simplilearn,6
+279,Customer Experience Manager,PhD,Cybersecurity Cert;Scrum Master,MIT OCW;edX AI,11
+280,Retail Technology Developer,Master/PhD,CFA;Cybersecurity Cert,Great Learning;IIT Online,24
+281,HR Manager,Bachelor,Cybersecurity Cert;Six Sigma,LinkedIn Learning;IIT Online,8
+282,Talent Acquisition Specialist,Master/PhD,CISSP;Azure,LinkedIn Learning;Udemy Web Dev,3
+283,HR Analytics Manager,Professional Degree,Scrum Master;Cybersecurity Cert,Udemy Web Dev;Unacademy,7
+284,Compensation & Benefits Analyst,Bachelor,CFA;Azure,Khan Academy;Simplilearn,7
+285,Learning & Development Manager,Bachelor/Master,Full Stack Cert;Data Science Cert,Coursera ML;Khan Academy,19
+286,Employee Experience Designer,Master/PhD,Google Cloud;IELTS,Simplilearn;Coursera ML,13
+287,HR Tech Developer,Master/PhD,Six Sigma;Google Cloud,Simplilearn;edX AI,18
+288,Diversity & Inclusion Manager,Professional Degree,Azure;CFA,Great Learning;Khan Academy,14
+289,Organizational Psychologist,Bachelor/Master,Scrum Master;AI/ML Cert,Khan Academy;IIT Online,10
+290,HR Business Partner,Diploma,Six Sigma;PMP,IIT Online;Great Learning,13
+291,Game Developer,Master,CISSP;Google Cloud,edX AI;MIT OCW,21
+292,Game Designer,Master/PhD,PMP;Full Stack Cert,Simplilearn;Great Learning,3
+293,Game Producer,Master,Cybersecurity Cert;Scrum Master,Upgrad Program;Udemy Web Dev,14
+294,Technical Artist,Diploma,PMP;CFA,Upgrad Program;MIT OCW,14
+295,Gameplay Programmer,Master,PMP;Azure,NPTEL DS;BITS Pilani Online,7
+296,Level Designer,Bachelor/Master,Six Sigma;Product Management Cert,Great Learning;NPTEL DS,23
+297,Game QA Tester,PhD,Azure;Product Management Cert,MIT OCW;NPTEL DS,3
+298,Game Narrative Designer,Master/PhD,Azure;Full Stack Cert,IIT Online;edX AI,10
+299,Game Economy Designer,Bachelor,Data Science Cert;Six Sigma,Upgrad Program;Stanford Online,8
+300,Esports Commentator,Professional Degree,Digital Marketing Cert;Google Cloud,Stanford Online;Simplilearn,23
+301,Hotel Manager,Bachelor/Master,Six Sigma;AI/ML Cert,MIT OCW;LinkedIn Learning,8
+302,Tourism Data Analyst,Bachelor/Master,AI/ML Cert;Google Cloud,NPTEL DS;Udemy Web Dev,5
+303,Revenue Manager,Master,Product Management Cert;Six Sigma,Upgrad Program;BITS Pilani Online,20
+304,Hospitality Technology Manager,Professional Degree,Scrum Master;Google Cloud,edX AI;Coursera ML,20
+305,Travel Product Manager,Master/PhD,Product Management Cert;Azure,Coursera ML;MIT OCW,18
+306,Destination Marketing Manager,PhD,Scrum Master;CFA,Coursera ML;Simplilearn,21
+307,Airline Operations Analyst,Professional Degree,CISSP;PMP,Great Learning;edX AI,10
+308,Cruise Operations Manager,PhD,Full Stack Cert;Digital Marketing Cert,Khan Academy;Stanford Online,20
+309,Food & Beverage Director,Professional Degree,AWS Certified;Azure,edX AI;Stanford Online,10
+310,Resort Planner,Master,CFA;Google Cloud,Simplilearn;Udemy Web Dev,15
+311,Fashion Designer,Diploma,Data Science Cert;AI/ML Cert,IIT Online;Coursera ML,17
+312,Retail Data Analyst,Master,Data Science Cert;Six Sigma,Stanford Online;LinkedIn Learning,14
+313,Fashion Technology Developer,Bachelor/Master,Product Management Cert;AI/ML Cert,MIT OCW;Simplilearn,22
+314,Visual Merchandiser,Master,Cybersecurity Cert;Six Sigma,Great Learning;Stanford Online,22
+315,Textile Engineer,Professional Degree,Azure;Scrum Master,IIT Online;Upgrad Program,18
+316,Fashion Marketing Manager,Master,CISSP;Azure,Coursera ML;MIT OCW,10
+317,Retail Operations Manager,Master/PhD,PMP;Google Cloud,edX AI;Great Learning,5
+318,E-Commerce Fashion Manager,Master/PhD,Digital Marketing Cert;AI/ML Cert,edX AI;IIT Online,12
+319,Sustainable Fashion Consultant,Bachelor,AI/ML Cert;Data Science Cert,Udemy Web Dev;Great Learning,21
+320,Apparel Supply Chain Manager,Bachelor/Master,PMP;Google Cloud,Coursera ML;Upgrad Program,18
+321,Insurance Analyst,Master,AWS Certified;Six Sigma,Great Learning;Upgrad Program,10
+322,Underwriter,Master/PhD,PMP;Full Stack Cert,MIT OCW;Coursera ML,13
+323,Claims Manager,Professional Degree,Cybersecurity Cert;CISSP,Udemy Web Dev;LinkedIn Learning,17
+324,Insurance Technology Developer,Master/PhD,Google Cloud;Scrum Master,Great Learning;Simplilearn,5
+325,Risk Assessment Specialist,Bachelor,Google Cloud;AWS Certified,NPTEL DS;Stanford Online,4
+326,Insurance Product Manager,Bachelor,Product Management Cert;AI/ML Cert,MIT OCW;NPTEL DS,21
+327,Actuarial Consultant,Bachelor/Master,PMP;Data Science Cert,NPTEL DS;Upgrad Program,14
+328,Insurance Fraud Investigator,Professional Degree,Data Science Cert;Google Cloud,Simplilearn;LinkedIn Learning,12
+329,Reinsurance Analyst,PhD,Azure;Product Management Cert,MIT OCW;Simplilearn,18
+330,Insurance Data Scientist,Master,AI/ML Cert;Product Management Cert,Simplilearn;Great Learning,20
+331,Logistics Manager,Bachelor,AI/ML Cert;Digital Marketing Cert,LinkedIn Learning;Great Learning,15
+332,Supply Chain Data Analyst,Master,PMP;Digital Marketing Cert,Upgrad Program;Udemy Web Dev,3
+333,Warehouse Automation Engineer,Bachelor/Master,PMP;CISSP,Unacademy;MIT OCW,21
+334,Fleet Manager,PhD,Azure;Data Science Cert,NPTEL DS;IIT Online,24
+335,Freight Analyst,Bachelor,Azure;Product Management Cert,BITS Pilani Online;edX AI,5
+336,Procurement Specialist,Master,CFA;Scrum Master,LinkedIn Learning;IIT Online,23
+337,Demand Planning Analyst,Master,Full Stack Cert;Cybersecurity Cert,edX AI;Simplilearn,12
+338,Logistics Technology Developer,PhD,Six Sigma;Scrum Master,Upgrad Program;Great Learning,6
+339,Cold Chain Specialist,Bachelor,AI/ML Cert;Digital Marketing Cert,LinkedIn Learning;Simplilearn,18
+340,Import/Export Manager,Diploma,Product Management Cert;AI/ML Cert,MIT OCW;Upgrad Program,8
+341,Environmental Scientist,Diploma,AI/ML Cert;IELTS,Coursera ML;LinkedIn Learning,5
+342,Climate Data Analyst,Bachelor/Master,Product Management Cert;Azure,Simplilearn;LinkedIn Learning,19
+343,Conservation Biologist,Professional Degree,AI/ML Cert;Product Management Cert,Khan Academy;Upgrad Program,11
+344,Waste Management Specialist,Diploma,Full Stack Cert;Google Cloud,LinkedIn Learning;Great Learning,4
+345,Water Resources Engineer,Diploma,Scrum Master;Cybersecurity Cert,BITS Pilani Online;Coursera ML,24
+346,Environmental Impact Assessor,PhD,Six Sigma;Google Cloud,Udemy Web Dev;MIT OCW,17
+347,Pollution Control Engineer,PhD,Google Cloud;PMP,edX AI;Stanford Online,18
+348,Ecology Researcher,Master,Azure;AWS Certified,edX AI;LinkedIn Learning,14
+349,Carbon Footprint Analyst,Diploma,IELTS;CFA,LinkedIn Learning;MIT OCW,15
+350,Sustainability Manager,PhD,Scrum Master;Azure,Unacademy;IIT Online,17
+351,Biotech Researcher,Diploma,Digital Marketing Cert;Full Stack Cert,NPTEL DS;Upgrad Program,4
+352,Pharmaceutical Scientist,Master,Product Management Cert;IELTS,Upgrad Program;Coursera ML,19
+353,Clinical Research Associate,Master/PhD,AI/ML Cert;IELTS,MIT OCW;Udemy Web Dev,5
+354,Drug Safety Specialist,Professional Degree,CISSP;AWS Certified,Great Learning;Upgrad Program,16
+355,Bioinformatics Analyst,Professional Degree,AI/ML Cert;Cybersecurity Cert,Great Learning;Udemy Web Dev,22
+356,Bioprocess Engineer,Diploma,Digital Marketing Cert;PMP,Stanford Online;Simplilearn,5
+357,Regulatory Affairs Specialist,Master/PhD,Full Stack Cert;Digital Marketing Cert,Khan Academy;Udemy Web Dev,23
+358,Medical Science Liaison,Diploma,Digital Marketing Cert;Google Cloud,MIT OCW;NPTEL DS,7
+359,Vaccine Developer,Diploma,CFA;AWS Certified,Upgrad Program;IIT Online,8
+360,Pharmacovigilance Analyst,Bachelor/Master,AI/ML Cert;Scrum Master,Coursera ML;Udemy Web Dev,21
+361,Architect,Bachelor,AI/ML Cert;Google Cloud,Udemy Web Dev;Stanford Online,7
+362,Structural Engineer,PhD,Google Cloud;IELTS,Stanford Online;NPTEL DS,21
+363,Construction Manager,PhD,CISSP;AWS Certified,BITS Pilani Online;edX AI,24
+364,BIM Specialist,PhD,Full Stack Cert;Google Cloud,Unacademy;Stanford Online,6
+365,Green Building Consultant,PhD,Azure;Digital Marketing Cert,IIT Online;Udemy Web Dev,16
+366,Quantity Surveyor,Professional Degree,Cybersecurity Cert;CFA,LinkedIn Learning;edX AI,5
+367,Site Engineer,Professional Degree,CFA;Product Management Cert,edX AI;Simplilearn,21
+368,Urban Designer,Master/PhD,Scrum Master;AI/ML Cert,Simplilearn;NPTEL DS,19
+369,Heritage Conservation Architect,Master,Scrum Master;CFA,Upgrad Program;Simplilearn,11
+370,Fire Safety Engineer,Bachelor,Six Sigma;IELTS,IIT Online;Khan Academy,6
+371,Professor,Master,AI/ML Cert;Six Sigma,LinkedIn Learning;Khan Academy,12
+372,Research Scientist,Master/PhD,CISSP;Full Stack Cert,Upgrad Program;Udemy Web Dev,5
+373,Postdoctoral Fellow,PhD,CFA;CISSP,Great Learning;Coursera ML,16
+374,Lab Manager,Bachelor/Master,Full Stack Cert;AWS Certified,Khan Academy;IIT Online,11
+375,Academic Administrator,Professional Degree,Scrum Master;Digital Marketing Cert,Khan Academy;Coursera ML,20
+376,Research Grant Writer,Bachelor/Master,Cybersecurity Cert;IELTS,Upgrad Program;Stanford Online,15
+377,Science Communicator,Professional Degree,CISSP;Product Management Cert,Unacademy;Coursera ML,4
+378,Academic Editor,Master,Product Management Cert;Six Sigma,Upgrad Program;Coursera ML,8
+379,Research Methodology Consultant,Bachelor,CISSP;Scrum Master,Udemy Web Dev;NPTEL DS,9
+380,University Librarian,Bachelor,PMP;CFA,BITS Pilani Online;Upgrad Program,8
+381,Pilot,Professional Degree,PMP;Data Science Cert,Great Learning;Unacademy,24
+382,Air Traffic Controller,Master,IELTS;CFA,MIT OCW;edX AI,12
+383,Aviation Safety Inspector,Master,Six Sigma;AI/ML Cert,Unacademy;edX AI,7
+384,Aircraft Maintenance Engineer,Master,Azure;Data Science Cert,NPTEL DS;MIT OCW,7
+385,Airline Operations Manager,Bachelor/Master,IELTS;CFA,Upgrad Program;BITS Pilani Online,13
+386,Aviation Data Analyst,PhD,AI/ML Cert;Product Management Cert,BITS Pilani Online;Udemy Web Dev,10
+387,Flight Dispatcher,Professional Degree,IELTS;Six Sigma,LinkedIn Learning;Unacademy,8
+388,Aviation Meteorologist,Professional Degree,AWS Certified;IELTS,NPTEL DS;MIT OCW,23
+389,Airport Planner,Bachelor,Full Stack Cert;Product Management Cert,MIT OCW;Coursera ML,23
+390,Avionics Engineer,Bachelor,AI/ML Cert;Google Cloud,Upgrad Program;Coursera ML,20
+391,Social Impact Analyst,Professional Degree,CFA;Full Stack Cert,Upgrad Program;Udemy Web Dev,18
+392,NGO Program Manager,Master/PhD,Azure;Full Stack Cert,Coursera ML;Simplilearn,24
+393,Fundraising Manager,Bachelor,CISSP;Product Management Cert,Unacademy;edX AI,9
+394,Community Development Officer,Diploma,Google Cloud;Digital Marketing Cert,Simplilearn;Khan Academy,24
+395,Impact Measurement Specialist,PhD,Scrum Master;Data Science Cert,BITS Pilani Online;edX AI,13
+396,Grant Writer,PhD,Azure;Six Sigma,Coursera ML;Upgrad Program,6
+397,Social Entrepreneur,Master,Data Science Cert;Cybersecurity Cert,Great Learning;Unacademy,12
+398,CSR Manager,Diploma,Product Management Cert;AI/ML Cert,Udemy Web Dev;Great Learning,4
+399,Development Economist,Diploma,Product Management Cert;Cybersecurity Cert,IIT Online;LinkedIn Learning,16
+400,Humanitarian Aid Worker,Diploma,CFA;Digital Marketing Cert,Stanford Online;BITS Pilani Online,4
+401,Clinical Therapist,Bachelor,Digital Marketing Cert;Google Cloud,Stanford Online;IIT Online,3
+402,Wellness Coach,Master,IELTS;AWS Certified,Unacademy;Udemy Web Dev,20
+403,Mental Health App Developer,Master/PhD,Six Sigma;AI/ML Cert,Simplilearn;Upgrad Program,21
+404,Mindfulness Instructor,Bachelor/Master,Full Stack Cert;Digital Marketing Cert,Upgrad Program;Coursera ML,11
+405,Art Therapist,Bachelor/Master,Full Stack Cert;Cybersecurity Cert,Khan Academy;NPTEL DS,14
+406,Addiction Counselor,Bachelor,Product Management Cert;Google Cloud,IIT Online;Simplilearn,18
+407,Psychiatric Social Worker,Professional Degree,CISSP;Digital Marketing Cert,LinkedIn Learning;Great Learning,24
+408,Behavioral Health Analyst,PhD,IELTS;Digital Marketing Cert,LinkedIn Learning;edX AI,4
+409,Occupational Therapist,Master,Scrum Master;Data Science Cert,Great Learning;Stanford Online,22
+410,Speech Language Pathologist,Bachelor,Digital Marketing Cert;IELTS,Upgrad Program;IIT Online,18
+411,Content Writer,Master,Google Cloud;Data Science Cert,BITS Pilani Online;Khan Academy,10
+412,Technical Writer,Bachelor/Master,Azure;Product Management Cert,Udemy Web Dev;IIT Online,14
+413,Copywriter,Bachelor/Master,CFA;Data Science Cert,Great Learning;LinkedIn Learning,11
+414,UX Writer,PhD,AWS Certified;Cybersecurity Cert,Udemy Web Dev;Khan Academy,22
+415,Scriptwriter,Master/PhD,AWS Certified;Full Stack Cert,BITS Pilani Online;MIT OCW,22
+416,Ghostwriter,Bachelor/Master,AWS Certified;CISSP,Unacademy;LinkedIn Learning,13
+417,Blog Strategist,PhD,CFA;IELTS,edX AI;Upgrad Program,20
+418,Editorial Manager,Master/PhD,Google Cloud;IELTS,Unacademy;Coursera ML,21
+419,Grant Proposal Writer,Master,Google Cloud;Product Management Cert,BITS Pilani Online;Great Learning,24
+420,Localization Specialist,Professional Degree,AI/ML Cert;Six Sigma,NPTEL DS;Udemy Web Dev,7
+421,Astrophysicist,Diploma,Full Stack Cert;IELTS,Stanford Online;Simplilearn,12
+422,Particle Physicist,Professional Degree,PMP;Cybersecurity Cert,Simplilearn;Khan Academy,14
+423,Cosmologist,Master,CISSP;Scrum Master,edX AI;NPTEL DS,21
+424,Optical Engineer,Master,Azure;Full Stack Cert,IIT Online;Great Learning,21
+425,Plasma Physicist,Diploma,AWS Certified;Scrum Master,LinkedIn Learning;MIT OCW,22
+426,Observatory Technician,Bachelor,Digital Marketing Cert;Full Stack Cert,Coursera ML;MIT OCW,3
+427,Quantum Computing Researcher,Bachelor/Master,CFA;Google Cloud,IIT Online;BITS Pilani Online,11
+428,Physics Lab Manager,Bachelor/Master,Product Management Cert;Digital Marketing Cert,Unacademy;edX AI,5
+429,Theoretical Physicist,Professional Degree,Digital Marketing Cert;Six Sigma,Khan Academy;Coursera ML,24
+430,Geophysicist,PhD,Product Management Cert;AWS Certified,MIT OCW;Udemy Web Dev,19
+431,Marine Engineer,PhD,Six Sigma;CISSP,Unacademy;edX AI,6
+432,Naval Architect,Master,CFA;PMP,Unacademy;Khan Academy,20
+433,Port Operations Manager,Master,Scrum Master;PMP,MIT OCW;LinkedIn Learning,22
+434,Maritime Lawyer,Bachelor,Full Stack Cert;Product Management Cert,Khan Academy;Udemy Web Dev,24
+435,Oceanographer,Bachelor,Scrum Master;Digital Marketing Cert,Khan Academy;Unacademy,11
+436,Ship Inspector,Professional Degree,Product Management Cert;Six Sigma,edX AI;Udemy Web Dev,10
+437,Marine Biologist,Master,Full Stack Cert;Google Cloud,Udemy Web Dev;Great Learning,20
+438,Fishing Industry Analyst,Master/PhD,Product Management Cert;Azure,Unacademy;IIT Online,20
+439,Maritime Security Specialist,Master,Data Science Cert;Azure,Stanford Online;Khan Academy,23
+440,Harbor Master,Bachelor,Google Cloud;Azure,Upgrad Program;Udemy Web Dev,14
+441,Defense Analyst,PhD,Scrum Master;AWS Certified,Upgrad Program;edX AI,22
+442,Weapons Systems Engineer,Professional Degree,AWS Certified;CISSP,Great Learning;LinkedIn Learning,21
+443,Military Intelligence Analyst,Master/PhD,PMP;Cybersecurity Cert,Khan Academy;Upgrad Program,22
+444,Cybersecurity Defense Specialist,Bachelor,AI/ML Cert;Cybersecurity Cert,Stanford Online;MIT OCW,13
+445,Defense Project Manager,Professional Degree,CISSP;AI/ML Cert,NPTEL DS;IIT Online,9
+446,Ballistics Engineer,PhD,Scrum Master;Data Science Cert,Upgrad Program;NPTEL DS,12
+447,Surveillance Systems Engineer,Professional Degree,Cybersecurity Cert;IELTS,Stanford Online;LinkedIn Learning,6
+448,Defense Data Scientist,Professional Degree,AI/ML Cert;Product Management Cert,IIT Online;Great Learning,15
+449,Military Logistics Manager,Professional Degree,CFA;Azure,LinkedIn Learning;Upgrad Program,9
+450,Counter-Terrorism Analyst,Diploma,Product Management Cert;IELTS,Stanford Online;LinkedIn Learning,16
+451,BPO Operations Manager,Bachelor,Cybersecurity Cert;Six Sigma,Stanford Online;Unacademy,14
+452,KPO Analyst,Bachelor,Full Stack Cert;Product Management Cert,LinkedIn Learning;MIT OCW,20
+453,Customer Support Lead,Master,PMP;Six Sigma,Stanford Online;Simplilearn,5
+454,Process Automation Lead,PhD,Azure;Six Sigma,Upgrad Program;Khan Academy,11
+455,Shared Services Director,Bachelor,Data Science Cert;CISSP,Udemy Web Dev;Stanford Online,13
+456,Quality Assurance Manager,Master/PhD,Full Stack Cert;Product Management Cert,Simplilearn;Upgrad Program,9
+457,Service Delivery Manager,PhD,Google Cloud;Product Management Cert,edX AI;Simplilearn,5
+458,Transition Manager,Master/PhD,AI/ML Cert;Azure,NPTEL DS;LinkedIn Learning,24
+459,Business Process Analyst,Bachelor/Master,AWS Certified;PMP,Upgrad Program;Unacademy,16
+460,Workforce Management Analyst,Bachelor,Full Stack Cert;PMP,Unacademy;BITS Pilani Online,22
+461,Food Scientist,PhD,IELTS;Six Sigma,Great Learning;Khan Academy,3
+462,Chef/Culinary Director,PhD,Scrum Master;Cybersecurity Cert,edX AI;Stanford Online,14
+463,Food Safety Inspector,Bachelor,CFA;Scrum Master,LinkedIn Learning;Udemy Web Dev,19
+464,Nutritionist,Bachelor,AWS Certified;IELTS,BITS Pilani Online;Stanford Online,20
+465,Brewery Engineer,Professional Degree,CFA;Google Cloud,BITS Pilani Online;LinkedIn Learning,21
+466,Food Product Developer,PhD,Google Cloud;CISSP,Great Learning;Stanford Online,22
+467,Restaurant Technology Manager,Bachelor/Master,Data Science Cert;Azure,Udemy Web Dev;Unacademy,18
+468,Flavor Chemist,Master/PhD,Six Sigma;PMP,Simplilearn;Great Learning,23
+469,Food Supply Chain Manager,Diploma,AWS Certified;CFA,Unacademy;BITS Pilani Online,16
+470,Dietitian,PhD,Digital Marketing Cert;Full Stack Cert,Stanford Online;Simplilearn,3
+471,Music Producer,Professional Degree,AI/ML Cert;Google Cloud,Unacademy;Stanford Online,4
+472,Sound Engineer,Master/PhD,Digital Marketing Cert;PMP,Stanford Online;IIT Online,20
+473,Entertainment Manager,Master,Azure;Data Science Cert,Unacademy;Great Learning,14
+474,Music Data Analyst,Diploma,Google Cloud;CISSP,MIT OCW;LinkedIn Learning,17
+475,Concert Promoter,Bachelor/Master,CISSP;Data Science Cert,NPTEL DS;Great Learning,20
+476,Music Licensing Manager,PhD,AI/ML Cert;AWS Certified,Stanford Online;edX AI,8
+477,Audio Software Developer,Professional Degree,AI/ML Cert;CISSP,BITS Pilani Online;NPTEL DS,10
+478,Music Therapist,Bachelor/Master,Product Management Cert;AI/ML Cert,LinkedIn Learning;Udemy Web Dev,21
+479,Talent Agent,Diploma,Scrum Master;Google Cloud,Khan Academy;Upgrad Program,9
+480,Live Events Technician,Master/PhD,PMP;Cybersecurity Cert,Simplilearn;Coursera ML,23
+481,Executive Coach,PhD,Google Cloud;Data Science Cert,Upgrad Program;Coursera ML,7
+482,Corporate Trainer,PhD,CISSP;Google Cloud,Upgrad Program;Coursera ML,7
+483,Life Coach,Master/PhD,Digital Marketing Cert;Product Management Cert,Stanford Online;edX AI,5
+484,Career Counselor,Professional Degree,IELTS;Full Stack Cert,Upgrad Program;NPTEL DS,12
+485,Sales Trainer,Diploma,AWS Certified;Full Stack Cert,Stanford Online;Unacademy,19
+486,Leadership Development Consultant,Master/PhD,Digital Marketing Cert;AI/ML Cert,LinkedIn Learning;Upgrad Program,16
+487,Public Speaking Coach,PhD,Digital Marketing Cert;Google Cloud,Simplilearn;BITS Pilani Online,7
+488,Academic Tutor,Master/PhD,Google Cloud;CISSP,Udemy Web Dev;edX AI,3
+489,Skill Assessment Specialist,Professional Degree,Google Cloud;Six Sigma,Upgrad Program;BITS Pilani Online,8
+490,Certification Program Manager,Diploma,Digital Marketing Cert;Six Sigma,LinkedIn Learning;edX AI,7
+491,Quantum Software Developer,Diploma,CISSP;Data Science Cert,Stanford Online;Simplilearn,12
+492,Quantum Algorithm Researcher,Master,PMP;Azure,Coursera ML;Khan Academy,9
+493,Quantum Hardware Engineer,Diploma,PMP;CISSP,BITS Pilani Online;edX AI,6
+494,Quantum Cryptographer,Professional Degree,AWS Certified;Data Science Cert,Khan Academy;Unacademy,20
+495,Quantum ML Researcher,Professional Degree,Google Cloud;AWS Certified,IIT Online;Coursera ML,9
+496,Quantum Error Correction Specialist,PhD,PMP;CFA,BITS Pilani Online;Udemy Web Dev,5
+497,Quantum Applications Scientist,Master/PhD,Cybersecurity Cert;Data Science Cert,Simplilearn;Stanford Online,17
+498,Quantum Computing Consultant,Professional Degree,AWS Certified;Azure,Stanford Online;edX AI,13
+499,Quantum Network Engineer,Diploma,IELTS;Full Stack Cert,Upgrad Program;Stanford Online,24
+500,Quantum Simulation Specialist,Master,AI/ML Cert;Product Management Cert,edX AI;IIT Online,9

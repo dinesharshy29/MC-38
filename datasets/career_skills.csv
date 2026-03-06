@@ -1,0 +1,4797 @@
+career_id,skill_name,importance_weight,category
+1,Selenium,9,technical
+1,IoT,8,technical
+1,Unreal Engine,6,technical
+1,Time Management,5,soft
+1,Emotional Intelligence,9,soft
+1,Teamwork,7,soft
+1,Communication,6,soft
+1,Financial Modeling,4,business
+2,FastAPI,10,technical
+2,3D Modeling,10,technical
+2,Kubernetes,5,technical
+2,Unreal Engine,9,technical
+2,Presentation Skills,9,soft
+2,Problem Solving,5,soft
+2,Negotiation,5,soft
+2,Sales,5,business
+2,Product Strategy,8,business
+3,Kotlin,10,technical
+3,Embedded Systems,8,technical
+3,React,9,technical
+3,Leadership,7,soft
+3,Adaptability,8,soft
+3,Sales,7,business
+4,Tableau,7,technical
+4,Java,7,technical
+4,Go,6,technical
+4,Communication,4,soft
+4,Critical Thinking,9,soft
+4,Emotional Intelligence,7,soft
+4,Leadership,4,soft
+4,Consulting,4,business
+4,Client Management,4,business
+5,Kubernetes,6,technical
+5,3D Modeling,9,technical
+5,Tableau,6,technical
+5,Conflict Resolution,5,soft
+5,Emotional Intelligence,7,soft
+5,Strategic Thinking,7,soft
+5,Time Management,5,soft
+5,Agile,3,business
+6,Computer Vision,6,technical
+6,Tableau,8,technical
+6,Power BI,5,technical
+6,Problem Solving,4,soft
+6,Adaptability,7,soft
+6,Financial Modeling,6,business
+7,Solidity,10,technical
+7,Adobe Creative Suite,7,technical
+7,GCP,6,technical
+7,Docker,7,technical
+7,FastAPI,8,technical
+7,3D Modeling,6,technical
+7,Presentation Skills,6,soft
+7,Mentoring,4,soft
+7,Teamwork,4,soft
+7,Time Management,7,soft
+7,Risk Management,3,business
+7,Entrepreneurship,7,business
+7,Agile,4,business
+8,SQL,7,technical
+8,Embedded Systems,6,technical
+8,Data Analysis,10,technical
+8,Kubernetes,7,technical
+8,JavaScript,6,technical
+8,Python,10,technical
+8,Time Management,7,soft
+8,Negotiation,8,soft
+8,Conflict Resolution,4,soft
+8,Agile,3,business
+9,Terraform,6,technical
+9,Git,10,technical
+9,Computer Vision,5,technical
+9,3D Modeling,8,technical
+9,PyTorch,5,technical
+9,Kubernetes,8,technical
+9,Critical Thinking,7,soft
+9,Mentoring,6,soft
+9,Financial Modeling,4,business
+10,AutoCAD,8,technical
+10,Unity,5,technical
+10,Jenkins,10,technical
+10,3D Modeling,7,technical
+10,Django,9,technical
+10,Machine Learning,7,technical
+10,Presentation Skills,4,soft
+10,Strategic Thinking,9,soft
+10,Entrepreneurship,5,business
+10,Financial Modeling,8,business
+10,Client Management,6,business
+11,Azure,6,technical
+11,TensorFlow,5,technical
+11,Django,5,technical
+11,Critical Thinking,8,soft
+11,Time Management,4,soft
+11,Sales,7,business
+11,Product Strategy,4,business
+11,Supply Chain,8,business
+12,Power BI,9,technical
+12,Statistics,8,technical
+12,Docker,10,technical
+12,PyTorch,6,technical
+12,Embedded Systems,7,technical
+12,Kubernetes,8,technical
+12,Leadership,6,soft
+12,Conflict Resolution,5,soft
+12,Financial Modeling,7,business
+12,Marketing Strategy,3,business
+12,Market Research,4,business
+13,Data Analysis,10,technical
+13,Tableau,8,technical
+13,Java,10,technical
+13,Deep Learning,6,technical
+13,Git,8,technical
+13,3D Modeling,6,technical
+13,Emotional Intelligence,4,soft
+13,Negotiation,7,soft
+13,Risk Management,8,business
+13,Entrepreneurship,3,business
+14,PyTorch,10,technical
+14,Rust,5,technical
+14,Power BI,9,technical
+14,Critical Thinking,6,soft
+14,Time Management,5,soft
+14,Conflict Resolution,8,soft
+14,Teamwork,8,soft
+14,Operations Management,8,business
+15,Data Analysis,9,technical
+15,Node.js,9,technical
+15,Jenkins,8,technical
+15,Adobe Creative Suite,8,technical
+15,IoT,8,technical
+15,Kubernetes,10,technical
+15,Emotional Intelligence,4,soft
+15,Teamwork,6,soft
+15,Creativity,7,soft
+15,Critical Thinking,5,soft
+15,Consulting,6,business
+16,Azure,9,technical
+16,3D Modeling,7,technical
+16,Blockchain,8,technical
+16,Machine Learning,10,technical
+16,Power BI,9,technical
+16,MATLAB,7,technical
+16,Creativity,6,soft
+16,Conflict Resolution,6,soft
+16,Time Management,5,soft
+16,Teamwork,4,soft
+16,Operations Management,4,business
+17,Power BI,6,technical
+17,Statistics,5,technical
+17,Git,7,technical
+17,Strategic Thinking,7,soft
+17,Time Management,7,soft
+17,Leadership,4,soft
+17,Decision Making,8,soft
+17,Supply Chain,3,business
+17,Entrepreneurship,4,business
+18,Cybersecurity,10,technical
+18,Power BI,7,technical
+18,AWS,10,technical
+18,JavaScript,8,technical
+18,TensorFlow,5,technical
+18,Terraform,10,technical
+18,Critical Thinking,9,soft
+18,Teamwork,8,soft
+18,Decision Making,9,soft
+18,Consulting,3,business
+18,Business Analysis,7,business
+18,Product Strategy,4,business
+19,Solidity,6,technical
+19,JavaScript,8,technical
+19,Spark,9,technical
+19,Presentation Skills,8,soft
+19,Time Management,7,soft
+19,Teamwork,9,soft
+19,Problem Solving,7,soft
+19,Agile,5,business
+19,Sales,6,business
+20,Unreal Engine,10,technical
+20,Tableau,9,technical
+20,Go,6,technical
+20,Java,10,technical
+20,Problem Solving,4,soft
+20,Teamwork,8,soft
+20,Negotiation,7,soft
+20,Agile,3,business
+20,Business Analysis,6,business
+21,AutoCAD,8,technical
+21,Power BI,8,technical
+21,Linux,7,technical
+21,Git,6,technical
+21,MATLAB,10,technical
+21,Hadoop,6,technical
+21,Emotional Intelligence,5,soft
+21,Adaptability,7,soft
+21,Project Management,8,business
+21,Marketing Strategy,6,business
+22,Networking,6,technical
+22,C++,10,technical
+22,PyTorch,5,technical
+22,Embedded Systems,8,technical
+22,Unity,5,technical
+22,AWS,10,technical
+22,Conflict Resolution,5,soft
+22,Strategic Thinking,9,soft
+22,Leadership,6,soft
+22,Time Management,4,soft
+22,Project Management,5,business
+23,Unreal Engine,8,technical
+23,Docker,8,technical
+23,Excel,5,technical
+23,Azure,6,technical
+23,Django,8,technical
+23,Emotional Intelligence,9,soft
+23,Creativity,6,soft
+23,Mentoring,4,soft
+23,Teamwork,9,soft
+23,Product Strategy,3,business
+23,Financial Modeling,7,business
+24,Kubernetes,10,technical
+24,React,7,technical
+24,Docker,5,technical
+24,Power BI,8,technical
+24,AWS,5,technical
+24,Problem Solving,9,soft
+24,Decision Making,9,soft
+24,Critical Thinking,7,soft
+24,Presentation Skills,8,soft
+24,Marketing Strategy,6,business
+24,Agile,3,business
+24,Consulting,5,business
+25,Terraform,8,technical
+25,Unreal Engine,10,technical
+25,AutoCAD,5,technical
+25,Computer Vision,8,technical
+25,Blockchain,9,technical
+25,Kotlin,8,technical
+25,Teamwork,6,soft
+25,Communication,5,soft
+25,Conflict Resolution,7,soft
+25,Sales,3,business
+25,Business Analysis,8,business
+25,Marketing Strategy,5,business
+26,Docker,5,technical
+26,Node.js,6,technical
+26,Go,5,technical
+26,3D Modeling,7,technical
+26,Decision Making,5,soft
+26,Mentoring,8,soft
+26,Marketing Strategy,5,business
+26,Project Management,3,business
+26,Scrum,4,business
+27,Embedded Systems,7,technical
+27,Blockchain,8,technical
+27,MATLAB,9,technical
+27,Selenium,9,technical
+27,Teamwork,8,soft
+27,Time Management,7,soft
+27,Negotiation,4,soft
+27,Consulting,8,business
+27,Operations Management,8,business
+27,Agile,7,business
+28,AWS,9,technical
+28,Cybersecurity,6,technical
+28,Azure,6,technical
+28,Linux,10,technical
+28,R,8,technical
+28,Solidity,6,technical
+28,Strategic Thinking,6,soft
+28,Leadership,4,soft
+28,Creativity,6,soft
+28,Negotiation,8,soft
+28,Business Analysis,6,business
+29,React,5,technical
+29,Spark,10,technical
+29,Networking,5,technical
+29,Teamwork,9,soft
+29,Time Management,7,soft
+29,Sales,7,business
+30,3D Modeling,10,technical
+30,Linux,5,technical
+30,C++,8,technical
+30,NLP,5,technical
+30,Time Management,7,soft
+30,Leadership,8,soft
+30,Creativity,7,soft
+30,Emotional Intelligence,9,soft
+30,Supply Chain,3,business
+30,Product Strategy,6,business
+30,Financial Modeling,3,business
+31,Node.js,8,technical
+31,Hadoop,9,technical
+31,Embedded Systems,9,technical
+31,Tableau,8,technical
+31,Presentation Skills,8,soft
+31,Emotional Intelligence,6,soft
+31,Mentoring,9,soft
+31,Decision Making,6,soft
+31,Scrum,6,business
+32,Git,9,technical
+32,Selenium,10,technical
+32,SQL,6,technical
+32,Communication,7,soft
+32,Critical Thinking,7,soft
+32,Conflict Resolution,8,soft
+32,Client Management,7,business
+33,Rust,10,technical
+33,3D Modeling,10,technical
+33,Unreal Engine,8,technical
+33,Unity,9,technical
+33,Adobe Creative Suite,7,technical
+33,SQL,5,technical
+33,Creativity,6,soft
+33,Teamwork,7,soft
+33,Problem Solving,5,soft
+33,Critical Thinking,5,soft
+33,Scrum,3,business
+33,Entrepreneurship,5,business
+34,Unity,9,technical
+34,Solidity,9,technical
+34,Statistics,8,technical
+34,Excel,6,technical
+34,AWS,6,technical
+34,Deep Learning,9,technical
+34,Problem Solving,6,soft
+34,Strategic Thinking,4,soft
+34,Supply Chain,5,business
+34,Sales,7,business
+35,Spark,5,technical
+35,Selenium,5,technical
+35,Power BI,7,technical
+35,Statistics,6,technical
+35,Networking,6,technical
+35,Python,9,technical
+35,Conflict Resolution,4,soft
+35,Emotional Intelligence,6,soft
+35,Negotiation,5,soft
+35,Adaptability,6,soft
+35,Agile,3,business
+36,Deep Learning,7,technical
+36,Machine Learning,6,technical
+36,Docker,10,technical
+36,Java,10,technical
+36,Linux,10,technical
+36,C++,5,technical
+36,Decision Making,9,soft
+36,Emotional Intelligence,6,soft
+36,Scrum,7,business
+36,Project Management,5,business
+36,Marketing Strategy,8,business
+37,Deep Learning,7,technical
+37,Git,9,technical
+37,Node.js,7,technical
+37,Tableau,5,technical
+37,Unreal Engine,10,technical
+37,Jenkins,8,technical
+37,Leadership,8,soft
+37,Adaptability,6,soft
+37,Emotional Intelligence,6,soft
+37,Problem Solving,4,soft
+37,Agile,8,business
+37,Marketing Strategy,5,business
+38,Machine Learning,9,technical
+38,Statistics,6,technical
+38,Spark,9,technical
+38,C++,7,technical
+38,Adaptability,5,soft
+38,Creativity,4,soft
+38,Presentation Skills,4,soft
+38,Teamwork,9,soft
+38,Scrum,7,business
+38,Sales,6,business
+39,Tableau,9,technical
+39,Java,7,technical
+39,Machine Learning,8,technical
+39,MATLAB,9,technical
+39,Problem Solving,4,soft
+39,Emotional Intelligence,4,soft
+39,Financial Modeling,6,business
+40,Django,10,technical
+40,Embedded Systems,7,technical
+40,MATLAB,9,technical
+40,Kubernetes,9,technical
+40,Rust,5,technical
+40,Negotiation,5,soft
+40,Presentation Skills,8,soft
+40,Risk Management,4,business
+40,Scrum,8,business
+41,Jenkins,7,technical
+41,Linux,9,technical
+41,NLP,9,technical
+41,Rust,5,technical
+41,Spark,7,technical
+41,Critical Thinking,7,soft
+41,Time Management,5,soft
+41,Leadership,5,soft
+41,Teamwork,4,soft
+41,Project Management,6,business
+41,Financial Modeling,7,business
+42,JavaScript,6,technical
+42,NLP,7,technical
+42,TypeScript,9,technical
+42,Solidity,7,technical
+42,MATLAB,5,technical
+42,Adaptability,8,soft
+42,Negotiation,6,soft
+42,Time Management,8,soft
+42,Supply Chain,3,business
+42,Risk Management,4,business
+43,Machine Learning,9,technical
+43,Git,7,technical
+43,Unity,10,technical
+43,Go,10,technical
+43,Computer Vision,10,technical
+43,Communication,6,soft
+43,Emotional Intelligence,9,soft
+43,Time Management,8,soft
+43,Risk Management,4,business
+44,Adobe Creative Suite,9,technical
+44,Deep Learning,7,technical
+44,GCP,9,technical
+44,Node.js,7,technical
+44,Excel,10,technical
+44,Decision Making,9,soft
+44,Strategic Thinking,9,soft
+44,Conflict Resolution,6,soft
+44,Presentation Skills,8,soft
+44,Sales,4,business
+44,Business Analysis,5,business
+45,Kubernetes,9,technical
+45,Rust,6,technical
+45,R,6,technical
+45,Networking,5,technical
+45,Terraform,10,technical
+45,Mentoring,5,soft
+45,Negotiation,4,soft
+45,Critical Thinking,4,soft
+45,Presentation Skills,7,soft
+45,Marketing Strategy,3,business
+45,Operations Management,8,business
+45,Sales,4,business
+46,Cybersecurity,7,technical
+46,R,8,technical
+46,Git,10,technical
+46,Negotiation,5,soft
+46,Mentoring,8,soft
+46,Time Management,7,soft
+46,Financial Modeling,3,business
+46,Business Analysis,5,business
+46,Consulting,4,business
+47,Unreal Engine,8,technical
+47,PyTorch,7,technical
+47,TypeScript,6,technical
+47,3D Modeling,8,technical
+47,Go,10,technical
+47,Negotiation,9,soft
+47,Conflict Resolution,4,soft
+47,Decision Making,9,soft
+47,Teamwork,6,soft
+47,Marketing Strategy,4,business
+47,Risk Management,4,business
+48,FastAPI,8,technical
+48,Selenium,5,technical
+48,Blockchain,8,technical
+48,Tableau,6,technical
+48,SQL,9,technical
+48,Figma,8,technical
+48,Time Management,4,soft
+48,Emotional Intelligence,8,soft
+48,Sales,5,business
+48,Supply Chain,8,business
+48,Consulting,3,business
+49,Go,9,technical
+49,Node.js,6,technical
+49,AutoCAD,10,technical
+49,NLP,6,technical
+49,Strategic Thinking,6,soft
+49,Communication,7,soft
+49,Decision Making,9,soft
+49,Mentoring,9,soft
+49,Client Management,7,business
+49,Product Strategy,6,business
+50,Solidity,7,technical
+50,GCP,6,technical
+50,Cybersecurity,7,technical
+50,Hadoop,6,technical
+50,Unity,10,technical
+50,Negotiation,7,soft
+50,Critical Thinking,6,soft
+50,Financial Modeling,7,business
+50,Project Management,8,business
+50,Client Management,4,business
+51,SQL,6,technical
+51,AutoCAD,5,technical
+51,Jenkins,7,technical
+51,Adaptability,8,soft
+51,Presentation Skills,4,soft
+51,Emotional Intelligence,4,soft
+51,Business Analysis,7,business
+51,Consulting,8,business
+52,GCP,10,technical
+52,Computer Vision,6,technical
+52,JavaScript,5,technical
+52,Solidity,7,technical
+52,TensorFlow,9,technical
+52,Mentoring,8,soft
+52,Emotional Intelligence,9,soft
+52,Product Strategy,4,business
+52,Financial Modeling,4,business
+53,Rust,5,technical
+53,Embedded Systems,10,technical
+53,TensorFlow,6,technical
+53,Communication,8,soft
+53,Critical Thinking,7,soft
+53,Marketing Strategy,7,business
+53,Project Management,8,business
+54,SQL,5,technical
+54,IoT,8,technical
+54,Spark,8,technical
+54,JavaScript,8,technical
+54,Negotiation,9,soft
+54,Time Management,4,soft
+54,Communication,9,soft
+54,Scrum,6,business
+54,Agile,8,business
+54,Sales,5,business
+55,Git,9,technical
+55,Deep Learning,10,technical
+55,Terraform,7,technical
+55,Rust,5,technical
+55,Unreal Engine,5,technical
+55,SQL,8,technical
+55,Critical Thinking,8,soft
+55,Strategic Thinking,8,soft
+55,Leadership,8,soft
+55,Creativity,7,soft
+55,Consulting,8,business
+55,Marketing Strategy,5,business
+55,Project Management,6,business
+56,SQL,7,technical
+56,Linux,8,technical
+56,MATLAB,5,technical
+56,Hadoop,7,technical
+56,Cybersecurity,8,technical
+56,Selenium,8,technical
+56,Decision Making,9,soft
+56,Leadership,8,soft
+56,Entrepreneurship,4,business
+57,Rust,8,technical
+57,Azure,7,technical
+57,GCP,6,technical
+57,Cybersecurity,8,technical
+57,Unreal Engine,7,technical
+57,Django,7,technical
+57,Conflict Resolution,8,soft
+57,Mentoring,5,soft
+57,Presentation Skills,6,soft
+57,Time Management,7,soft
+57,Financial Modeling,6,business
+57,Market Research,5,business
+57,Consulting,3,business
+58,Machine Learning,5,technical
+58,Unreal Engine,6,technical
+58,AutoCAD,10,technical
+58,Cybersecurity,10,technical
+58,Embedded Systems,7,technical
+58,SQL,6,technical
+58,Presentation Skills,9,soft
+58,Emotional Intelligence,9,soft
+58,Communication,9,soft
+58,Strategic Thinking,7,soft
+58,Consulting,5,business
+59,R,5,technical
+59,Statistics,7,technical
+59,Jenkins,5,technical
+59,Unreal Engine,10,technical
+59,Spark,5,technical
+59,GCP,5,technical
+59,Strategic Thinking,4,soft
+59,Creativity,9,soft
+59,Presentation Skills,5,soft
+59,Entrepreneurship,4,business
+59,Operations Management,7,business
+60,3D Modeling,8,technical
+60,Tableau,9,technical
+60,Adobe Creative Suite,8,technical
+60,Embedded Systems,9,technical
+60,GCP,5,technical
+60,Cybersecurity,7,technical
+60,Creativity,7,soft
+60,Strategic Thinking,8,soft
+60,Scrum,8,business
+60,Market Research,8,business
+61,IoT,10,technical
+61,Tableau,8,technical
+61,Computer Vision,8,technical
+61,Unity,6,technical
+61,Spark,5,technical
+61,Terraform,9,technical
+61,Communication,6,soft
+61,Decision Making,4,soft
+61,Strategic Thinking,6,soft
+61,Critical Thinking,5,soft
+61,Client Management,6,business
+61,Financial Modeling,7,business
+61,Scrum,8,business
+62,Rust,9,technical
+62,FastAPI,7,technical
+62,Spark,9,technical
+62,TypeScript,9,technical
+62,Solidity,6,technical
+62,Linux,7,technical
+62,Conflict Resolution,6,soft
+62,Teamwork,8,soft
+62,Financial Modeling,8,business
+62,Market Research,3,business
+62,Client Management,4,business
+63,Embedded Systems,7,technical
+63,3D Modeling,5,technical
+63,Unreal Engine,9,technical
+63,Adaptability,7,soft
+63,Critical Thinking,6,soft
+63,Mentoring,6,soft
+63,Strategic Thinking,6,soft
+63,Marketing Strategy,7,business
+63,Client Management,4,business
+64,SQL,6,technical
+64,Selenium,8,technical
+64,R,5,technical
+64,Python,6,technical
+64,Emotional Intelligence,9,soft
+64,Critical Thinking,7,soft
+64,Negotiation,4,soft
+64,Project Management,3,business
+64,Operations Management,6,business
+64,Marketing Strategy,8,business
+65,Blockchain,7,technical
+65,Jenkins,8,technical
+65,Deep Learning,7,technical
+65,Decision Making,5,soft
+65,Problem Solving,6,soft
+65,Supply Chain,3,business
+66,Unity,5,technical
+66,Node.js,5,technical
+66,Power BI,7,technical
+66,C++,6,technical
+66,Java,5,technical
+66,Blockchain,5,technical
+66,Decision Making,6,soft
+66,Adaptability,9,soft
+66,Negotiation,9,soft
+66,Client Management,6,business
+66,Consulting,8,business
+66,Product Strategy,6,business
+67,Selenium,6,technical
+67,Rust,8,technical
+67,Unreal Engine,7,technical
+67,Python,9,technical
+67,Negotiation,9,soft
+67,Decision Making,6,soft
+67,Scrum,5,business
+68,JavaScript,7,technical
+68,MATLAB,6,technical
+68,Selenium,8,technical
+68,IoT,10,technical
+68,Computer Vision,7,technical
+68,TensorFlow,7,technical
+68,Strategic Thinking,8,soft
+68,Leadership,6,soft
+68,Agile,7,business
+69,Python,10,technical
+69,Git,10,technical
+69,Spark,7,technical
+69,3D Modeling,5,technical
+69,Deep Learning,6,technical
+69,Negotiation,4,soft
+69,Critical Thinking,5,soft
+69,Adaptability,9,soft
+69,Time Management,6,soft
+69,Agile,7,business
+69,Project Management,6,business
+69,Business Analysis,8,business
+70,Hadoop,7,technical
+70,FastAPI,8,technical
+70,Statistics,7,technical
+70,Strategic Thinking,9,soft
+70,Leadership,6,soft
+70,Mentoring,9,soft
+70,Problem Solving,9,soft
+70,Risk Management,4,business
+70,Project Management,5,business
+71,Django,6,technical
+71,IoT,5,technical
+71,Statistics,7,technical
+71,Leadership,7,soft
+71,Communication,4,soft
+71,Scrum,7,business
+72,Linux,8,technical
+72,Power BI,7,technical
+72,AutoCAD,9,technical
+72,Negotiation,6,soft
+72,Creativity,5,soft
+72,Adaptability,4,soft
+72,Marketing Strategy,3,business
+72,Risk Management,5,business
+72,Business Analysis,3,business
+73,Azure,5,technical
+73,Node.js,5,technical
+73,Tableau,6,technical
+73,JavaScript,9,technical
+73,Critical Thinking,7,soft
+73,Communication,4,soft
+73,Negotiation,6,soft
+73,Entrepreneurship,4,business
+73,Risk Management,5,business
+73,Business Analysis,8,business
+74,Blockchain,10,technical
+74,Node.js,7,technical
+74,Deep Learning,6,technical
+74,Azure,6,technical
+74,Jenkins,10,technical
+74,Communication,8,soft
+74,Conflict Resolution,7,soft
+74,Market Research,3,business
+74,Consulting,4,business
+74,Risk Management,7,business
+75,Linux,10,technical
+75,AutoCAD,10,technical
+75,Deep Learning,6,technical
+75,R,6,technical
+75,Power BI,8,technical
+75,Solidity,5,technical
+75,Decision Making,6,soft
+75,Strategic Thinking,4,soft
+75,Communication,6,soft
+75,Financial Modeling,3,business
+75,Agile,5,business
+76,Data Analysis,10,technical
+76,SQL,10,technical
+76,AWS,9,technical
+76,Time Management,4,soft
+76,Critical Thinking,5,soft
+76,Leadership,5,soft
+76,Supply Chain,5,business
+77,Deep Learning,10,technical
+77,Adobe Creative Suite,8,technical
+77,Computer Vision,9,technical
+77,AutoCAD,6,technical
+77,Time Management,9,soft
+77,Teamwork,4,soft
+77,Leadership,8,soft
+77,Adaptability,8,soft
+77,Entrepreneurship,7,business
+78,Kotlin,5,technical
+78,Hadoop,9,technical
+78,Solidity,5,technical
+78,Blockchain,7,technical
+78,Jenkins,9,technical
+78,R,7,technical
+78,Mentoring,6,soft
+78,Adaptability,7,soft
+78,Supply Chain,7,business
+78,Sales,7,business
+79,Jenkins,8,technical
+79,Computer Vision,6,technical
+79,Cybersecurity,8,technical
+79,IoT,10,technical
+79,SQL,8,technical
+79,Django,9,technical
+79,Strategic Thinking,8,soft
+79,Creativity,5,soft
+79,Communication,4,soft
+79,Financial Modeling,7,business
+79,Operations Management,6,business
+80,Deep Learning,9,technical
+80,TypeScript,6,technical
+80,React,6,technical
+80,Presentation Skills,5,soft
+80,Critical Thinking,6,soft
+80,Mentoring,9,soft
+80,Product Strategy,7,business
+81,R,10,technical
+81,Power BI,7,technical
+81,C++,7,technical
+81,Git,7,technical
+81,Kubernetes,10,technical
+81,Conflict Resolution,5,soft
+81,Presentation Skills,5,soft
+81,Teamwork,8,soft
+81,Consulting,7,business
+81,Business Analysis,6,business
+81,Project Management,8,business
+82,IoT,6,technical
+82,SQL,10,technical
+82,TensorFlow,7,technical
+82,Linux,8,technical
+82,Decision Making,8,soft
+82,Creativity,6,soft
+82,Strategic Thinking,7,soft
+82,Teamwork,4,soft
+82,Sales,8,business
+82,Project Management,7,business
+83,Tableau,6,technical
+83,Spark,9,technical
+83,Hadoop,8,technical
+83,SQL,10,technical
+83,Adaptability,7,soft
+83,Mentoring,4,soft
+83,Strategic Thinking,4,soft
+83,Time Management,8,soft
+83,Business Analysis,8,business
+84,Java,6,technical
+84,TensorFlow,10,technical
+84,Jenkins,5,technical
+84,Rust,9,technical
+84,Negotiation,4,soft
+84,Problem Solving,6,soft
+84,Operations Management,3,business
+84,Supply Chain,6,business
+85,Tableau,9,technical
+85,Django,6,technical
+85,Cybersecurity,7,technical
+85,Hadoop,10,technical
+85,Docker,8,technical
+85,Teamwork,4,soft
+85,Problem Solving,8,soft
+85,Sales,4,business
+86,3D Modeling,7,technical
+86,IoT,7,technical
+86,React,8,technical
+86,Emotional Intelligence,9,soft
+86,Teamwork,4,soft
+86,Marketing Strategy,5,business
+87,Go,5,technical
+87,Computer Vision,7,technical
+87,Statistics,10,technical
+87,JavaScript,7,technical
+87,Communication,8,soft
+87,Conflict Resolution,9,soft
+87,Presentation Skills,8,soft
+87,Operations Management,4,business
+87,Risk Management,8,business
+88,SQL,8,technical
+88,Excel,8,technical
+88,Statistics,7,technical
+88,Solidity,5,technical
+88,Terraform,8,technical
+88,Hadoop,10,technical
+88,Presentation Skills,7,soft
+88,Communication,7,soft
+88,Leadership,4,soft
+88,Client Management,7,business
+89,Tableau,10,technical
+89,Rust,10,technical
+89,Selenium,8,technical
+89,Leadership,8,soft
+89,Teamwork,5,soft
+89,Business Analysis,3,business
+90,Cybersecurity,10,technical
+90,GCP,6,technical
+90,Figma,7,technical
+90,Deep Learning,8,technical
+90,Computer Vision,7,technical
+90,Hadoop,7,technical
+90,Time Management,7,soft
+90,Decision Making,8,soft
+90,Problem Solving,9,soft
+90,Strategic Thinking,9,soft
+90,Client Management,7,business
+90,Financial Modeling,5,business
+90,Operations Management,8,business
+91,Kotlin,5,technical
+91,TypeScript,6,technical
+91,3D Modeling,7,technical
+91,Decision Making,5,soft
+91,Mentoring,6,soft
+91,Supply Chain,4,business
+91,Financial Modeling,3,business
+92,Selenium,10,technical
+92,Hadoop,9,technical
+92,IoT,6,technical
+92,Machine Learning,10,technical
+92,Blockchain,6,technical
+92,AutoCAD,7,technical
+92,Time Management,9,soft
+92,Problem Solving,4,soft
+92,Scrum,7,business
+92,Entrepreneurship,3,business
+92,Operations Management,6,business
+93,Git,9,technical
+93,Machine Learning,9,technical
+93,AWS,8,technical
+93,FastAPI,9,technical
+93,Strategic Thinking,9,soft
+93,Decision Making,4,soft
+93,Agile,6,business
+93,Supply Chain,4,business
+93,Marketing Strategy,8,business
+94,Hadoop,5,technical
+94,FastAPI,6,technical
+94,Unity,9,technical
+94,Data Analysis,10,technical
+94,Mentoring,9,soft
+94,Conflict Resolution,4,soft
+94,Decision Making,9,soft
+94,Adaptability,9,soft
+94,Scrum,8,business
+94,Project Management,5,business
+94,Sales,3,business
+95,AutoCAD,10,technical
+95,TensorFlow,8,technical
+95,Rust,9,technical
+95,Teamwork,6,soft
+95,Presentation Skills,9,soft
+95,Problem Solving,9,soft
+95,Supply Chain,5,business
+96,C++,6,technical
+96,AWS,10,technical
+96,3D Modeling,9,technical
+96,Hadoop,8,technical
+96,Docker,7,technical
+96,R,7,technical
+96,Problem Solving,4,soft
+96,Presentation Skills,6,soft
+96,Strategic Thinking,8,soft
+96,Critical Thinking,4,soft
+96,Entrepreneurship,6,business
+96,Business Analysis,6,business
+96,Marketing Strategy,5,business
+97,Embedded Systems,9,technical
+97,C++,10,technical
+97,Jenkins,5,technical
+97,Java,9,technical
+97,Emotional Intelligence,8,soft
+97,Adaptability,5,soft
+97,Decision Making,4,soft
+97,Client Management,7,business
+97,Financial Modeling,6,business
+97,Entrepreneurship,8,business
+98,Machine Learning,6,technical
+98,TensorFlow,9,technical
+98,JavaScript,7,technical
+98,3D Modeling,8,technical
+98,Time Management,4,soft
+98,Mentoring,4,soft
+98,Supply Chain,3,business
+98,Marketing Strategy,8,business
+99,Node.js,5,technical
+99,React,10,technical
+99,Machine Learning,6,technical
+99,Cybersecurity,8,technical
+99,Selenium,7,technical
+99,Conflict Resolution,7,soft
+99,Leadership,9,soft
+99,Sales,6,business
+100,Computer Vision,10,technical
+100,Cybersecurity,9,technical
+100,Kotlin,7,technical
+100,Blockchain,6,technical
+100,Node.js,10,technical
+100,Networking,10,technical
+100,Creativity,8,soft
+100,Time Management,8,soft
+100,Agile,4,business
+101,Hadoop,5,technical
+101,Deep Learning,8,technical
+101,Linux,6,technical
+101,Blockchain,7,technical
+101,Unreal Engine,8,technical
+101,Solidity,6,technical
+101,Mentoring,4,soft
+101,Strategic Thinking,6,soft
+101,Risk Management,6,business
+101,Client Management,5,business
+102,Linux,6,technical
+102,Hadoop,10,technical
+102,Selenium,5,technical
+102,NLP,10,technical
+102,Terraform,6,technical
+102,Time Management,5,soft
+102,Decision Making,4,soft
+102,Conflict Resolution,5,soft
+102,Client Management,5,business
+102,Product Strategy,7,business
+102,Consulting,7,business
+103,Machine Learning,6,technical
+103,PyTorch,5,technical
+103,IoT,7,technical
+103,Python,8,technical
+103,Creativity,8,soft
+103,Presentation Skills,5,soft
+103,Adaptability,8,soft
+103,Decision Making,4,soft
+103,Operations Management,8,business
+104,Hadoop,8,technical
+104,Excel,5,technical
+104,Unity,7,technical
+104,Spark,5,technical
+104,Blockchain,8,technical
+104,Java,10,technical
+104,Decision Making,9,soft
+104,Critical Thinking,9,soft
+104,Business Analysis,5,business
+104,Consulting,6,business
+105,Tableau,9,technical
+105,Networking,5,technical
+105,Python,8,technical
+105,Creativity,8,soft
+105,Emotional Intelligence,6,soft
+105,Mentoring,7,soft
+105,Time Management,5,soft
+105,Consulting,6,business
+105,Client Management,4,business
+105,Financial Modeling,7,business
+106,Unreal Engine,8,technical
+106,Spark,6,technical
+106,Machine Learning,9,technical
+106,Terraform,6,technical
+106,NLP,9,technical
+106,Kubernetes,10,technical
+106,Critical Thinking,4,soft
+106,Strategic Thinking,9,soft
+106,Financial Modeling,4,business
+106,Consulting,7,business
+107,Computer Vision,6,technical
+107,Go,9,technical
+107,Linux,9,technical
+107,Unity,10,technical
+107,Cybersecurity,10,technical
+107,Negotiation,6,soft
+107,Problem Solving,6,soft
+107,Decision Making,6,soft
+107,Supply Chain,7,business
+108,Node.js,7,technical
+108,Java,10,technical
+108,Rust,10,technical
+108,Jenkins,10,technical
+108,PyTorch,5,technical
+108,3D Modeling,6,technical
+108,Problem Solving,4,soft
+108,Adaptability,4,soft
+108,Leadership,7,soft
+108,Client Management,3,business
+109,Excel,8,technical
+109,Embedded Systems,9,technical
+109,Terraform,10,technical
+109,Solidity,10,technical
+109,Negotiation,8,soft
+109,Teamwork,5,soft
+109,Creativity,4,soft
+109,Time Management,7,soft
+109,Financial Modeling,5,business
+109,Marketing Strategy,4,business
+109,Product Strategy,5,business
+110,Unreal Engine,10,technical
+110,Unity,10,technical
+110,Kubernetes,9,technical
+110,AWS,7,technical
+110,Adaptability,5,soft
+110,Critical Thinking,6,soft
+110,Leadership,4,soft
+110,Problem Solving,9,soft
+110,Sales,5,business
+110,Risk Management,8,business
+110,Entrepreneurship,7,business
+111,Power BI,5,technical
+111,Node.js,10,technical
+111,Django,6,technical
+111,Docker,8,technical
+111,Deep Learning,8,technical
+111,Python,6,technical
+111,Conflict Resolution,5,soft
+111,Communication,7,soft
+111,Operations Management,7,business
+111,Consulting,8,business
+111,Agile,4,business
+112,PyTorch,10,technical
+112,React,9,technical
+112,Tableau,7,technical
+112,SQL,10,technical
+112,Communication,9,soft
+112,Mentoring,5,soft
+112,Creativity,9,soft
+112,Client Management,3,business
+113,AutoCAD,8,technical
+113,Machine Learning,10,technical
+113,Excel,6,technical
+113,Python,5,technical
+113,Embedded Systems,9,technical
+113,Figma,7,technical
+113,Decision Making,6,soft
+113,Emotional Intelligence,9,soft
+113,Critical Thinking,4,soft
+113,Supply Chain,6,business
+113,Client Management,4,business
+114,IoT,8,technical
+114,Tableau,10,technical
+114,SQL,5,technical
+114,Creativity,9,soft
+114,Negotiation,7,soft
+114,Market Research,5,business
+115,Statistics,7,technical
+115,Linux,7,technical
+115,GCP,8,technical
+115,MATLAB,10,technical
+115,Adaptability,8,soft
+115,Strategic Thinking,5,soft
+115,Conflict Resolution,8,soft
+115,Creativity,8,soft
+115,Business Analysis,7,business
+115,Product Strategy,8,business
+115,Consulting,5,business
+116,Jenkins,8,technical
+116,GCP,10,technical
+116,Power BI,10,technical
+116,Node.js,9,technical
+116,Strategic Thinking,6,soft
+116,Leadership,4,soft
+116,Emotional Intelligence,9,soft
+116,Presentation Skills,8,soft
+116,Product Strategy,3,business
+117,Rust,10,technical
+117,Git,5,technical
+117,SQL,9,technical
+117,Power BI,8,technical
+117,Solidity,7,technical
+117,Leadership,7,soft
+117,Adaptability,9,soft
+117,Negotiation,5,soft
+117,Consulting,4,business
+118,TensorFlow,6,technical
+118,Django,10,technical
+118,Unity,5,technical
+118,Machine Learning,5,technical
+118,Conflict Resolution,8,soft
+118,Communication,5,soft
+118,Critical Thinking,6,soft
+118,Project Management,5,business
+119,AWS,10,technical
+119,IoT,5,technical
+119,Deep Learning,7,technical
+119,TensorFlow,8,technical
+119,Figma,9,technical
+119,Negotiation,5,soft
+119,Leadership,5,soft
+119,Client Management,6,business
+120,Networking,9,technical
+120,Embedded Systems,6,technical
+120,Unity,8,technical
+120,TensorFlow,7,technical
+120,Computer Vision,9,technical
+120,PyTorch,7,technical
+120,Time Management,9,soft
+120,Negotiation,5,soft
+120,Problem Solving,8,soft
+120,Critical Thinking,8,soft
+120,Supply Chain,4,business
+120,Consulting,5,business
+120,Business Analysis,8,business
+121,Networking,7,technical
+121,TensorFlow,5,technical
+121,Cybersecurity,10,technical
+121,Unity,8,technical
+121,Java,6,technical
+121,Negotiation,9,soft
+121,Strategic Thinking,9,soft
+121,Emotional Intelligence,6,soft
+121,Time Management,5,soft
+121,Market Research,6,business
+121,Product Strategy,4,business
+121,Sales,4,business
+122,Statistics,6,technical
+122,Excel,9,technical
+122,JavaScript,9,technical
+122,Adaptability,7,soft
+122,Conflict Resolution,8,soft
+122,Communication,9,soft
+122,Negotiation,4,soft
+122,Business Analysis,5,business
+123,Go,10,technical
+123,SQL,7,technical
+123,Selenium,5,technical
+123,Statistics,9,technical
+123,Conflict Resolution,8,soft
+123,Adaptability,5,soft
+123,Mentoring,7,soft
+123,Negotiation,8,soft
+123,Product Strategy,4,business
+123,Project Management,5,business
+123,Consulting,7,business
+124,Kubernetes,9,technical
+124,Networking,6,technical
+124,Embedded Systems,5,technical
+124,Problem Solving,4,soft
+124,Mentoring,9,soft
+124,Marketing Strategy,3,business
+124,Project Management,8,business
+124,Scrum,7,business
+125,Computer Vision,5,technical
+125,Adobe Creative Suite,5,technical
+125,FastAPI,9,technical
+125,Unreal Engine,10,technical
+125,Networking,10,technical
+125,Negotiation,9,soft
+125,Leadership,9,soft
+125,Time Management,8,soft
+125,Entrepreneurship,5,business
+125,Consulting,6,business
+125,Operations Management,7,business
+126,Django,5,technical
+126,Unreal Engine,7,technical
+126,AWS,7,technical
+126,Docker,9,technical
+126,Negotiation,4,soft
+126,Creativity,4,soft
+126,Supply Chain,6,business
+126,Marketing Strategy,8,business
+126,Market Research,7,business
+127,Java,10,technical
+127,Git,9,technical
+127,Deep Learning,6,technical
+127,Emotional Intelligence,7,soft
+127,Mentoring,5,soft
+127,Risk Management,5,business
+127,Agile,8,business
+128,JavaScript,9,technical
+128,Excel,5,technical
+128,Deep Learning,5,technical
+128,Selenium,7,technical
+128,Mentoring,9,soft
+128,Communication,8,soft
+128,Market Research,6,business
+128,Agile,3,business
+128,Marketing Strategy,3,business
+129,AutoCAD,8,technical
+129,Statistics,10,technical
+129,TypeScript,5,technical
+129,Rust,5,technical
+129,Java,8,technical
+129,Communication,5,soft
+129,Leadership,9,soft
+129,Adaptability,8,soft
+129,Decision Making,8,soft
+129,Supply Chain,8,business
+129,Market Research,8,business
+130,Tableau,7,technical
+130,Java,8,technical
+130,C++,8,technical
+130,Power BI,6,technical
+130,Go,7,technical
+130,Decision Making,8,soft
+130,Creativity,5,soft
+130,Emotional Intelligence,8,soft
+130,Agile,8,business
+130,Product Strategy,3,business
+131,Azure,9,technical
+131,NLP,5,technical
+131,C++,10,technical
+131,Strategic Thinking,7,soft
+131,Emotional Intelligence,6,soft
+131,Decision Making,7,soft
+131,Supply Chain,8,business
+132,MATLAB,7,technical
+132,Linux,5,technical
+132,Go,6,technical
+132,Adaptability,8,soft
+132,Conflict Resolution,7,soft
+132,Supply Chain,6,business
+132,Marketing Strategy,6,business
+132,Operations Management,6,business
+133,Data Analysis,7,technical
+133,MATLAB,6,technical
+133,Statistics,6,technical
+133,Deep Learning,8,technical
+133,Emotional Intelligence,7,soft
+133,Communication,9,soft
+133,Mentoring,5,soft
+133,Operations Management,6,business
+133,Client Management,7,business
+133,Financial Modeling,7,business
+134,Figma,10,technical
+134,Power BI,7,technical
+134,Solidity,8,technical
+134,Creativity,6,soft
+134,Decision Making,5,soft
+134,Teamwork,4,soft
+134,Operations Management,8,business
+134,Risk Management,5,business
+135,Tableau,5,technical
+135,Node.js,6,technical
+135,Adobe Creative Suite,9,technical
+135,JavaScript,6,technical
+135,Git,8,technical
+135,Decision Making,5,soft
+135,Adaptability,9,soft
+135,Mentoring,7,soft
+135,Strategic Thinking,9,soft
+135,Supply Chain,4,business
+136,IoT,10,technical
+136,Kubernetes,9,technical
+136,Git,8,technical
+136,R,8,technical
+136,Docker,10,technical
+136,Conflict Resolution,9,soft
+136,Critical Thinking,8,soft
+136,Mentoring,5,soft
+136,Client Management,8,business
+136,Marketing Strategy,4,business
+136,Supply Chain,5,business
+137,Embedded Systems,7,technical
+137,Excel,7,technical
+137,Kubernetes,6,technical
+137,Data Analysis,5,technical
+137,Unreal Engine,7,technical
+137,3D Modeling,5,technical
+137,Adaptability,6,soft
+137,Mentoring,6,soft
+137,Creativity,5,soft
+137,Communication,7,soft
+137,Agile,6,business
+138,NLP,8,technical
+138,Jenkins,10,technical
+138,C++,8,technical
+138,AutoCAD,5,technical
+138,TensorFlow,9,technical
+138,Python,9,technical
+138,Mentoring,9,soft
+138,Creativity,6,soft
+138,Strategic Thinking,7,soft
+138,Project Management,8,business
+138,Supply Chain,3,business
+139,Java,8,technical
+139,JavaScript,5,technical
+139,Git,6,technical
+139,TypeScript,10,technical
+139,Terraform,10,technical
+139,Spark,9,technical
+139,Time Management,9,soft
+139,Presentation Skills,8,soft
+139,Negotiation,5,soft
+139,Problem Solving,4,soft
+139,Project Management,4,business
+139,Operations Management,6,business
+140,Spark,7,technical
+140,JavaScript,5,technical
+140,Blockchain,5,technical
+140,Node.js,7,technical
+140,Problem Solving,5,soft
+140,Decision Making,9,soft
+140,Adaptability,6,soft
+140,Client Management,4,business
+141,Linux,9,technical
+141,Computer Vision,6,technical
+141,Python,6,technical
+141,Leadership,6,soft
+141,Negotiation,8,soft
+141,Mentoring,8,soft
+141,Emotional Intelligence,5,soft
+141,Sales,8,business
+141,Consulting,8,business
+142,Terraform,5,technical
+142,Unity,7,technical
+142,GCP,6,technical
+142,TensorFlow,5,technical
+142,Hadoop,6,technical
+142,Conflict Resolution,7,soft
+142,Adaptability,5,soft
+142,Critical Thinking,4,soft
+142,Sales,7,business
+143,TensorFlow,8,technical
+143,SQL,6,technical
+143,Computer Vision,9,technical
+143,Adobe Creative Suite,8,technical
+143,Strategic Thinking,9,soft
+143,Time Management,7,soft
+143,Teamwork,9,soft
+143,Communication,5,soft
+143,Business Analysis,7,business
+143,Marketing Strategy,4,business
+143,Product Strategy,7,business
+144,Hadoop,8,technical
+144,Rust,6,technical
+144,Selenium,7,technical
+144,Presentation Skills,9,soft
+144,Time Management,4,soft
+144,Conflict Resolution,9,soft
+144,Agile,8,business
+144,Product Strategy,5,business
+145,IoT,9,technical
+145,Power BI,10,technical
+145,Terraform,6,technical
+145,Spark,10,technical
+145,Decision Making,6,soft
+145,Critical Thinking,8,soft
+145,Creativity,9,soft
+145,Mentoring,7,soft
+145,Financial Modeling,3,business
+146,Unity,8,technical
+146,AutoCAD,7,technical
+146,Rust,8,technical
+146,Time Management,4,soft
+146,Conflict Resolution,6,soft
+146,Presentation Skills,5,soft
+146,Agile,4,business
+146,Project Management,7,business
+147,Selenium,6,technical
+147,Unreal Engine,5,technical
+147,3D Modeling,5,technical
+147,Kotlin,7,technical
+147,React,9,technical
+147,Problem Solving,6,soft
+147,Time Management,6,soft
+147,Scrum,4,business
+148,Go,9,technical
+148,Jenkins,5,technical
+148,Power BI,7,technical
+148,JavaScript,5,technical
+148,Rust,8,technical
+148,Unity,9,technical
+148,Strategic Thinking,6,soft
+148,Critical Thinking,4,soft
+148,Time Management,6,soft
+148,Project Management,4,business
+148,Risk Management,7,business
+148,Supply Chain,7,business
+149,Statistics,6,technical
+149,AWS,9,technical
+149,React,9,technical
+149,Jenkins,5,technical
+149,Data Analysis,6,technical
+149,Computer Vision,6,technical
+149,Teamwork,4,soft
+149,Time Management,8,soft
+149,Negotiation,7,soft
+149,Creativity,4,soft
+149,Project Management,8,business
+149,Product Strategy,5,business
+150,Spark,9,technical
+150,Kubernetes,10,technical
+150,Tableau,7,technical
+150,C++,9,technical
+150,Time Management,7,soft
+150,Emotional Intelligence,6,soft
+150,Supply Chain,8,business
+151,Kubernetes,9,technical
+151,Unity,9,technical
+151,Unreal Engine,7,technical
+151,Machine Learning,6,technical
+151,R,5,technical
+151,Problem Solving,7,soft
+151,Negotiation,7,soft
+151,Teamwork,6,soft
+151,Creativity,5,soft
+151,Agile,4,business
+151,Business Analysis,7,business
+152,Azure,8,technical
+152,Rust,10,technical
+152,FastAPI,5,technical
+152,SQL,5,technical
+152,Communication,4,soft
+152,Decision Making,5,soft
+152,Time Management,4,soft
+152,Adaptability,4,soft
+152,Consulting,8,business
+153,Adobe Creative Suite,6,technical
+153,FastAPI,7,technical
+153,Selenium,6,technical
+153,Mentoring,9,soft
+153,Decision Making,4,soft
+153,Negotiation,5,soft
+153,Communication,8,soft
+153,Market Research,8,business
+154,Computer Vision,10,technical
+154,AWS,7,technical
+154,Data Analysis,6,technical
+154,Django,5,technical
+154,C++,10,technical
+154,Power BI,8,technical
+154,Presentation Skills,7,soft
+154,Leadership,7,soft
+154,Client Management,3,business
+154,Supply Chain,3,business
+154,Market Research,4,business
+155,Terraform,10,technical
+155,TypeScript,5,technical
+155,C++,6,technical
+155,Tableau,8,technical
+155,Emotional Intelligence,6,soft
+155,Presentation Skills,5,soft
+155,Financial Modeling,7,business
+156,Selenium,8,technical
+156,Deep Learning,10,technical
+156,Tableau,9,technical
+156,Go,10,technical
+156,Solidity,9,technical
+156,Unity,9,technical
+156,Time Management,8,soft
+156,Mentoring,5,soft
+156,Client Management,6,business
+156,Project Management,5,business
+157,React,8,technical
+157,Java,10,technical
+157,AutoCAD,8,technical
+157,GCP,9,technical
+157,JavaScript,9,technical
+157,Mentoring,6,soft
+157,Adaptability,4,soft
+157,Operations Management,7,business
+157,Sales,3,business
+158,R,7,technical
+158,Blockchain,5,technical
+158,Git,9,technical
+158,Decision Making,5,soft
+158,Negotiation,6,soft
+158,Time Management,4,soft
+158,Adaptability,9,soft
+158,Market Research,5,business
+158,Financial Modeling,6,business
+158,Client Management,8,business
+159,Computer Vision,10,technical
+159,Kubernetes,6,technical
+159,AWS,7,technical
+159,Presentation Skills,5,soft
+159,Emotional Intelligence,4,soft
+159,Critical Thinking,5,soft
+159,Adaptability,5,soft
+159,Project Management,4,business
+160,Solidity,9,technical
+160,Terraform,10,technical
+160,Figma,9,technical
+160,Go,9,technical
+160,Teamwork,4,soft
+160,Time Management,5,soft
+160,Risk Management,3,business
+161,TypeScript,6,technical
+161,Unreal Engine,7,technical
+161,3D Modeling,9,technical
+161,Adaptability,6,soft
+161,Teamwork,9,soft
+161,Presentation Skills,4,soft
+161,Conflict Resolution,8,soft
+161,Market Research,6,business
+161,Business Analysis,3,business
+161,Sales,6,business
+162,Java,10,technical
+162,Spark,8,technical
+162,TypeScript,10,technical
+162,IoT,6,technical
+162,Node.js,5,technical
+162,Adaptability,6,soft
+162,Critical Thinking,6,soft
+162,Presentation Skills,8,soft
+162,Agile,4,business
+162,Entrepreneurship,7,business
+162,Scrum,8,business
+163,React,8,technical
+163,TypeScript,9,technical
+163,NLP,7,technical
+163,Networking,6,technical
+163,Leadership,8,soft
+163,Creativity,4,soft
+163,Problem Solving,4,soft
+163,Operations Management,6,business
+163,Client Management,8,business
+163,Product Strategy,6,business
+164,Unity,10,technical
+164,FastAPI,9,technical
+164,Selenium,7,technical
+164,Deep Learning,5,technical
+164,Data Analysis,5,technical
+164,Negotiation,5,soft
+164,Communication,7,soft
+164,Strategic Thinking,6,soft
+164,Creativity,8,soft
+164,Supply Chain,7,business
+164,Consulting,8,business
+165,Networking,6,technical
+165,Spark,7,technical
+165,Docker,10,technical
+165,Adobe Creative Suite,8,technical
+165,GCP,6,technical
+165,Data Analysis,9,technical
+165,Strategic Thinking,7,soft
+165,Presentation Skills,4,soft
+165,Mentoring,5,soft
+165,Scrum,4,business
+165,Project Management,4,business
+166,PyTorch,5,technical
+166,Hadoop,7,technical
+166,Tableau,5,technical
+166,Unity,7,technical
+166,Presentation Skills,7,soft
+166,Mentoring,6,soft
+166,Leadership,8,soft
+166,Entrepreneurship,3,business
+167,FastAPI,10,technical
+167,React,6,technical
+167,Deep Learning,5,technical
+167,NLP,7,technical
+167,AWS,8,technical
+167,IoT,8,technical
+167,Conflict Resolution,6,soft
+167,Decision Making,9,soft
+167,Risk Management,4,business
+168,Azure,9,technical
+168,Kotlin,8,technical
+168,Rust,7,technical
+168,Unity,9,technical
+168,Hadoop,5,technical
+168,PyTorch,9,technical
+168,Leadership,8,soft
+168,Communication,4,soft
+168,Client Management,6,business
+168,Product Strategy,3,business
+169,Data Analysis,5,technical
+169,AutoCAD,5,technical
+169,Java,6,technical
+169,Python,10,technical
+169,NLP,8,technical
+169,Time Management,9,soft
+169,Conflict Resolution,8,soft
+169,Adaptability,9,soft
+169,Presentation Skills,7,soft
+169,Financial Modeling,7,business
+170,Django,5,technical
+170,AWS,5,technical
+170,Solidity,10,technical
+170,NLP,10,technical
+170,TypeScript,8,technical
+170,Git,8,technical
+170,Strategic Thinking,8,soft
+170,Time Management,9,soft
+170,Conflict Resolution,8,soft
+170,Emotional Intelligence,6,soft
+170,Project Management,6,business
+171,3D Modeling,10,technical
+171,Excel,8,technical
+171,Rust,8,technical
+171,AWS,10,technical
+171,Jenkins,10,technical
+171,Conflict Resolution,5,soft
+171,Creativity,8,soft
+171,Decision Making,5,soft
+171,Time Management,6,soft
+171,Operations Management,8,business
+171,Entrepreneurship,6,business
+171,Agile,4,business
+172,Figma,5,technical
+172,Cybersecurity,8,technical
+172,3D Modeling,8,technical
+172,R,5,technical
+172,Selenium,5,technical
+172,Decision Making,8,soft
+172,Emotional Intelligence,4,soft
+172,Market Research,7,business
+172,Client Management,3,business
+172,Project Management,4,business
+173,Computer Vision,8,technical
+173,TensorFlow,8,technical
+173,Rust,8,technical
+173,Data Analysis,9,technical
+173,Decision Making,6,soft
+173,Presentation Skills,4,soft
+173,Sales,3,business
+173,Scrum,8,business
+173,Consulting,7,business
+174,FastAPI,10,technical
+174,AutoCAD,7,technical
+174,Networking,10,technical
+174,Terraform,8,technical
+174,IoT,6,technical
+174,Statistics,7,technical
+174,Leadership,6,soft
+174,Communication,7,soft
+174,Negotiation,9,soft
+174,Operations Management,7,business
+174,Entrepreneurship,7,business
+174,Scrum,5,business
+175,Terraform,9,technical
+175,Blockchain,9,technical
+175,Solidity,6,technical
+175,Selenium,7,technical
+175,Embedded Systems,7,technical
+175,3D Modeling,7,technical
+175,Presentation Skills,8,soft
+175,Decision Making,9,soft
+175,Conflict Resolution,5,soft
+175,Operations Management,6,business
+176,React,6,technical
+176,Kotlin,10,technical
+176,Figma,9,technical
+176,Rust,9,technical
+176,Tableau,5,technical
+176,Excel,10,technical
+176,Critical Thinking,9,soft
+176,Time Management,5,soft
+176,Strategic Thinking,8,soft
+176,Communication,6,soft
+176,Entrepreneurship,7,business
+176,Agile,6,business
+177,Jenkins,10,technical
+177,Cybersecurity,8,technical
+177,Rust,8,technical
+177,Spark,10,technical
+177,Figma,8,technical
+177,Problem Solving,6,soft
+177,Strategic Thinking,4,soft
+177,Conflict Resolution,8,soft
+177,Supply Chain,6,business
+177,Risk Management,6,business
+178,PyTorch,8,technical
+178,Selenium,5,technical
+178,Blockchain,9,technical
+178,Emotional Intelligence,8,soft
+178,Creativity,4,soft
+178,Adaptability,7,soft
+178,Market Research,3,business
+179,PyTorch,9,technical
+179,Spark,6,technical
+179,Cybersecurity,8,technical
+179,Negotiation,8,soft
+179,Decision Making,7,soft
+179,Agile,5,business
+180,Excel,5,technical
+180,Networking,8,technical
+180,AWS,7,technical
+180,IoT,9,technical
+180,React,7,technical
+180,Python,10,technical
+180,Adaptability,9,soft
+180,Creativity,5,soft
+180,Risk Management,7,business
+181,Python,8,technical
+181,Unity,9,technical
+181,Node.js,10,technical
+181,Conflict Resolution,8,soft
+181,Time Management,4,soft
+181,Decision Making,9,soft
+181,Adaptability,9,soft
+181,Agile,3,business
+181,Client Management,8,business
+182,Embedded Systems,9,technical
+182,NLP,9,technical
+182,Go,8,technical
+182,Kubernetes,6,technical
+182,Negotiation,9,soft
+182,Critical Thinking,9,soft
+182,Risk Management,8,business
+183,Jenkins,9,technical
+183,TensorFlow,8,technical
+183,TypeScript,7,technical
+183,Kubernetes,5,technical
+183,Computer Vision,8,technical
+183,Critical Thinking,4,soft
+183,Creativity,9,soft
+183,Leadership,5,soft
+183,Emotional Intelligence,9,soft
+183,Product Strategy,3,business
+184,JavaScript,10,technical
+184,Deep Learning,5,technical
+184,GCP,6,technical
+184,Communication,7,soft
+184,Decision Making,4,soft
+184,Financial Modeling,7,business
+185,C++,9,technical
+185,Blockchain,6,technical
+185,Django,10,technical
+185,Negotiation,7,soft
+185,Teamwork,9,soft
+185,Creativity,8,soft
+185,Adaptability,7,soft
+185,Scrum,3,business
+185,Business Analysis,3,business
+185,Entrepreneurship,4,business
+186,Excel,7,technical
+186,Cybersecurity,9,technical
+186,Unreal Engine,7,technical
+186,Git,8,technical
+186,Blockchain,7,technical
+186,Solidity,6,technical
+186,Leadership,7,soft
+186,Time Management,5,soft
+186,Decision Making,4,soft
+186,Communication,9,soft
+186,Business Analysis,6,business
+186,Operations Management,7,business
+186,Entrepreneurship,4,business
+187,Rust,5,technical
+187,Deep Learning,7,technical
+187,IoT,6,technical
+187,Teamwork,5,soft
+187,Time Management,6,soft
+187,Consulting,4,business
+187,Marketing Strategy,7,business
+187,Supply Chain,7,business
+188,C++,7,technical
+188,React,8,technical
+188,Figma,9,technical
+188,Deep Learning,8,technical
+188,IoT,6,technical
+188,Terraform,7,technical
+188,Conflict Resolution,7,soft
+188,Creativity,9,soft
+188,Negotiation,7,soft
+188,Mentoring,7,soft
+188,Financial Modeling,8,business
+188,Risk Management,7,business
+188,Product Strategy,8,business
+189,Docker,5,technical
+189,IoT,7,technical
+189,C++,9,technical
+189,Linux,9,technical
+189,Negotiation,6,soft
+189,Presentation Skills,5,soft
+189,Leadership,4,soft
+189,Agile,3,business
+190,TensorFlow,8,technical
+190,Jenkins,6,technical
+190,Terraform,9,technical
+190,FastAPI,9,technical
+190,Decision Making,7,soft
+190,Negotiation,9,soft
+190,Mentoring,7,soft
+190,Marketing Strategy,3,business
+191,Cybersecurity,8,technical
+191,Solidity,5,technical
+191,NLP,9,technical
+191,Deep Learning,8,technical
+191,FastAPI,6,technical
+191,Time Management,7,soft
+191,Leadership,9,soft
+191,Creativity,6,soft
+191,Emotional Intelligence,4,soft
+191,Scrum,7,business
+191,Agile,4,business
+191,Supply Chain,3,business
+192,Solidity,8,technical
+192,Azure,7,technical
+192,Blockchain,6,technical
+192,Django,5,technical
+192,Figma,6,technical
+192,Unity,8,technical
+192,Leadership,7,soft
+192,Strategic Thinking,8,soft
+192,Consulting,5,business
+192,Business Analysis,7,business
+192,Client Management,6,business
+193,Jenkins,8,technical
+193,FastAPI,9,technical
+193,Tableau,5,technical
+193,Creativity,8,soft
+193,Leadership,6,soft
+193,Decision Making,7,soft
+193,Strategic Thinking,7,soft
+193,Scrum,7,business
+193,Financial Modeling,3,business
+193,Business Analysis,6,business
+194,Terraform,5,technical
+194,NLP,10,technical
+194,React,7,technical
+194,C++,6,technical
+194,3D Modeling,8,technical
+194,Creativity,5,soft
+194,Problem Solving,9,soft
+194,Project Management,4,business
+194,Supply Chain,6,business
+194,Client Management,8,business
+195,Figma,10,technical
+195,R,6,technical
+195,GCP,9,technical
+195,MATLAB,6,technical
+195,Mentoring,7,soft
+195,Negotiation,7,soft
+195,Agile,4,business
+195,Business Analysis,3,business
+196,Rust,10,technical
+196,Git,8,technical
+196,Node.js,5,technical
+196,Embedded Systems,7,technical
+196,Unreal Engine,5,technical
+196,GCP,9,technical
+196,Mentoring,8,soft
+196,Emotional Intelligence,9,soft
+196,Time Management,9,soft
+196,Adaptability,5,soft
+196,Client Management,3,business
+196,Risk Management,4,business
+196,Operations Management,3,business
+197,AutoCAD,10,technical
+197,TypeScript,10,technical
+197,3D Modeling,6,technical
+197,PyTorch,9,technical
+197,Unity,8,technical
+197,Negotiation,5,soft
+197,Creativity,7,soft
+197,Supply Chain,3,business
+198,React,9,technical
+198,Power BI,10,technical
+198,Statistics,8,technical
+198,Data Analysis,6,technical
+198,Figma,8,technical
+198,Communication,7,soft
+198,Decision Making,4,soft
+198,Adaptability,6,soft
+198,Risk Management,4,business
+198,Client Management,7,business
+199,React,8,technical
+199,Django,7,technical
+199,Spark,10,technical
+199,Creativity,7,soft
+199,Negotiation,9,soft
+199,Conflict Resolution,9,soft
+199,Marketing Strategy,8,business
+199,Operations Management,6,business
+199,Project Management,6,business
+200,Azure,7,technical
+200,Figma,10,technical
+200,AutoCAD,8,technical
+200,3D Modeling,10,technical
+200,Deep Learning,5,technical
+200,Blockchain,5,technical
+200,Presentation Skills,6,soft
+200,Emotional Intelligence,5,soft
+200,Decision Making,6,soft
+200,Operations Management,6,business
+200,Business Analysis,8,business
+200,Entrepreneurship,5,business
+201,SQL,5,technical
+201,AWS,7,technical
+201,Deep Learning,5,technical
+201,Creativity,7,soft
+201,Communication,7,soft
+201,Emotional Intelligence,9,soft
+201,Critical Thinking,4,soft
+201,Project Management,3,business
+202,Unreal Engine,6,technical
+202,NLP,5,technical
+202,Jenkins,9,technical
+202,Leadership,8,soft
+202,Strategic Thinking,6,soft
+202,Operations Management,4,business
+202,Consulting,5,business
+203,Selenium,8,technical
+203,Figma,5,technical
+203,JavaScript,7,technical
+203,Rust,10,technical
+203,Negotiation,7,soft
+203,Strategic Thinking,4,soft
+203,Time Management,7,soft
+203,Problem Solving,9,soft
+203,Client Management,4,business
+203,Business Analysis,4,business
+203,Market Research,8,business
+204,Docker,7,technical
+204,Go,10,technical
+204,AWS,9,technical
+204,SQL,6,technical
+204,Spark,10,technical
+204,Jenkins,5,technical
+204,Emotional Intelligence,5,soft
+204,Creativity,6,soft
+204,Product Strategy,7,business
+205,Azure,5,technical
+205,Figma,7,technical
+205,Unreal Engine,10,technical
+205,Emotional Intelligence,7,soft
+205,Time Management,6,soft
+205,Presentation Skills,9,soft
+205,Critical Thinking,7,soft
+205,Project Management,5,business
+205,Consulting,4,business
+206,React,8,technical
+206,Solidity,7,technical
+206,Rust,6,technical
+206,Statistics,6,technical
+206,Unreal Engine,6,technical
+206,Decision Making,9,soft
+206,Conflict Resolution,9,soft
+206,Critical Thinking,4,soft
+206,Marketing Strategy,3,business
+206,Operations Management,8,business
+206,Risk Management,4,business
+207,IoT,5,technical
+207,Statistics,5,technical
+207,Machine Learning,8,technical
+207,Python,10,technical
+207,Go,10,technical
+207,Selenium,9,technical
+207,Critical Thinking,8,soft
+207,Communication,8,soft
+207,Emotional Intelligence,7,soft
+207,Financial Modeling,3,business
+207,Operations Management,7,business
+207,Market Research,4,business
+208,IoT,7,technical
+208,React,5,technical
+208,SQL,5,technical
+208,MATLAB,5,technical
+208,Negotiation,5,soft
+208,Teamwork,7,soft
+208,Creativity,9,soft
+208,Mentoring,4,soft
+208,Business Analysis,5,business
+209,IoT,7,technical
+209,React,10,technical
+209,NLP,8,technical
+209,Excel,10,technical
+209,SQL,6,technical
+209,Negotiation,9,soft
+209,Critical Thinking,9,soft
+209,Leadership,6,soft
+209,Supply Chain,8,business
+209,Operations Management,4,business
+210,Adobe Creative Suite,9,technical
+210,Jenkins,8,technical
+210,Azure,5,technical
+210,Negotiation,9,soft
+210,Creativity,8,soft
+210,Market Research,5,business
+211,Computer Vision,8,technical
+211,Selenium,7,technical
+211,Excel,8,technical
+211,Node.js,9,technical
+211,Teamwork,9,soft
+211,Mentoring,5,soft
+211,Adaptability,6,soft
+211,Negotiation,9,soft
+211,Market Research,6,business
+211,Agile,5,business
+211,Financial Modeling,3,business
+212,3D Modeling,9,technical
+212,Adobe Creative Suite,8,technical
+212,Unity,6,technical
+212,Cybersecurity,10,technical
+212,JavaScript,9,technical
+212,Mentoring,5,soft
+212,Critical Thinking,4,soft
+212,Marketing Strategy,7,business
+212,Market Research,5,business
+212,Scrum,3,business
+213,R,9,technical
+213,Data Analysis,6,technical
+213,Tableau,8,technical
+213,Django,5,technical
+213,SQL,8,technical
+213,Adobe Creative Suite,5,technical
+213,Problem Solving,6,soft
+213,Decision Making,5,soft
+213,Presentation Skills,7,soft
+213,Product Strategy,5,business
+214,Rust,5,technical
+214,GCP,5,technical
+214,NLP,5,technical
+214,Figma,6,technical
+214,Deep Learning,6,technical
+214,Hadoop,7,technical
+214,Negotiation,5,soft
+214,Communication,4,soft
+214,Decision Making,9,soft
+214,Presentation Skills,6,soft
+214,Product Strategy,3,business
+214,Risk Management,6,business
+214,Operations Management,6,business
+215,Django,5,technical
+215,Kotlin,5,technical
+215,Data Analysis,8,technical
+215,Java,8,technical
+215,Networking,9,technical
+215,Hadoop,7,technical
+215,Conflict Resolution,5,soft
+215,Presentation Skills,5,soft
+215,Marketing Strategy,6,business
+215,Product Strategy,3,business
+216,Terraform,9,technical
+216,Machine Learning,9,technical
+216,Hadoop,7,technical
+216,Blockchain,6,technical
+216,Presentation Skills,8,soft
+216,Teamwork,7,soft
+216,Critical Thinking,4,soft
+216,Entrepreneurship,4,business
+216,Agile,8,business
+217,Power BI,9,technical
+217,Computer Vision,5,technical
+217,Adobe Creative Suite,6,technical
+217,Emotional Intelligence,5,soft
+217,Teamwork,6,soft
+217,Conflict Resolution,4,soft
+217,Risk Management,3,business
+218,Kubernetes,10,technical
+218,Rust,6,technical
+218,TypeScript,6,technical
+218,Negotiation,6,soft
+218,Leadership,9,soft
+218,Communication,8,soft
+218,Presentation Skills,6,soft
+218,Marketing Strategy,3,business
+219,Jenkins,8,technical
+219,Data Analysis,6,technical
+219,Machine Learning,8,technical
+219,Kotlin,6,technical
+219,Power BI,6,technical
+219,SQL,6,technical
+219,Emotional Intelligence,9,soft
+219,Time Management,5,soft
+219,Supply Chain,5,business
+219,Financial Modeling,4,business
+219,Project Management,4,business
+220,Terraform,5,technical
+220,Git,6,technical
+220,Selenium,6,technical
+220,Time Management,8,soft
+220,Decision Making,7,soft
+220,Market Research,5,business
+220,Scrum,6,business
+220,Financial Modeling,4,business
+221,AWS,9,technical
+221,Linux,7,technical
+221,C++,5,technical
+221,Creativity,4,soft
+221,Leadership,8,soft
+221,Scrum,4,business
+222,Kotlin,7,technical
+222,SQL,7,technical
+222,GCP,8,technical
+222,Rust,8,technical
+222,Node.js,8,technical
+222,Deep Learning,10,technical
+222,Adaptability,6,soft
+222,Emotional Intelligence,5,soft
+222,Decision Making,9,soft
+222,Presentation Skills,5,soft
+222,Product Strategy,7,business
+222,Entrepreneurship,6,business
+223,PyTorch,10,technical
+223,FastAPI,6,technical
+223,TensorFlow,5,technical
+223,TypeScript,10,technical
+223,Conflict Resolution,4,soft
+223,Problem Solving,9,soft
+223,Adaptability,7,soft
+223,Mentoring,6,soft
+223,Project Management,3,business
+223,Operations Management,8,business
+224,Data Analysis,10,technical
+224,Unity,7,technical
+224,Excel,9,technical
+224,MATLAB,9,technical
+224,Teamwork,5,soft
+224,Conflict Resolution,7,soft
+224,Entrepreneurship,5,business
+224,Scrum,3,business
+225,Cybersecurity,7,technical
+225,Python,6,technical
+225,Spark,9,technical
+225,Critical Thinking,4,soft
+225,Presentation Skills,5,soft
+225,Financial Modeling,3,business
+226,Unity,6,technical
+226,Excel,6,technical
+226,SQL,10,technical
+226,Embedded Systems,10,technical
+226,Selenium,6,technical
+226,Decision Making,5,soft
+226,Conflict Resolution,8,soft
+226,Client Management,8,business
+227,Kubernetes,5,technical
+227,Solidity,6,technical
+227,Machine Learning,10,technical
+227,Linux,8,technical
+227,SQL,7,technical
+227,Time Management,7,soft
+227,Teamwork,9,soft
+227,Entrepreneurship,4,business
+228,React,5,technical
+228,Solidity,6,technical
+228,NLP,8,technical
+228,Strategic Thinking,4,soft
+228,Time Management,6,soft
+228,Presentation Skills,7,soft
+228,Sales,7,business
+228,Supply Chain,6,business
+229,Java,7,technical
+229,Spark,7,technical
+229,Unity,10,technical
+229,Data Analysis,6,technical
+229,Leadership,4,soft
+229,Problem Solving,6,soft
+229,Product Strategy,3,business
+230,Jenkins,6,technical
+230,Terraform,8,technical
+230,GCP,6,technical
+230,Python,8,technical
+230,Strategic Thinking,9,soft
+230,Creativity,7,soft
+230,Leadership,6,soft
+230,Client Management,6,business
+230,Operations Management,4,business
+230,Project Management,8,business
+231,Go,9,technical
+231,Node.js,9,technical
+231,Excel,6,technical
+231,Data Analysis,9,technical
+231,Machine Learning,8,technical
+231,Spark,8,technical
+231,Teamwork,9,soft
+231,Strategic Thinking,7,soft
+231,Presentation Skills,9,soft
+231,Conflict Resolution,6,soft
+231,Operations Management,3,business
+231,Risk Management,3,business
+232,TensorFlow,7,technical
+232,Figma,8,technical
+232,AWS,10,technical
+232,Kubernetes,6,technical
+232,3D Modeling,5,technical
+232,Docker,8,technical
+232,Communication,4,soft
+232,Mentoring,5,soft
+232,Consulting,7,business
+232,Marketing Strategy,8,business
+233,GCP,5,technical
+233,FastAPI,10,technical
+233,SQL,9,technical
+233,Java,6,technical
+233,Data Analysis,5,technical
+233,Emotional Intelligence,8,soft
+233,Conflict Resolution,7,soft
+233,Negotiation,4,soft
+233,Leadership,9,soft
+233,Operations Management,4,business
+234,FastAPI,8,technical
+234,NLP,5,technical
+234,R,8,technical
+234,Leadership,4,soft
+234,Time Management,5,soft
+234,Presentation Skills,9,soft
+234,Product Strategy,5,business
+234,Entrepreneurship,8,business
+235,Unreal Engine,6,technical
+235,Rust,5,technical
+235,Kubernetes,7,technical
+235,Power BI,10,technical
+235,Negotiation,6,soft
+235,Presentation Skills,7,soft
+235,Operations Management,6,business
+235,Consulting,7,business
+235,Sales,6,business
+236,IoT,6,technical
+236,Adobe Creative Suite,7,technical
+236,Linux,8,technical
+236,NLP,6,technical
+236,Java,7,technical
+236,Go,6,technical
+236,Leadership,6,soft
+236,Critical Thinking,6,soft
+236,Presentation Skills,5,soft
+236,Consulting,3,business
+236,Marketing Strategy,5,business
+236,Agile,8,business
+237,Java,8,technical
+237,AWS,7,technical
+237,Hadoop,6,technical
+237,IoT,8,technical
+237,Solidity,5,technical
+237,Python,9,technical
+237,Mentoring,4,soft
+237,Negotiation,6,soft
+237,Supply Chain,6,business
+237,Project Management,3,business
+237,Agile,6,business
+238,Unreal Engine,5,technical
+238,TypeScript,7,technical
+238,Docker,5,technical
+238,JavaScript,7,technical
+238,Go,7,technical
+238,Conflict Resolution,6,soft
+238,Emotional Intelligence,9,soft
+238,Decision Making,5,soft
+238,Adaptability,5,soft
+238,Risk Management,6,business
+239,Python,8,technical
+239,3D Modeling,5,technical
+239,FastAPI,7,technical
+239,Excel,6,technical
+239,Deep Learning,9,technical
+239,Django,9,technical
+239,Negotiation,6,soft
+239,Strategic Thinking,6,soft
+239,Operations Management,6,business
+240,FastAPI,9,technical
+240,Kotlin,8,technical
+240,NLP,9,technical
+240,Creativity,6,soft
+240,Communication,6,soft
+240,Time Management,4,soft
+240,Project Management,6,business
+240,Supply Chain,8,business
+241,React,10,technical
+241,FastAPI,9,technical
+241,Linux,7,technical
+241,Embedded Systems,10,technical
+241,AWS,5,technical
+241,Leadership,9,soft
+241,Problem Solving,8,soft
+241,Negotiation,7,soft
+241,Operations Management,5,business
+242,Azure,8,technical
+242,Terraform,10,technical
+242,Git,7,technical
+242,Statistics,9,technical
+242,Teamwork,7,soft
+242,Presentation Skills,6,soft
+242,Marketing Strategy,6,business
+243,AutoCAD,10,technical
+243,Statistics,7,technical
+243,Adobe Creative Suite,7,technical
+243,Node.js,8,technical
+243,Docker,9,technical
+243,Adaptability,4,soft
+243,Teamwork,8,soft
+243,Strategic Thinking,8,soft
+243,Critical Thinking,9,soft
+243,Marketing Strategy,3,business
+243,Market Research,6,business
+243,Risk Management,6,business
+244,3D Modeling,10,technical
+244,Hadoop,7,technical
+244,MATLAB,6,technical
+244,Kotlin,10,technical
+244,SQL,6,technical
+244,Adaptability,6,soft
+244,Emotional Intelligence,5,soft
+244,Leadership,4,soft
+244,Sales,8,business
+244,Marketing Strategy,8,business
+244,Business Analysis,6,business
+245,Data Analysis,5,technical
+245,Excel,8,technical
+245,Computer Vision,5,technical
+245,Java,6,technical
+245,MATLAB,9,technical
+245,Mentoring,5,soft
+245,Teamwork,8,soft
+245,Decision Making,8,soft
+245,Marketing Strategy,7,business
+245,Scrum,7,business
+246,Unity,10,technical
+246,Embedded Systems,5,technical
+246,Kotlin,8,technical
+246,Azure,9,technical
+246,Spark,10,technical
+246,Jenkins,6,technical
+246,Leadership,4,soft
+246,Mentoring,5,soft
+246,Risk Management,3,business
+247,Blockchain,8,technical
+247,Tableau,8,technical
+247,Machine Learning,10,technical
+247,3D Modeling,5,technical
+247,Kubernetes,8,technical
+247,Adaptability,4,soft
+247,Strategic Thinking,6,soft
+247,Mentoring,7,soft
+247,Problem Solving,4,soft
+247,Risk Management,6,business
+248,Azure,8,technical
+248,NLP,8,technical
+248,C++,8,technical
+248,IoT,9,technical
+248,Presentation Skills,9,soft
+248,Problem Solving,8,soft
+248,Emotional Intelligence,9,soft
+248,Client Management,8,business
+248,Financial Modeling,5,business
+248,Scrum,7,business
+249,R,8,technical
+249,Unreal Engine,6,technical
+249,Statistics,10,technical
+249,Emotional Intelligence,5,soft
+249,Negotiation,5,soft
+249,Financial Modeling,6,business
+249,Sales,8,business
+250,Data Analysis,9,technical
+250,Embedded Systems,5,technical
+250,Deep Learning,6,technical
+250,C++,9,technical
+250,Teamwork,4,soft
+250,Leadership,7,soft
+250,Business Analysis,7,business
+250,Project Management,7,business
+251,PyTorch,10,technical
+251,Tableau,5,technical
+251,C++,7,technical
+251,Solidity,5,technical
+251,Networking,8,technical
+251,Emotional Intelligence,8,soft
+251,Conflict Resolution,7,soft
+251,Mentoring,5,soft
+251,Leadership,6,soft
+251,Operations Management,3,business
+252,Data Analysis,9,technical
+252,TypeScript,5,technical
+252,PyTorch,6,technical
+252,TensorFlow,8,technical
+252,SQL,10,technical
+252,Decision Making,8,soft
+252,Mentoring,8,soft
+252,Project Management,3,business
+252,Consulting,8,business
+253,Adobe Creative Suite,9,technical
+253,Kubernetes,5,technical
+253,GCP,5,technical
+253,Unreal Engine,7,technical
+253,AutoCAD,8,technical
+253,Conflict Resolution,4,soft
+253,Emotional Intelligence,5,soft
+253,Time Management,5,soft
+253,Teamwork,8,soft
+253,Business Analysis,5,business
+254,Spark,7,technical
+254,Linux,9,technical
+254,Java,6,technical
+254,Cybersecurity,5,technical
+254,Git,7,technical
+254,Conflict Resolution,8,soft
+254,Strategic Thinking,7,soft
+254,Market Research,8,business
+254,Product Strategy,8,business
+254,Consulting,3,business
+255,Python,7,technical
+255,Go,7,technical
+255,Azure,6,technical
+255,Solidity,8,technical
+255,3D Modeling,8,technical
+255,Communication,4,soft
+255,Time Management,6,soft
+255,Mentoring,7,soft
+255,Strategic Thinking,9,soft
+255,Market Research,6,business
+255,Client Management,3,business
+255,Business Analysis,7,business
+256,Linux,6,technical
+256,AutoCAD,7,technical
+256,Selenium,5,technical
+256,JavaScript,5,technical
+256,Cybersecurity,9,technical
+256,Time Management,8,soft
+256,Leadership,4,soft
+256,Business Analysis,7,business
+256,Entrepreneurship,5,business
+256,Marketing Strategy,8,business
+257,Blockchain,8,technical
+257,JavaScript,10,technical
+257,3D Modeling,5,technical
+257,Jenkins,5,technical
+257,Kotlin,6,technical
+257,Emotional Intelligence,8,soft
+257,Negotiation,9,soft
+257,Client Management,6,business
+257,Operations Management,7,business
+258,Statistics,6,technical
+258,Computer Vision,8,technical
+258,TensorFlow,10,technical
+258,Solidity,9,technical
+258,Rust,10,technical
+258,AutoCAD,6,technical
+258,Emotional Intelligence,6,soft
+258,Teamwork,6,soft
+258,Decision Making,4,soft
+258,Strategic Thinking,4,soft
+258,Product Strategy,6,business
+259,Git,10,technical
+259,Blockchain,5,technical
+259,Cybersecurity,5,technical
+259,Networking,10,technical
+259,R,7,technical
+259,Time Management,9,soft
+259,Adaptability,7,soft
+259,Operations Management,6,business
+259,Market Research,5,business
+260,Jenkins,7,technical
+260,FastAPI,9,technical
+260,Data Analysis,9,technical
+260,Adobe Creative Suite,7,technical
+260,Leadership,6,soft
+260,Creativity,5,soft
+260,Agile,6,business
+260,Financial Modeling,6,business
+260,Market Research,4,business
+261,Tableau,6,technical
+261,Docker,7,technical
+261,SQL,10,technical
+261,Presentation Skills,4,soft
+261,Leadership,9,soft
+261,Creativity,5,soft
+261,Operations Management,5,business
+261,Agile,4,business
+262,Terraform,8,technical
+262,FastAPI,5,technical
+262,Python,8,technical
+262,Negotiation,5,soft
+262,Emotional Intelligence,4,soft
+262,Critical Thinking,7,soft
+262,Conflict Resolution,9,soft
+262,Financial Modeling,8,business
+262,Risk Management,7,business
+262,Product Strategy,4,business
+263,Computer Vision,9,technical
+263,Unity,6,technical
+263,PyTorch,8,technical
+263,Java,5,technical
+263,AWS,9,technical
+263,Kubernetes,7,technical
+263,Teamwork,7,soft
+263,Presentation Skills,7,soft
+263,Creativity,7,soft
+263,Product Strategy,3,business
+263,Entrepreneurship,5,business
+263,Financial Modeling,6,business
+264,AWS,9,technical
+264,React,10,technical
+264,Machine Learning,6,technical
+264,Git,5,technical
+264,Computer Vision,5,technical
+264,FastAPI,5,technical
+264,Decision Making,7,soft
+264,Negotiation,7,soft
+264,Leadership,4,soft
+264,Strategic Thinking,5,soft
+264,Financial Modeling,5,business
+265,Java,7,technical
+265,Azure,10,technical
+265,Kubernetes,9,technical
+265,Excel,8,technical
+265,Django,8,technical
+265,R,7,technical
+265,Adaptability,8,soft
+265,Leadership,6,soft
+265,Critical Thinking,7,soft
+265,Mentoring,6,soft
+265,Entrepreneurship,7,business
+265,Operations Management,4,business
+265,Client Management,6,business
+266,Azure,10,technical
+266,Terraform,9,technical
+266,Git,9,technical
+266,Kotlin,8,technical
+266,JavaScript,5,technical
+266,GCP,7,technical
+266,Conflict Resolution,8,soft
+266,Critical Thinking,7,soft
+266,Decision Making,8,soft
+266,Sales,8,business
+266,Marketing Strategy,4,business
+267,Networking,6,technical
+267,Machine Learning,7,technical
+267,Solidity,9,technical
+267,IoT,10,technical
+267,React,6,technical
+267,Decision Making,8,soft
+267,Emotional Intelligence,8,soft
+267,Conflict Resolution,6,soft
+267,Creativity,7,soft
+267,Sales,5,business
+267,Business Analysis,8,business
+268,Azure,9,technical
+268,Machine Learning,10,technical
+268,Networking,10,technical
+268,NLP,6,technical
+268,Docker,5,technical
+268,MATLAB,9,technical
+268,Problem Solving,6,soft
+268,Leadership,5,soft
+268,Conflict Resolution,6,soft
+268,Critical Thinking,8,soft
+268,Agile,7,business
+268,Scrum,7,business
+268,Consulting,8,business
+269,NLP,8,technical
+269,Deep Learning,10,technical
+269,Hadoop,8,technical
+269,Creativity,8,soft
+269,Teamwork,6,soft
+269,Client Management,4,business
+269,Agile,4,business
+269,Risk Management,8,business
+270,Git,7,technical
+270,R,9,technical
+270,Machine Learning,5,technical
+270,Emotional Intelligence,6,soft
+270,Teamwork,9,soft
+270,Communication,7,soft
+270,Presentation Skills,7,soft
+270,Project Management,8,business
+270,Operations Management,5,business
+271,GCP,9,technical
+271,Selenium,10,technical
+271,React,7,technical
+271,Negotiation,7,soft
+271,Communication,7,soft
+271,Presentation Skills,9,soft
+271,Supply Chain,4,business
+271,Project Management,7,business
+271,Agile,4,business
+272,FastAPI,8,technical
+272,Embedded Systems,5,technical
+272,Machine Learning,10,technical
+272,Critical Thinking,9,soft
+272,Teamwork,9,soft
+272,Entrepreneurship,4,business
+273,FastAPI,10,technical
+273,Unreal Engine,10,technical
+273,Data Analysis,7,technical
+273,Linux,6,technical
+273,Creativity,9,soft
+273,Conflict Resolution,6,soft
+273,Negotiation,4,soft
+273,Decision Making,8,soft
+273,Consulting,4,business
+273,Business Analysis,6,business
+273,Financial Modeling,5,business
+274,Unreal Engine,7,technical
+274,Data Analysis,10,technical
+274,Jenkins,7,technical
+274,NLP,9,technical
+274,Power BI,7,technical
+274,PyTorch,8,technical
+274,Presentation Skills,5,soft
+274,Adaptability,8,soft
+274,Teamwork,4,soft
+274,Communication,7,soft
+274,Product Strategy,7,business
+274,Consulting,6,business
+274,Financial Modeling,7,business
+275,MATLAB,8,technical
+275,Hadoop,6,technical
+275,Machine Learning,7,technical
+275,Python,5,technical
+275,Time Management,9,soft
+275,Negotiation,7,soft
+275,Operations Management,8,business
+275,Business Analysis,6,business
+275,Sales,6,business
+276,Data Analysis,8,technical
+276,SQL,10,technical
+276,Git,6,technical
+276,Adaptability,6,soft
+276,Problem Solving,6,soft
+276,Product Strategy,6,business
+276,Supply Chain,3,business
+277,Hadoop,5,technical
+277,Power BI,6,technical
+277,Selenium,8,technical
+277,Git,9,technical
+277,AutoCAD,8,technical
+277,Machine Learning,10,technical
+277,Leadership,9,soft
+277,Problem Solving,8,soft
+277,Communication,6,soft
+277,Creativity,5,soft
+277,Client Management,7,business
+277,Market Research,8,business
+278,R,10,technical
+278,Rust,8,technical
+278,Jenkins,8,technical
+278,Kotlin,7,technical
+278,Creativity,9,soft
+278,Time Management,8,soft
+278,Business Analysis,7,business
+278,Market Research,7,business
+278,Operations Management,6,business
+279,Machine Learning,8,technical
+279,Solidity,7,technical
+279,Power BI,10,technical
+279,FastAPI,10,technical
+279,Decision Making,9,soft
+279,Problem Solving,4,soft
+279,Teamwork,8,soft
+279,Negotiation,7,soft
+279,Entrepreneurship,4,business
+280,Statistics,6,technical
+280,Kotlin,9,technical
+280,Excel,10,technical
+280,Terraform,6,technical
+280,Tableau,10,technical
+280,Adaptability,4,soft
+280,Teamwork,9,soft
+280,Mentoring,8,soft
+280,Agile,6,business
+280,Supply Chain,7,business
+281,MATLAB,6,technical
+281,Computer Vision,8,technical
+281,Linux,9,technical
+281,Spark,7,technical
+281,Creativity,4,soft
+281,Decision Making,9,soft
+281,Mentoring,9,soft
+281,Presentation Skills,9,soft
+281,Consulting,5,business
+281,Supply Chain,7,business
+282,Networking,10,technical
+282,PyTorch,5,technical
+282,React,7,technical
+282,Solidity,5,technical
+282,Embedded Systems,10,technical
+282,Power BI,9,technical
+282,Mentoring,9,soft
+282,Decision Making,7,soft
+282,Client Management,4,business
+282,Entrepreneurship,4,business
+283,Computer Vision,10,technical
+283,Docker,9,technical
+283,Selenium,10,technical
+283,AutoCAD,5,technical
+283,Go,8,technical
+283,Cybersecurity,8,technical
+283,Strategic Thinking,6,soft
+283,Conflict Resolution,7,soft
+283,Communication,9,soft
+283,Consulting,3,business
+284,Git,7,technical
+284,Statistics,9,technical
+284,Unreal Engine,5,technical
+284,Docker,6,technical
+284,Solidity,6,technical
+284,Negotiation,6,soft
+284,Teamwork,8,soft
+284,Communication,6,soft
+284,Critical Thinking,9,soft
+284,Financial Modeling,8,business
+284,Entrepreneurship,4,business
+285,Deep Learning,8,technical
+285,Tableau,6,technical
+285,IoT,8,technical
+285,React,8,technical
+285,Adobe Creative Suite,5,technical
+285,Presentation Skills,6,soft
+285,Leadership,5,soft
+285,Creativity,5,soft
+285,Critical Thinking,5,soft
+285,Financial Modeling,8,business
+285,Risk Management,3,business
+286,PyTorch,8,technical
+286,TensorFlow,6,technical
+286,Unreal Engine,5,technical
+286,Selenium,9,technical
+286,Teamwork,9,soft
+286,Negotiation,5,soft
+286,Mentoring,9,soft
+286,Leadership,4,soft
+286,Entrepreneurship,5,business
+286,Scrum,3,business
+286,Client Management,4,business
+287,Cybersecurity,10,technical
+287,Kubernetes,6,technical
+287,Tableau,7,technical
+287,Negotiation,6,soft
+287,Time Management,9,soft
+287,Mentoring,6,soft
+287,Financial Modeling,7,business
+287,Market Research,4,business
+288,Azure,7,technical
+288,Networking,6,technical
+288,FastAPI,6,technical
+288,Solidity,8,technical
+288,Unity,6,technical
+288,Kotlin,6,technical
+288,Emotional Intelligence,5,soft
+288,Presentation Skills,6,soft
+288,Client Management,7,business
+288,Sales,6,business
+288,Supply Chain,8,business
+289,Deep Learning,9,technical
+289,GCP,10,technical
+289,MATLAB,6,technical
+289,Decision Making,8,soft
+289,Critical Thinking,7,soft
+289,Emotional Intelligence,6,soft
+289,Agile,4,business
+289,Entrepreneurship,4,business
+290,GCP,10,technical
+290,Solidity,7,technical
+290,AutoCAD,9,technical
+290,Negotiation,9,soft
+290,Strategic Thinking,4,soft
+290,Teamwork,5,soft
+290,Consulting,3,business
+291,AWS,10,technical
+291,Solidity,5,technical
+291,Git,9,technical
+291,Embedded Systems,5,technical
+291,C++,9,technical
+291,Decision Making,8,soft
+291,Leadership,4,soft
+291,Negotiation,8,soft
+291,Problem Solving,7,soft
+291,Risk Management,4,business
+291,Supply Chain,3,business
+292,Selenium,6,technical
+292,Solidity,6,technical
+292,Kotlin,7,technical
+292,Django,6,technical
+292,Leadership,4,soft
+292,Communication,5,soft
+292,Negotiation,8,soft
+292,Emotional Intelligence,6,soft
+292,Agile,5,business
+292,Marketing Strategy,4,business
+293,Tableau,10,technical
+293,Terraform,7,technical
+293,Cybersecurity,8,technical
+293,Linux,6,technical
+293,Critical Thinking,8,soft
+293,Leadership,6,soft
+293,Sales,5,business
+294,Cybersecurity,9,technical
+294,FastAPI,8,technical
+294,Terraform,6,technical
+294,3D Modeling,8,technical
+294,AWS,6,technical
+294,Machine Learning,6,technical
+294,Mentoring,5,soft
+294,Negotiation,9,soft
+294,Consulting,8,business
+295,Computer Vision,6,technical
+295,AutoCAD,9,technical
+295,Statistics,10,technical
+295,Communication,7,soft
+295,Teamwork,6,soft
+295,Time Management,5,soft
+295,Marketing Strategy,7,business
+295,Supply Chain,5,business
+296,Machine Learning,10,technical
+296,3D Modeling,5,technical
+296,Kotlin,10,technical
+296,Blockchain,8,technical
+296,Presentation Skills,5,soft
+296,Communication,5,soft
+296,Decision Making,4,soft
+296,Scrum,3,business
+296,Supply Chain,4,business
+297,C++,9,technical
+297,Machine Learning,6,technical
+297,Data Analysis,5,technical
+297,IoT,6,technical
+297,Java,8,technical
+297,Strategic Thinking,9,soft
+297,Leadership,6,soft
+297,Mentoring,5,soft
+297,Negotiation,6,soft
+297,Financial Modeling,6,business
+297,Sales,7,business
+298,Data Analysis,8,technical
+298,Django,7,technical
+298,Kubernetes,8,technical
+298,TypeScript,9,technical
+298,Adaptability,5,soft
+298,Time Management,9,soft
+298,Strategic Thinking,6,soft
+298,Creativity,4,soft
+298,Agile,7,business
+298,Financial Modeling,8,business
+298,Operations Management,5,business
+299,Adobe Creative Suite,10,technical
+299,R,9,technical
+299,Hadoop,8,technical
+299,Critical Thinking,4,soft
+299,Presentation Skills,8,soft
+299,Time Management,9,soft
+299,Teamwork,8,soft
+299,Sales,3,business
+299,Scrum,8,business
+300,Git,5,technical
+300,Computer Vision,5,technical
+300,3D Modeling,5,technical
+300,Docker,10,technical
+300,Linux,8,technical
+300,Critical Thinking,8,soft
+300,Emotional Intelligence,7,soft
+300,Time Management,9,soft
+300,Mentoring,6,soft
+300,Agile,6,business
+300,Consulting,7,business
+300,Operations Management,7,business
+301,Node.js,7,technical
+301,Java,5,technical
+301,Embedded Systems,7,technical
+301,Mentoring,4,soft
+301,Adaptability,9,soft
+301,Sales,5,business
+301,Market Research,8,business
+301,Financial Modeling,5,business
+302,Spark,7,technical
+302,Deep Learning,7,technical
+302,Django,8,technical
+302,Docker,7,technical
+302,Selenium,6,technical
+302,Tableau,6,technical
+302,Creativity,8,soft
+302,Communication,6,soft
+302,Leadership,8,soft
+302,Critical Thinking,9,soft
+302,Supply Chain,7,business
+303,Kotlin,5,technical
+303,3D Modeling,8,technical
+303,Kubernetes,6,technical
+303,Strategic Thinking,5,soft
+303,Conflict Resolution,5,soft
+303,Entrepreneurship,8,business
+303,Business Analysis,4,business
+303,Sales,4,business
+304,Rust,8,technical
+304,R,9,technical
+304,Figma,7,technical
+304,Selenium,5,technical
+304,Decision Making,9,soft
+304,Strategic Thinking,6,soft
+304,Emotional Intelligence,9,soft
+304,Critical Thinking,9,soft
+304,Supply Chain,6,business
+304,Client Management,5,business
+304,Business Analysis,7,business
+305,Unity,9,technical
+305,Azure,8,technical
+305,Git,6,technical
+305,TensorFlow,9,technical
+305,Solidity,10,technical
+305,Emotional Intelligence,4,soft
+305,Creativity,9,soft
+305,Communication,6,soft
+305,Mentoring,8,soft
+305,Agile,7,business
+305,Consulting,3,business
+305,Entrepreneurship,7,business
+306,IoT,8,technical
+306,Embedded Systems,5,technical
+306,SQL,9,technical
+306,Git,7,technical
+306,Communication,4,soft
+306,Emotional Intelligence,8,soft
+306,Project Management,5,business
+306,Supply Chain,3,business
+307,JavaScript,7,technical
+307,AutoCAD,10,technical
+307,Go,6,technical
+307,Azure,9,technical
+307,AWS,9,technical
+307,R,6,technical
+307,Mentoring,7,soft
+307,Leadership,5,soft
+307,Risk Management,5,business
+307,Scrum,6,business
+307,Entrepreneurship,8,business
+308,Data Analysis,8,technical
+308,NLP,5,technical
+308,Deep Learning,8,technical
+308,SQL,5,technical
+308,Creativity,8,soft
+308,Negotiation,7,soft
+308,Time Management,6,soft
+308,Sales,5,business
+308,Consulting,8,business
+308,Market Research,8,business
+309,GCP,8,technical
+309,C++,6,technical
+309,Selenium,9,technical
+309,FastAPI,10,technical
+309,Emotional Intelligence,4,soft
+309,Communication,7,soft
+309,Business Analysis,5,business
+309,Operations Management,3,business
+309,Agile,4,business
+310,Hadoop,5,technical
+310,Statistics,10,technical
+310,Rust,5,technical
+310,3D Modeling,5,technical
+310,Unreal Engine,6,technical
+310,TensorFlow,8,technical
+310,Leadership,8,soft
+310,Problem Solving,6,soft
+310,Scrum,8,business
+310,Operations Management,8,business
+310,Financial Modeling,8,business
+311,3D Modeling,9,technical
+311,Figma,5,technical
+311,Django,6,technical
+311,FastAPI,7,technical
+311,GCP,7,technical
+311,JavaScript,6,technical
+311,Creativity,4,soft
+311,Time Management,7,soft
+311,Critical Thinking,7,soft
+311,Presentation Skills,5,soft
+311,Financial Modeling,7,business
+312,Deep Learning,5,technical
+312,Hadoop,6,technical
+312,Solidity,10,technical
+312,Communication,4,soft
+312,Emotional Intelligence,9,soft
+312,Negotiation,7,soft
+312,Leadership,8,soft
+312,Supply Chain,6,business
+313,AutoCAD,6,technical
+313,TensorFlow,8,technical
+313,NLP,8,technical
+313,Rust,8,technical
+313,Embedded Systems,8,technical
+313,Linux,10,technical
+313,Time Management,7,soft
+313,Mentoring,6,soft
+313,Adaptability,6,soft
+313,Marketing Strategy,4,business
+313,Supply Chain,8,business
+313,Product Strategy,7,business
+314,Adobe Creative Suite,5,technical
+314,Data Analysis,10,technical
+314,Node.js,6,technical
+314,Statistics,8,technical
+314,Emotional Intelligence,9,soft
+314,Presentation Skills,9,soft
+314,Problem Solving,8,soft
+314,Teamwork,5,soft
+314,Supply Chain,7,business
+314,Product Strategy,4,business
+315,Selenium,6,technical
+315,Node.js,6,technical
+315,AWS,6,technical
+315,Azure,8,technical
+315,R,5,technical
+315,MATLAB,9,technical
+315,Mentoring,5,soft
+315,Emotional Intelligence,8,soft
+315,Adaptability,8,soft
+315,Supply Chain,8,business
+315,Sales,5,business
+316,Django,10,technical
+316,Embedded Systems,5,technical
+316,GCP,7,technical
+316,AWS,9,technical
+316,Decision Making,4,soft
+316,Time Management,8,soft
+316,Entrepreneurship,4,business
+316,Risk Management,5,business
+316,Product Strategy,5,business
+317,Git,10,technical
+317,Machine Learning,7,technical
+317,Figma,6,technical
+317,Data Analysis,7,technical
+317,Computer Vision,10,technical
+317,Teamwork,6,soft
+317,Negotiation,6,soft
+317,Critical Thinking,4,soft
+317,Time Management,7,soft
+317,Entrepreneurship,3,business
+317,Supply Chain,8,business
+318,Selenium,8,technical
+318,SQL,10,technical
+318,Python,6,technical
+318,Critical Thinking,9,soft
+318,Communication,4,soft
+318,Product Strategy,5,business
+319,AWS,6,technical
+319,Cybersecurity,8,technical
+319,Computer Vision,7,technical
+319,Figma,7,technical
+319,Embedded Systems,10,technical
+319,Hadoop,6,technical
+319,Negotiation,6,soft
+319,Communication,6,soft
+319,Presentation Skills,5,soft
+319,Decision Making,4,soft
+319,Project Management,5,business
+319,Agile,8,business
+319,Sales,3,business
+320,Excel,6,technical
+320,GCP,10,technical
+320,NLP,8,technical
+320,Statistics,8,technical
+320,Kotlin,5,technical
+320,Strategic Thinking,6,soft
+320,Problem Solving,7,soft
+320,Decision Making,9,soft
+320,Scrum,5,business
+320,Product Strategy,3,business
+321,Kotlin,8,technical
+321,PyTorch,5,technical
+321,Adobe Creative Suite,7,technical
+321,Tableau,10,technical
+321,FastAPI,6,technical
+321,Computer Vision,7,technical
+321,Presentation Skills,7,soft
+321,Teamwork,8,soft
+321,Mentoring,4,soft
+321,Emotional Intelligence,8,soft
+321,Scrum,5,business
+321,Client Management,5,business
+322,Power BI,5,technical
+322,Java,8,technical
+322,GCP,6,technical
+322,Figma,9,technical
+322,Creativity,7,soft
+322,Leadership,7,soft
+322,Negotiation,8,soft
+322,Entrepreneurship,3,business
+322,Operations Management,6,business
+322,Financial Modeling,6,business
+323,Unreal Engine,6,technical
+323,Python,6,technical
+323,Azure,7,technical
+323,Docker,5,technical
+323,Communication,7,soft
+323,Presentation Skills,4,soft
+323,Strategic Thinking,6,soft
+323,Sales,4,business
+323,Consulting,6,business
+324,GCP,9,technical
+324,Solidity,5,technical
+324,Spark,9,technical
+324,Communication,5,soft
+324,Conflict Resolution,7,soft
+324,Strategic Thinking,4,soft
+324,Decision Making,4,soft
+324,Scrum,3,business
+324,Entrepreneurship,7,business
+325,Spark,6,technical
+325,TensorFlow,9,technical
+325,Kotlin,7,technical
+325,Creativity,9,soft
+325,Adaptability,9,soft
+325,Product Strategy,3,business
+326,GCP,7,technical
+326,Docker,8,technical
+326,NLP,5,technical
+326,Go,8,technical
+326,IoT,9,technical
+326,Presentation Skills,7,soft
+326,Mentoring,5,soft
+326,Negotiation,5,soft
+326,Agile,3,business
+327,MATLAB,6,technical
+327,Cybersecurity,5,technical
+327,AWS,9,technical
+327,3D Modeling,5,technical
+327,Mentoring,8,soft
+327,Communication,4,soft
+327,Strategic Thinking,4,soft
+327,Financial Modeling,5,business
+327,Project Management,6,business
+328,Unreal Engine,10,technical
+328,MATLAB,9,technical
+328,Kubernetes,8,technical
+328,Java,5,technical
+328,Conflict Resolution,5,soft
+328,Mentoring,4,soft
+328,Problem Solving,7,soft
+328,Supply Chain,3,business
+328,Product Strategy,6,business
+328,Project Management,6,business
+329,Excel,6,technical
+329,Power BI,7,technical
+329,AutoCAD,10,technical
+329,Mentoring,8,soft
+329,Creativity,5,soft
+329,Conflict Resolution,6,soft
+329,Negotiation,9,soft
+329,Supply Chain,6,business
+329,Marketing Strategy,4,business
+330,FastAPI,8,technical
+330,Unreal Engine,5,technical
+330,NLP,9,technical
+330,SQL,9,technical
+330,Communication,4,soft
+330,Negotiation,6,soft
+330,Leadership,8,soft
+330,Emotional Intelligence,9,soft
+330,Scrum,8,business
+331,Azure,6,technical
+331,FastAPI,5,technical
+331,AutoCAD,5,technical
+331,Embedded Systems,5,technical
+331,R,7,technical
+331,Leadership,5,soft
+331,Critical Thinking,9,soft
+331,Agile,5,business
+331,Entrepreneurship,6,business
+332,Java,5,technical
+332,Deep Learning,8,technical
+332,JavaScript,7,technical
+332,Tableau,9,technical
+332,Spark,5,technical
+332,Leadership,9,soft
+332,Critical Thinking,4,soft
+332,Conflict Resolution,7,soft
+332,Decision Making,7,soft
+332,Operations Management,4,business
+332,Marketing Strategy,7,business
+333,AWS,10,technical
+333,Cybersecurity,6,technical
+333,Git,5,technical
+333,Data Analysis,6,technical
+333,Go,8,technical
+333,Time Management,4,soft
+333,Critical Thinking,7,soft
+333,Consulting,8,business
+334,JavaScript,9,technical
+334,Kubernetes,10,technical
+334,Data Analysis,8,technical
+334,Leadership,6,soft
+334,Mentoring,9,soft
+334,Strategic Thinking,6,soft
+334,Sales,7,business
+334,Product Strategy,4,business
+335,GCP,6,technical
+335,PyTorch,6,technical
+335,Power BI,10,technical
+335,Time Management,5,soft
+335,Mentoring,4,soft
+335,Strategic Thinking,5,soft
+335,Product Strategy,7,business
+336,Power BI,10,technical
+336,Networking,10,technical
+336,Figma,6,technical
+336,Computer Vision,6,technical
+336,Emotional Intelligence,4,soft
+336,Negotiation,7,soft
+336,Teamwork,8,soft
+336,Time Management,4,soft
+336,Product Strategy,3,business
+337,Adobe Creative Suite,7,technical
+337,Networking,7,technical
+337,Embedded Systems,7,technical
+337,C++,9,technical
+337,Docker,9,technical
+337,Terraform,6,technical
+337,Creativity,8,soft
+337,Mentoring,5,soft
+337,Critical Thinking,6,soft
+337,Financial Modeling,7,business
+337,Business Analysis,8,business
+337,Marketing Strategy,6,business
+338,Kotlin,8,technical
+338,Docker,9,technical
+338,Cybersecurity,8,technical
+338,C++,5,technical
+338,Spark,5,technical
+338,Go,6,technical
+338,Decision Making,8,soft
+338,Teamwork,8,soft
+338,Time Management,6,soft
+338,Mentoring,8,soft
+338,Risk Management,4,business
+338,Product Strategy,5,business
+339,PyTorch,7,technical
+339,TensorFlow,9,technical
+339,Networking,7,technical
+339,Cybersecurity,6,technical
+339,Solidity,6,technical
+339,Communication,6,soft
+339,Negotiation,5,soft
+339,Emotional Intelligence,5,soft
+339,Consulting,6,business
+339,Market Research,4,business
+340,Terraform,7,technical
+340,Deep Learning,6,technical
+340,Networking,10,technical
+340,Spark,8,technical
+340,Java,8,technical
+340,AutoCAD,9,technical
+340,Creativity,7,soft
+340,Mentoring,8,soft
+340,Communication,8,soft
+340,Product Strategy,6,business
+341,Data Analysis,7,technical
+341,SQL,7,technical
+341,Hadoop,7,technical
+341,Docker,8,technical
+341,Linux,6,technical
+341,TensorFlow,6,technical
+341,Critical Thinking,8,soft
+341,Strategic Thinking,8,soft
+341,Emotional Intelligence,8,soft
+341,Presentation Skills,5,soft
+341,Market Research,6,business
+341,Project Management,5,business
+342,Data Analysis,9,technical
+342,React,10,technical
+342,PyTorch,5,technical
+342,Java,5,technical
+342,Django,5,technical
+342,Teamwork,8,soft
+342,Strategic Thinking,4,soft
+342,Decision Making,7,soft
+342,Problem Solving,8,soft
+342,Consulting,8,business
+342,Marketing Strategy,4,business
+343,Rust,8,technical
+343,Python,9,technical
+343,AWS,8,technical
+343,Presentation Skills,7,soft
+343,Decision Making,8,soft
+343,Client Management,6,business
+343,Operations Management,7,business
+344,Spark,7,technical
+344,Terraform,8,technical
+344,Rust,6,technical
+344,IoT,6,technical
+344,Communication,6,soft
+344,Critical Thinking,7,soft
+344,Time Management,7,soft
+344,Sales,5,business
+344,Operations Management,4,business
+344,Entrepreneurship,6,business
+345,Figma,5,technical
+345,FastAPI,8,technical
+345,Embedded Systems,8,technical
+345,Adobe Creative Suite,7,technical
+345,Machine Learning,9,technical
+345,Time Management,8,soft
+345,Creativity,6,soft
+345,Financial Modeling,5,business
+346,Solidity,8,technical
+346,Django,9,technical
+346,Computer Vision,9,technical
+346,Kotlin,7,technical
+346,Mentoring,4,soft
+346,Critical Thinking,4,soft
+346,Scrum,3,business
+346,Market Research,5,business
+347,Tableau,7,technical
+347,Jenkins,7,technical
+347,NLP,5,technical
+347,TypeScript,6,technical
+347,Blockchain,9,technical
+347,Critical Thinking,5,soft
+347,Strategic Thinking,7,soft
+347,Decision Making,5,soft
+347,Mentoring,4,soft
+347,Operations Management,7,business
+347,Client Management,5,business
+348,PyTorch,7,technical
+348,Networking,9,technical
+348,React,8,technical
+348,Git,5,technical
+348,Terraform,5,technical
+348,Cybersecurity,5,technical
+348,Leadership,9,soft
+348,Decision Making,4,soft
+348,Scrum,6,business
+348,Client Management,6,business
+349,Networking,5,technical
+349,Adobe Creative Suite,8,technical
+349,C++,9,technical
+349,AWS,7,technical
+349,Rust,6,technical
+349,Presentation Skills,4,soft
+349,Decision Making,7,soft
+349,Conflict Resolution,8,soft
+349,Negotiation,5,soft
+349,Operations Management,3,business
+349,Financial Modeling,6,business
+350,Selenium,10,technical
+350,Power BI,10,technical
+350,Data Analysis,10,technical
+350,Computer Vision,9,technical
+350,Go,10,technical
+350,Emotional Intelligence,7,soft
+350,Teamwork,9,soft
+350,Conflict Resolution,4,soft
+350,Critical Thinking,6,soft
+350,Scrum,6,business
+351,Jenkins,7,technical
+351,Node.js,10,technical
+351,Computer Vision,7,technical
+351,JavaScript,9,technical
+351,Python,7,technical
+351,Embedded Systems,7,technical
+351,Communication,8,soft
+351,Leadership,5,soft
+351,Time Management,5,soft
+351,Scrum,5,business
+352,Azure,10,technical
+352,IoT,9,technical
+352,JavaScript,7,technical
+352,TensorFlow,8,technical
+352,Teamwork,5,soft
+352,Communication,4,soft
+352,Negotiation,5,soft
+352,Market Research,4,business
+352,Sales,6,business
+353,IoT,10,technical
+353,PyTorch,10,technical
+353,Power BI,7,technical
+353,Java,6,technical
+353,R,10,technical
+353,Rust,7,technical
+353,Presentation Skills,7,soft
+353,Teamwork,5,soft
+353,Entrepreneurship,4,business
+353,Product Strategy,8,business
+354,Deep Learning,7,technical
+354,Django,10,technical
+354,AutoCAD,5,technical
+354,Mentoring,4,soft
+354,Emotional Intelligence,4,soft
+354,Decision Making,5,soft
+354,Scrum,5,business
+355,Java,10,technical
+355,3D Modeling,7,technical
+355,Machine Learning,8,technical
+355,Conflict Resolution,7,soft
+355,Strategic Thinking,4,soft
+355,Communication,5,soft
+355,Creativity,4,soft
+355,Risk Management,7,business
+355,Client Management,3,business
+356,Azure,7,technical
+356,Terraform,6,technical
+356,Computer Vision,10,technical
+356,Java,5,technical
+356,AWS,6,technical
+356,Mentoring,8,soft
+356,Negotiation,8,soft
+356,Market Research,5,business
+356,Agile,3,business
+357,Blockchain,5,technical
+357,Python,8,technical
+357,R,7,technical
+357,Power BI,8,technical
+357,Negotiation,6,soft
+357,Leadership,5,soft
+357,Risk Management,7,business
+358,AWS,9,technical
+358,Linux,7,technical
+358,Rust,7,technical
+358,NLP,6,technical
+358,Blockchain,9,technical
+358,Computer Vision,5,technical
+358,Conflict Resolution,6,soft
+358,Adaptability,9,soft
+358,Risk Management,3,business
+358,Sales,6,business
+358,Project Management,7,business
+359,Computer Vision,9,technical
+359,Deep Learning,10,technical
+359,3D Modeling,7,technical
+359,Time Management,9,soft
+359,Presentation Skills,5,soft
+359,Critical Thinking,5,soft
+359,Product Strategy,4,business
+359,Marketing Strategy,8,business
+360,Kubernetes,6,technical
+360,React,5,technical
+360,Power BI,6,technical
+360,TensorFlow,10,technical
+360,Statistics,8,technical
+360,Adaptability,8,soft
+360,Critical Thinking,9,soft
+360,Negotiation,5,soft
+360,Agile,8,business
+360,Financial Modeling,5,business
+361,Kubernetes,9,technical
+361,Blockchain,9,technical
+361,Django,9,technical
+361,Embedded Systems,7,technical
+361,NLP,5,technical
+361,3D Modeling,8,technical
+361,Time Management,5,soft
+361,Emotional Intelligence,6,soft
+361,Critical Thinking,4,soft
+361,Market Research,6,business
+361,Marketing Strategy,4,business
+361,Entrepreneurship,7,business
+362,Git,9,technical
+362,PyTorch,9,technical
+362,Networking,10,technical
+362,Go,10,technical
+362,SQL,6,technical
+362,Docker,5,technical
+362,Time Management,6,soft
+362,Conflict Resolution,8,soft
+362,Scrum,8,business
+363,3D Modeling,5,technical
+363,Statistics,5,technical
+363,TensorFlow,10,technical
+363,Networking,10,technical
+363,Rust,6,technical
+363,Creativity,6,soft
+363,Presentation Skills,9,soft
+363,Decision Making,7,soft
+363,Scrum,8,business
+364,Cybersecurity,8,technical
+364,AutoCAD,8,technical
+364,3D Modeling,6,technical
+364,Solidity,9,technical
+364,FastAPI,8,technical
+364,Teamwork,8,soft
+364,Creativity,5,soft
+364,Mentoring,9,soft
+364,Consulting,3,business
+365,MATLAB,9,technical
+365,SQL,9,technical
+365,Git,5,technical
+365,Teamwork,6,soft
+365,Mentoring,8,soft
+365,Scrum,3,business
+365,Market Research,6,business
+365,Entrepreneurship,6,business
+366,Django,8,technical
+366,Power BI,9,technical
+366,R,10,technical
+366,Creativity,9,soft
+366,Communication,9,soft
+366,Risk Management,4,business
+366,Project Management,5,business
+366,Operations Management,5,business
+367,Linux,10,technical
+367,Embedded Systems,9,technical
+367,Git,7,technical
+367,SQL,9,technical
+367,Machine Learning,6,technical
+367,Adaptability,8,soft
+367,Mentoring,4,soft
+367,Business Analysis,4,business
+367,Product Strategy,5,business
+368,Docker,9,technical
+368,Adobe Creative Suite,9,technical
+368,Go,10,technical
+368,Communication,9,soft
+368,Teamwork,9,soft
+368,Financial Modeling,8,business
+368,Market Research,4,business
+369,JavaScript,7,technical
+369,Deep Learning,7,technical
+369,AWS,7,technical
+369,Embedded Systems,5,technical
+369,React,6,technical
+369,Adaptability,5,soft
+369,Decision Making,9,soft
+369,Supply Chain,5,business
+369,Marketing Strategy,7,business
+370,Unity,6,technical
+370,Embedded Systems,6,technical
+370,TypeScript,6,technical
+370,AWS,7,technical
+370,PyTorch,6,technical
+370,Strategic Thinking,6,soft
+370,Negotiation,8,soft
+370,Marketing Strategy,3,business
+370,Operations Management,6,business
+371,R,5,technical
+371,Excel,5,technical
+371,Figma,6,technical
+371,Computer Vision,6,technical
+371,MATLAB,5,technical
+371,Adobe Creative Suite,5,technical
+371,Emotional Intelligence,7,soft
+371,Leadership,4,soft
+371,Creativity,8,soft
+371,Scrum,7,business
+371,Market Research,7,business
+372,NLP,9,technical
+372,Adobe Creative Suite,6,technical
+372,Power BI,8,technical
+372,Git,6,technical
+372,Java,6,technical
+372,Strategic Thinking,5,soft
+372,Conflict Resolution,5,soft
+372,Risk Management,7,business
+373,JavaScript,6,technical
+373,Django,7,technical
+373,TypeScript,8,technical
+373,Adobe Creative Suite,8,technical
+373,Mentoring,4,soft
+373,Emotional Intelligence,7,soft
+373,Leadership,5,soft
+373,Supply Chain,6,business
+374,Terraform,6,technical
+374,Adobe Creative Suite,10,technical
+374,Rust,7,technical
+374,Computer Vision,9,technical
+374,JavaScript,10,technical
+374,FastAPI,5,technical
+374,Communication,7,soft
+374,Leadership,9,soft
+374,Presentation Skills,9,soft
+374,Creativity,4,soft
+374,Risk Management,7,business
+374,Market Research,5,business
+374,Project Management,7,business
+375,Embedded Systems,9,technical
+375,Solidity,5,technical
+375,PyTorch,7,technical
+375,Kotlin,5,technical
+375,Git,9,technical
+375,Mentoring,5,soft
+375,Teamwork,5,soft
+375,Emotional Intelligence,5,soft
+375,Decision Making,4,soft
+375,Scrum,4,business
+375,Market Research,5,business
+376,Spark,7,technical
+376,Java,8,technical
+376,AWS,10,technical
+376,Python,5,technical
+376,Problem Solving,7,soft
+376,Conflict Resolution,6,soft
+376,Emotional Intelligence,4,soft
+376,Decision Making,8,soft
+376,Consulting,4,business
+376,Market Research,6,business
+376,Entrepreneurship,7,business
+377,Figma,5,technical
+377,Kubernetes,6,technical
+377,Embedded Systems,8,technical
+377,JavaScript,6,technical
+377,Communication,7,soft
+377,Mentoring,8,soft
+377,Presentation Skills,7,soft
+377,Negotiation,7,soft
+377,Agile,3,business
+377,Project Management,6,business
+378,Kubernetes,8,technical
+378,Java,9,technical
+378,Tableau,7,technical
+378,Statistics,8,technical
+378,Problem Solving,5,soft
+378,Communication,9,soft
+378,Conflict Resolution,7,soft
+378,Time Management,7,soft
+378,Supply Chain,7,business
+378,Scrum,4,business
+379,SQL,6,technical
+379,Excel,6,technical
+379,Python,10,technical
+379,Leadership,5,soft
+379,Mentoring,4,soft
+379,Emotional Intelligence,7,soft
+379,Agile,6,business
+379,Business Analysis,4,business
+379,Consulting,7,business
+380,AutoCAD,8,technical
+380,R,10,technical
+380,Kotlin,8,technical
+380,Presentation Skills,5,soft
+380,Negotiation,4,soft
+380,Problem Solving,4,soft
+380,Market Research,8,business
+380,Scrum,3,business
+381,Tableau,8,technical
+381,Unreal Engine,10,technical
+381,Blockchain,5,technical
+381,AutoCAD,8,technical
+381,Embedded Systems,8,technical
+381,Data Analysis,10,technical
+381,Communication,7,soft
+381,Adaptability,8,soft
+381,Time Management,5,soft
+381,Critical Thinking,4,soft
+381,Marketing Strategy,3,business
+382,AutoCAD,7,technical
+382,Hadoop,6,technical
+382,Unity,8,technical
+382,Emotional Intelligence,8,soft
+382,Mentoring,4,soft
+382,Negotiation,5,soft
+382,Teamwork,5,soft
+382,Entrepreneurship,3,business
+382,Project Management,7,business
+382,Marketing Strategy,8,business
+383,Power BI,9,technical
+383,Django,8,technical
+383,AutoCAD,7,technical
+383,3D Modeling,8,technical
+383,Node.js,5,technical
+383,Java,9,technical
+383,Leadership,9,soft
+383,Conflict Resolution,7,soft
+383,Presentation Skills,7,soft
+383,Risk Management,6,business
+383,Client Management,6,business
+384,Networking,5,technical
+384,Git,10,technical
+384,Unity,5,technical
+384,Excel,6,technical
+384,Solidity,7,technical
+384,JavaScript,9,technical
+384,Problem Solving,6,soft
+384,Decision Making,6,soft
+384,Conflict Resolution,6,soft
+384,Financial Modeling,6,business
+384,Scrum,6,business
+384,Client Management,7,business
+385,Solidity,10,technical
+385,React,6,technical
+385,NLP,7,technical
+385,Blockchain,9,technical
+385,TensorFlow,9,technical
+385,Decision Making,4,soft
+385,Presentation Skills,5,soft
+385,Creativity,8,soft
+385,Agile,7,business
+386,Git,5,technical
+386,Blockchain,5,technical
+386,PyTorch,7,technical
+386,Kubernetes,6,technical
+386,Adaptability,6,soft
+386,Teamwork,7,soft
+386,Leadership,4,soft
+386,Creativity,6,soft
+386,Market Research,3,business
+386,Marketing Strategy,4,business
+386,Business Analysis,8,business
+387,Rust,5,technical
+387,Spark,7,technical
+387,Power BI,7,technical
+387,Problem Solving,8,soft
+387,Critical Thinking,6,soft
+387,Negotiation,7,soft
+387,Decision Making,5,soft
+387,Entrepreneurship,7,business
+387,Scrum,6,business
+387,Marketing Strategy,6,business
+388,Rust,7,technical
+388,Python,10,technical
+388,JavaScript,6,technical
+388,Terraform,9,technical
+388,Kotlin,10,technical
+388,Azure,6,technical
+388,Leadership,9,soft
+388,Critical Thinking,4,soft
+388,Problem Solving,6,soft
+388,Market Research,5,business
+389,Rust,10,technical
+389,Machine Learning,6,technical
+389,Figma,7,technical
+389,Terraform,7,technical
+389,Critical Thinking,5,soft
+389,Leadership,9,soft
+389,Negotiation,8,soft
+389,Mentoring,4,soft
+389,Operations Management,4,business
+390,Excel,7,technical
+390,GCP,9,technical
+390,Docker,10,technical
+390,Terraform,7,technical
+390,Time Management,5,soft
+390,Problem Solving,8,soft
+390,Adaptability,4,soft
+390,Marketing Strategy,7,business
+390,Scrum,3,business
+391,React,7,technical
+391,R,10,technical
+391,Jenkins,9,technical
+391,Data Analysis,5,technical
+391,Presentation Skills,8,soft
+391,Teamwork,5,soft
+391,Critical Thinking,5,soft
+391,Negotiation,5,soft
+391,Marketing Strategy,5,business
+391,Supply Chain,8,business
+392,Solidity,7,technical
+392,Node.js,6,technical
+392,Statistics,10,technical
+392,C++,9,technical
+392,React,8,technical
+392,TypeScript,9,technical
+392,Mentoring,9,soft
+392,Time Management,4,soft
+392,Business Analysis,6,business
+393,FastAPI,10,technical
+393,Unreal Engine,9,technical
+393,Terraform,7,technical
+393,Jenkins,6,technical
+393,Selenium,6,technical
+393,Machine Learning,10,technical
+393,Negotiation,4,soft
+393,Adaptability,5,soft
+393,Communication,4,soft
+393,Financial Modeling,6,business
+393,Entrepreneurship,8,business
+393,Business Analysis,3,business
+394,Unity,6,technical
+394,Blockchain,8,technical
+394,Tableau,5,technical
+394,SQL,10,technical
+394,Cybersecurity,6,technical
+394,Go,10,technical
+394,Problem Solving,5,soft
+394,Leadership,5,soft
+394,Agile,8,business
+395,Git,10,technical
+395,FastAPI,6,technical
+395,AutoCAD,8,technical
+395,Python,10,technical
+395,Mentoring,6,soft
+395,Presentation Skills,8,soft
+395,Decision Making,4,soft
+395,Scrum,5,business
+395,Consulting,4,business
+396,Blockchain,6,technical
+396,Tableau,8,technical
+396,Java,5,technical
+396,Hadoop,6,technical
+396,R,7,technical
+396,Critical Thinking,6,soft
+396,Adaptability,8,soft
+396,Marketing Strategy,6,business
+396,Client Management,5,business
+396,Entrepreneurship,4,business
+397,IoT,10,technical
+397,Python,7,technical
+397,TensorFlow,5,technical
+397,Unreal Engine,6,technical
+397,Communication,6,soft
+397,Leadership,7,soft
+397,Mentoring,7,soft
+397,Emotional Intelligence,8,soft
+397,Entrepreneurship,6,business
+397,Consulting,5,business
+397,Supply Chain,6,business
+398,NLP,8,technical
+398,Kubernetes,6,technical
+398,Spark,8,technical
+398,SQL,9,technical
+398,Communication,4,soft
+398,Negotiation,8,soft
+398,Agile,8,business
+398,Consulting,8,business
+399,Node.js,9,technical
+399,Linux,10,technical
+399,AutoCAD,7,technical
+399,Time Management,8,soft
+399,Adaptability,6,soft
+399,Conflict Resolution,7,soft
+399,Strategic Thinking,4,soft
+399,Business Analysis,7,business
+399,Agile,3,business
+400,3D Modeling,10,technical
+400,Excel,10,technical
+400,Go,7,technical
+400,Docker,9,technical
+400,JavaScript,6,technical
+400,Java,9,technical
+400,Decision Making,8,soft
+400,Negotiation,9,soft
+400,Leadership,9,soft
+400,Conflict Resolution,9,soft
+400,Operations Management,7,business
+400,Financial Modeling,3,business
+401,AWS,9,technical
+401,TypeScript,7,technical
+401,Tableau,6,technical
+401,Power BI,6,technical
+401,Strategic Thinking,6,soft
+401,Problem Solving,7,soft
+401,Scrum,8,business
+401,Business Analysis,8,business
+402,SQL,9,technical
+402,PyTorch,9,technical
+402,Machine Learning,9,technical
+402,Unity,9,technical
+402,Unreal Engine,9,technical
+402,Mentoring,8,soft
+402,Decision Making,7,soft
+402,Entrepreneurship,3,business
+402,Scrum,6,business
+402,Agile,3,business
+403,SQL,5,technical
+403,Node.js,7,technical
+403,Django,9,technical
+403,Deep Learning,8,technical
+403,Solidity,5,technical
+403,Decision Making,4,soft
+403,Presentation Skills,5,soft
+403,Strategic Thinking,8,soft
+403,Entrepreneurship,7,business
+403,Sales,5,business
+403,Supply Chain,4,business
+404,Deep Learning,8,technical
+404,Linux,9,technical
+404,R,10,technical
+404,Hadoop,10,technical
+404,Presentation Skills,6,soft
+404,Adaptability,9,soft
+404,Problem Solving,4,soft
+404,Entrepreneurship,8,business
+404,Risk Management,8,business
+404,Product Strategy,5,business
+405,AutoCAD,5,technical
+405,Unreal Engine,8,technical
+405,Figma,6,technical
+405,TensorFlow,7,technical
+405,Networking,8,technical
+405,Time Management,7,soft
+405,Problem Solving,8,soft
+405,Decision Making,8,soft
+405,Negotiation,4,soft
+405,Product Strategy,7,business
+405,Project Management,3,business
+406,Kubernetes,8,technical
+406,Spark,6,technical
+406,Azure,7,technical
+406,Leadership,4,soft
+406,Emotional Intelligence,7,soft
+406,Marketing Strategy,3,business
+406,Supply Chain,4,business
+407,NLP,8,technical
+407,Embedded Systems,9,technical
+407,Deep Learning,10,technical
+407,Docker,9,technical
+407,AutoCAD,9,technical
+407,Decision Making,7,soft
+407,Critical Thinking,9,soft
+407,Conflict Resolution,8,soft
+407,Emotional Intelligence,8,soft
+407,Sales,5,business
+408,GCP,5,technical
+408,PyTorch,9,technical
+408,Computer Vision,9,technical
+408,Selenium,7,technical
+408,IoT,7,technical
+408,Rust,7,technical
+408,Emotional Intelligence,7,soft
+408,Communication,7,soft
+408,Project Management,3,business
+408,Entrepreneurship,7,business
+409,Solidity,6,technical
+409,Statistics,6,technical
+409,Azure,9,technical
+409,Hadoop,9,technical
+409,GCP,5,technical
+409,Adaptability,6,soft
+409,Problem Solving,7,soft
+409,Critical Thinking,7,soft
+409,Creativity,5,soft
+409,Market Research,8,business
+410,R,7,technical
+410,SQL,10,technical
+410,Node.js,5,technical
+410,Leadership,6,soft
+410,Creativity,8,soft
+410,Negotiation,8,soft
+410,Supply Chain,6,business
+411,TensorFlow,7,technical
+411,Terraform,6,technical
+411,Spark,8,technical
+411,Power BI,7,technical
+411,Conflict Resolution,8,soft
+411,Emotional Intelligence,4,soft
+411,Mentoring,7,soft
+411,Adaptability,8,soft
+411,Marketing Strategy,8,business
+411,Market Research,4,business
+412,Networking,9,technical
+412,Spark,10,technical
+412,Terraform,5,technical
+412,Jenkins,8,technical
+412,Tableau,8,technical
+412,Unity,8,technical
+412,Decision Making,9,soft
+412,Critical Thinking,6,soft
+412,Strategic Thinking,9,soft
+412,Supply Chain,4,business
+412,Entrepreneurship,6,business
+412,Operations Management,4,business
+413,Azure,10,technical
+413,Python,10,technical
+413,JavaScript,5,technical
+413,Unreal Engine,9,technical
+413,Leadership,7,soft
+413,Conflict Resolution,7,soft
+413,Adaptability,8,soft
+413,Financial Modeling,7,business
+414,3D Modeling,9,technical
+414,Docker,8,technical
+414,AutoCAD,9,technical
+414,Deep Learning,9,technical
+414,Networking,9,technical
+414,Solidity,6,technical
+414,Mentoring,4,soft
+414,Decision Making,6,soft
+414,Conflict Resolution,6,soft
+414,Emotional Intelligence,7,soft
+414,Risk Management,6,business
+414,Operations Management,3,business
+414,Scrum,5,business
+415,Figma,9,technical
+415,TypeScript,6,technical
+415,Selenium,6,technical
+415,Solidity,6,technical
+415,Leadership,4,soft
+415,Communication,4,soft
+415,Scrum,3,business
+415,Business Analysis,3,business
+415,Entrepreneurship,3,business
+416,Computer Vision,9,technical
+416,Spark,10,technical
+416,Hadoop,6,technical
+416,Critical Thinking,7,soft
+416,Creativity,8,soft
+416,Teamwork,6,soft
+416,Market Research,3,business
+416,Supply Chain,3,business
+417,Statistics,8,technical
+417,AutoCAD,9,technical
+417,GCP,9,technical
+417,R,7,technical
+417,Decision Making,4,soft
+417,Emotional Intelligence,8,soft
+417,Time Management,8,soft
+417,Project Management,5,business
+418,Node.js,8,technical
+418,Machine Learning,8,technical
+418,Excel,5,technical
+418,C++,10,technical
+418,Solidity,9,technical
+418,Critical Thinking,5,soft
+418,Problem Solving,7,soft
+418,Communication,9,soft
+418,Leadership,6,soft
+418,Sales,8,business
+418,Market Research,7,business
+419,Cybersecurity,6,technical
+419,Selenium,8,technical
+419,Blockchain,7,technical
+419,NLP,6,technical
+419,Problem Solving,7,soft
+419,Mentoring,6,soft
+419,Emotional Intelligence,8,soft
+419,Risk Management,3,business
+420,TypeScript,7,technical
+420,Excel,8,technical
+420,React,6,technical
+420,FastAPI,9,technical
+420,Rust,6,technical
+420,Mentoring,6,soft
+420,Negotiation,9,soft
+420,Emotional Intelligence,6,soft
+420,Project Management,3,business
+420,Entrepreneurship,6,business
+421,SQL,10,technical
+421,GCP,7,technical
+421,Node.js,6,technical
+421,Data Analysis,8,technical
+421,Hadoop,5,technical
+421,JavaScript,9,technical
+421,Problem Solving,4,soft
+421,Critical Thinking,4,soft
+421,Sales,6,business
+421,Agile,7,business
+421,Consulting,5,business
+422,Azure,10,technical
+422,AutoCAD,5,technical
+422,SQL,5,technical
+422,FastAPI,7,technical
+422,Creativity,6,soft
+422,Communication,8,soft
+422,Problem Solving,9,soft
+422,Risk Management,6,business
+423,Django,6,technical
+423,MATLAB,8,technical
+423,Azure,10,technical
+423,Node.js,7,technical
+423,GCP,8,technical
+423,Mentoring,6,soft
+423,Problem Solving,6,soft
+423,Negotiation,4,soft
+423,Communication,7,soft
+423,Market Research,8,business
+423,Sales,3,business
+423,Financial Modeling,6,business
+424,Unity,10,technical
+424,Java,8,technical
+424,Kotlin,5,technical
+424,Git,10,technical
+424,AWS,10,technical
+424,Statistics,6,technical
+424,Problem Solving,4,soft
+424,Presentation Skills,7,soft
+424,Operations Management,4,business
+424,Risk Management,5,business
+424,Marketing Strategy,5,business
+425,AWS,8,technical
+425,JavaScript,10,technical
+425,Tableau,6,technical
+425,R,6,technical
+425,Spark,8,technical
+425,Emotional Intelligence,4,soft
+425,Negotiation,6,soft
+425,Operations Management,7,business
+425,Entrepreneurship,8,business
+426,Git,9,technical
+426,Networking,7,technical
+426,Node.js,7,technical
+426,Decision Making,5,soft
+426,Mentoring,6,soft
+426,Supply Chain,4,business
+426,Risk Management,3,business
+426,Marketing Strategy,5,business
+427,Unreal Engine,8,technical
+427,Machine Learning,8,technical
+427,TensorFlow,8,technical
+427,Java,8,technical
+427,Python,6,technical
+427,Creativity,5,soft
+427,Mentoring,5,soft
+427,Communication,9,soft
+427,Marketing Strategy,3,business
+427,Market Research,6,business
+427,Project Management,4,business
+428,MATLAB,7,technical
+428,Computer Vision,6,technical
+428,Figma,5,technical
+428,Problem Solving,7,soft
+428,Leadership,7,soft
+428,Strategic Thinking,5,soft
+428,Adaptability,5,soft
+428,Risk Management,8,business
+428,Project Management,5,business
+428,Financial Modeling,6,business
+429,Go,6,technical
+429,SQL,10,technical
+429,Linux,9,technical
+429,React,5,technical
+429,Problem Solving,7,soft
+429,Critical Thinking,9,soft
+429,Scrum,8,business
+429,Agile,7,business
+430,Power BI,10,technical
+430,AutoCAD,9,technical
+430,Spark,6,technical
+430,Leadership,8,soft
+430,Negotiation,5,soft
+430,Adaptability,8,soft
+430,Entrepreneurship,7,business
+431,Terraform,7,technical
+431,Go,9,technical
+431,C++,9,technical
+431,Computer Vision,10,technical
+431,Critical Thinking,5,soft
+431,Conflict Resolution,9,soft
+431,Communication,9,soft
+431,Presentation Skills,9,soft
+431,Project Management,8,business
+431,Scrum,4,business
+431,Entrepreneurship,3,business
+432,R,5,technical
+432,Networking,10,technical
+432,AutoCAD,5,technical
+432,TensorFlow,10,technical
+432,Rust,6,technical
+432,Emotional Intelligence,9,soft
+432,Leadership,9,soft
+432,Adaptability,9,soft
+432,Agile,6,business
+432,Sales,7,business
+432,Financial Modeling,3,business
+433,Unreal Engine,5,technical
+433,NLP,9,technical
+433,Kotlin,9,technical
+433,Decision Making,6,soft
+433,Adaptability,4,soft
+433,Creativity,6,soft
+433,Risk Management,5,business
+434,IoT,7,technical
+434,MATLAB,10,technical
+434,Unreal Engine,6,technical
+434,GCP,5,technical
+434,Presentation Skills,4,soft
+434,Negotiation,8,soft
+434,Strategic Thinking,9,soft
+434,Mentoring,7,soft
+434,Risk Management,7,business
+434,Supply Chain,3,business
+435,Machine Learning,8,technical
+435,3D Modeling,8,technical
+435,Adobe Creative Suite,5,technical
+435,Creativity,6,soft
+435,Conflict Resolution,6,soft
+435,Market Research,8,business
+435,Sales,6,business
+435,Consulting,8,business
+436,Machine Learning,5,technical
+436,Java,9,technical
+436,AutoCAD,7,technical
+436,Unreal Engine,9,technical
+436,Mentoring,4,soft
+436,Teamwork,6,soft
+436,Negotiation,5,soft
+436,Consulting,7,business
+436,Product Strategy,4,business
+437,Hadoop,8,technical
+437,GCP,9,technical
+437,Azure,8,technical
+437,FastAPI,6,technical
+437,Selenium,10,technical
+437,TypeScript,8,technical
+437,Critical Thinking,9,soft
+437,Leadership,4,soft
+437,Project Management,8,business
+437,Client Management,8,business
+438,Computer Vision,6,technical
+438,Git,6,technical
+438,Terraform,8,technical
+438,Time Management,7,soft
+438,Mentoring,7,soft
+438,Problem Solving,9,soft
+438,Emotional Intelligence,6,soft
+438,Product Strategy,6,business
+438,Business Analysis,3,business
+438,Market Research,3,business
+439,Unreal Engine,8,technical
+439,Go,9,technical
+439,Hadoop,10,technical
+439,FastAPI,10,technical
+439,Spark,5,technical
+439,Time Management,4,soft
+439,Problem Solving,5,soft
+439,Agile,7,business
+439,Business Analysis,5,business
+439,Product Strategy,5,business
+440,TensorFlow,8,technical
+440,Linux,5,technical
+440,Hadoop,9,technical
+440,Rust,7,technical
+440,Terraform,5,technical
+440,Data Analysis,8,technical
+440,Adaptability,7,soft
+440,Leadership,4,soft
+440,Communication,8,soft
+440,Negotiation,5,soft
+440,Product Strategy,3,business
+440,Risk Management,7,business
+440,Sales,4,business
+441,FastAPI,9,technical
+441,Unreal Engine,5,technical
+441,Kotlin,10,technical
+441,React,5,technical
+441,Selenium,9,technical
+441,Teamwork,5,soft
+441,Mentoring,6,soft
+441,Client Management,8,business
+442,MATLAB,5,technical
+442,GCP,6,technical
+442,Kotlin,8,technical
+442,Python,6,technical
+442,3D Modeling,8,technical
+442,Presentation Skills,8,soft
+442,Communication,6,soft
+442,Supply Chain,7,business
+442,Product Strategy,8,business
+442,Business Analysis,6,business
+443,Tableau,5,technical
+443,Linux,6,technical
+443,Node.js,5,technical
+443,TypeScript,7,technical
+443,Power BI,6,technical
+443,Adaptability,4,soft
+443,Problem Solving,4,soft
+443,Presentation Skills,8,soft
+443,Market Research,3,business
+443,Supply Chain,4,business
+443,Sales,8,business
+444,Solidity,9,technical
+444,Adobe Creative Suite,8,technical
+444,AutoCAD,7,technical
+444,Networking,6,technical
+444,Power BI,10,technical
+444,IoT,6,technical
+444,Presentation Skills,9,soft
+444,Mentoring,9,soft
+444,Emotional Intelligence,6,soft
+444,Business Analysis,3,business
+444,Agile,8,business
+444,Risk Management,6,business
+445,Azure,7,technical
+445,AutoCAD,9,technical
+445,3D Modeling,8,technical
+445,Data Analysis,9,technical
+445,Tableau,8,technical
+445,NLP,7,technical
+445,Mentoring,5,soft
+445,Leadership,7,soft
+445,Adaptability,6,soft
+445,Product Strategy,3,business
+445,Operations Management,5,business
+446,React,6,technical
+446,Adobe Creative Suite,8,technical
+446,Excel,7,technical
+446,Computer Vision,6,technical
+446,Unity,5,technical
+446,Strategic Thinking,6,soft
+446,Creativity,8,soft
+446,Emotional Intelligence,8,soft
+446,Market Research,7,business
+447,AWS,7,technical
+447,TensorFlow,5,technical
+447,Solidity,9,technical
+447,Kubernetes,10,technical
+447,Computer Vision,10,technical
+447,Conflict Resolution,5,soft
+447,Negotiation,4,soft
+447,Problem Solving,8,soft
+447,Decision Making,6,soft
+447,Client Management,4,business
+447,Product Strategy,7,business
+448,Hadoop,7,technical
+448,Rust,7,technical
+448,JavaScript,9,technical
+448,PyTorch,8,technical
+448,Python,7,technical
+448,Terraform,8,technical
+448,Mentoring,8,soft
+448,Leadership,5,soft
+448,Problem Solving,8,soft
+448,Conflict Resolution,4,soft
+448,Market Research,3,business
+449,TensorFlow,5,technical
+449,AutoCAD,6,technical
+449,MATLAB,7,technical
+449,Machine Learning,6,technical
+449,Critical Thinking,7,soft
+449,Strategic Thinking,5,soft
+449,Entrepreneurship,8,business
+450,SQL,8,technical
+450,IoT,8,technical
+450,3D Modeling,7,technical
+450,Leadership,6,soft
+450,Time Management,5,soft
+450,Project Management,5,business
+450,Financial Modeling,3,business
+450,Business Analysis,4,business
+451,TensorFlow,8,technical
+451,Django,8,technical
+451,Docker,8,technical
+451,Leadership,9,soft
+451,Conflict Resolution,4,soft
+451,Supply Chain,6,business
+452,AutoCAD,9,technical
+452,AWS,10,technical
+452,Excel,5,technical
+452,C++,5,technical
+452,Time Management,5,soft
+452,Conflict Resolution,5,soft
+452,Supply Chain,4,business
+453,Power BI,6,technical
+453,Embedded Systems,6,technical
+453,Kotlin,7,technical
+453,Git,9,technical
+453,Figma,5,technical
+453,C++,9,technical
+453,Decision Making,6,soft
+453,Conflict Resolution,7,soft
+453,Product Strategy,5,business
+453,Consulting,8,business
+453,Client Management,5,business
+454,Unreal Engine,6,technical
+454,JavaScript,9,technical
+454,Embedded Systems,6,technical
+454,Creativity,8,soft
+454,Leadership,8,soft
+454,Emotional Intelligence,6,soft
+454,Operations Management,4,business
+454,Marketing Strategy,7,business
+455,AWS,7,technical
+455,Azure,9,technical
+455,Statistics,9,technical
+455,Java,8,technical
+455,Negotiation,8,soft
+455,Emotional Intelligence,6,soft
+455,Project Management,6,business
+455,Financial Modeling,3,business
+456,NLP,5,technical
+456,Linux,6,technical
+456,AutoCAD,9,technical
+456,Problem Solving,6,soft
+456,Communication,8,soft
+456,Presentation Skills,9,soft
+456,Entrepreneurship,4,business
+457,Networking,9,technical
+457,Figma,7,technical
+457,Java,5,technical
+457,IoT,6,technical
+457,3D Modeling,6,technical
+457,Conflict Resolution,8,soft
+457,Leadership,4,soft
+457,Critical Thinking,4,soft
+457,Presentation Skills,6,soft
+457,Risk Management,4,business
+457,Client Management,8,business
+458,Python,9,technical
+458,JavaScript,8,technical
+458,Deep Learning,8,technical
+458,Node.js,10,technical
+458,Solidity,9,technical
+458,Time Management,6,soft
+458,Critical Thinking,8,soft
+458,Marketing Strategy,6,business
+458,Consulting,8,business
+458,Operations Management,6,business
+459,Networking,8,technical
+459,Statistics,9,technical
+459,Kotlin,9,technical
+459,Emotional Intelligence,6,soft
+459,Mentoring,8,soft
+459,Operations Management,3,business
+459,Client Management,8,business
+460,Unreal Engine,9,technical
+460,React,6,technical
+460,Computer Vision,10,technical
+460,Decision Making,8,soft
+460,Emotional Intelligence,4,soft
+460,Mentoring,4,soft
+460,Sales,8,business
+460,Product Strategy,6,business
+460,Client Management,4,business
+461,C++,6,technical
+461,Django,6,technical
+461,Kotlin,6,technical
+461,3D Modeling,10,technical
+461,Figma,9,technical
+461,Problem Solving,9,soft
+461,Leadership,8,soft
+461,Market Research,7,business
+462,Figma,9,technical
+462,Unreal Engine,9,technical
+462,Go,10,technical
+462,Linux,6,technical
+462,Blockchain,9,technical
+462,Computer Vision,10,technical
+462,Teamwork,9,soft
+462,Creativity,7,soft
+462,Scrum,8,business
+462,Operations Management,3,business
+463,Kotlin,9,technical
+463,Spark,7,technical
+463,Networking,5,technical
+463,Computer Vision,8,technical
+463,Data Analysis,9,technical
+463,Emotional Intelligence,8,soft
+463,Adaptability,4,soft
+463,Time Management,8,soft
+463,Communication,8,soft
+463,Sales,8,business
+463,Financial Modeling,8,business
+464,Figma,6,technical
+464,NLP,5,technical
+464,Python,5,technical
+464,GCP,6,technical
+464,Adaptability,7,soft
+464,Problem Solving,7,soft
+464,Time Management,6,soft
+464,Communication,8,soft
+464,Risk Management,7,business
+464,Project Management,4,business
+464,Market Research,5,business
+465,FastAPI,7,technical
+465,JavaScript,10,technical
+465,Unity,8,technical
+465,Decision Making,7,soft
+465,Presentation Skills,4,soft
+465,Risk Management,7,business
+466,TypeScript,7,technical
+466,TensorFlow,6,technical
+466,Kubernetes,9,technical
+466,AWS,9,technical
+466,Azure,5,technical
+466,Adaptability,6,soft
+466,Time Management,7,soft
+466,Teamwork,8,soft
+466,Presentation Skills,7,soft
+466,Market Research,5,business
+467,Machine Learning,6,technical
+467,Cybersecurity,5,technical
+467,TensorFlow,6,technical
+467,Data Analysis,9,technical
+467,GCP,6,technical
+467,Creativity,5,soft
+467,Communication,6,soft
+467,Time Management,6,soft
+467,Leadership,9,soft
+467,Marketing Strategy,3,business
+467,Business Analysis,4,business
+468,Go,9,technical
+468,Figma,5,technical
+468,GCP,8,technical
+468,Tableau,5,technical
+468,Machine Learning,5,technical
+468,Creativity,8,soft
+468,Communication,9,soft
+468,Project Management,5,business
+468,Marketing Strategy,7,business
+469,Java,8,technical
+469,TensorFlow,5,technical
+469,Django,5,technical
+469,Go,10,technical
+469,Adobe Creative Suite,6,technical
+469,FastAPI,6,technical
+469,Strategic Thinking,5,soft
+469,Presentation Skills,7,soft
+469,Negotiation,4,soft
+469,Emotional Intelligence,8,soft
+469,Sales,4,business
+469,Client Management,7,business
+469,Market Research,3,business
+470,SQL,6,technical
+470,Terraform,9,technical
+470,Power BI,8,technical
+470,Statistics,9,technical
+470,Deep Learning,5,technical
+470,Teamwork,7,soft
+470,Critical Thinking,5,soft
+470,Strategic Thinking,8,soft
+470,Risk Management,5,business
+470,Entrepreneurship,6,business
+471,Terraform,9,technical
+471,Figma,10,technical
+471,Hadoop,9,technical
+471,Adobe Creative Suite,10,technical
+471,Azure,8,technical
+471,Emotional Intelligence,5,soft
+471,Creativity,8,soft
+471,Time Management,6,soft
+471,Market Research,6,business
+471,Consulting,5,business
+472,Kubernetes,6,technical
+472,FastAPI,9,technical
+472,Data Analysis,8,technical
+472,Tableau,9,technical
+472,Spark,5,technical
+472,Leadership,5,soft
+472,Problem Solving,9,soft
+472,Conflict Resolution,4,soft
+472,Business Analysis,7,business
+473,AutoCAD,10,technical
+473,Spark,5,technical
+473,Java,10,technical
+473,Jenkins,7,technical
+473,Excel,6,technical
+473,Problem Solving,9,soft
+473,Presentation Skills,9,soft
+473,Adaptability,4,soft
+473,Communication,4,soft
+473,Risk Management,7,business
+473,Business Analysis,3,business
+473,Consulting,3,business
+474,Spark,10,technical
+474,NLP,7,technical
+474,Rust,9,technical
+474,Statistics,10,technical
+474,SQL,9,technical
+474,FastAPI,8,technical
+474,Emotional Intelligence,5,soft
+474,Critical Thinking,6,soft
+474,Business Analysis,7,business
+474,Consulting,3,business
+475,Excel,10,technical
+475,Java,8,technical
+475,React,8,technical
+475,AutoCAD,5,technical
+475,Cybersecurity,7,technical
+475,Computer Vision,6,technical
+475,Teamwork,4,soft
+475,Problem Solving,7,soft
+475,Negotiation,6,soft
+475,Financial Modeling,3,business
+476,Docker,8,technical
+476,Unity,5,technical
+476,Kubernetes,9,technical
+476,Decision Making,8,soft
+476,Emotional Intelligence,6,soft
+476,Critical Thinking,5,soft
+476,Entrepreneurship,6,business
+476,Project Management,7,business
+476,Risk Management,3,business
+477,MATLAB,8,technical
+477,Go,7,technical
+477,R,10,technical
+477,Decision Making,6,soft
+477,Strategic Thinking,5,soft
+477,Communication,8,soft
+477,Critical Thinking,8,soft
+477,Consulting,3,business
+477,Client Management,7,business
+478,IoT,5,technical
+478,React,9,technical
+478,TensorFlow,5,technical
+478,Conflict Resolution,7,soft
+478,Presentation Skills,7,soft
+478,Creativity,5,soft
+478,Project Management,5,business
+479,Computer Vision,8,technical
+479,FastAPI,7,technical
+479,Node.js,6,technical
+479,Terraform,6,technical
+479,Machine Learning,7,technical
+479,SQL,5,technical
+479,Teamwork,9,soft
+479,Strategic Thinking,9,soft
+479,Conflict Resolution,5,soft
+479,Scrum,3,business
+479,Product Strategy,7,business
+479,Agile,7,business
+480,Excel,7,technical
+480,Power BI,5,technical
+480,Cybersecurity,5,technical
+480,Leadership,5,soft
+480,Time Management,5,soft
+480,Marketing Strategy,7,business
+480,Consulting,3,business
+481,Solidity,5,technical
+481,React,8,technical
+481,MATLAB,5,technical
+481,Time Management,5,soft
+481,Teamwork,7,soft
+481,Strategic Thinking,4,soft
+481,Scrum,4,business
+482,Power BI,10,technical
+482,Computer Vision,8,technical
+482,SQL,9,technical
+482,Strategic Thinking,9,soft
+482,Teamwork,8,soft
+482,Project Management,8,business
+483,Excel,7,technical
+483,Deep Learning,7,technical
+483,TypeScript,8,technical
+483,Python,7,technical
+483,Figma,5,technical
+483,Adobe Creative Suite,9,technical
+483,Conflict Resolution,7,soft
+483,Critical Thinking,9,soft
+483,Client Management,3,business
+484,Computer Vision,6,technical
+484,GCP,6,technical
+484,Kubernetes,10,technical
+484,Data Analysis,5,technical
+484,Problem Solving,9,soft
+484,Leadership,9,soft
+484,Mentoring,7,soft
+484,Critical Thinking,9,soft
+484,Operations Management,5,business
+484,Scrum,5,business
+484,Project Management,3,business
+485,Terraform,10,technical
+485,Blockchain,10,technical
+485,Unity,9,technical
+485,AutoCAD,5,technical
+485,Solidity,8,technical
+485,Excel,5,technical
+485,Negotiation,9,soft
+485,Decision Making,6,soft
+485,Financial Modeling,3,business
+485,Client Management,7,business
+486,Django,5,technical
+486,Embedded Systems,7,technical
+486,Docker,6,technical
+486,3D Modeling,7,technical
+486,Python,6,technical
+486,Teamwork,7,soft
+486,Adaptability,4,soft
+486,Sales,5,business
+487,Linux,7,technical
+487,Figma,10,technical
+487,C++,7,technical
+487,Tableau,6,technical
+487,Time Management,6,soft
+487,Critical Thinking,9,soft
+487,Business Analysis,4,business
+487,Product Strategy,4,business
+487,Financial Modeling,5,business
+488,Rust,9,technical
+488,MATLAB,6,technical
+488,PyTorch,8,technical
+488,Leadership,4,soft
+488,Communication,9,soft
+488,Entrepreneurship,8,business
+489,Embedded Systems,5,technical
+489,Azure,7,technical
+489,Deep Learning,6,technical
+489,Java,5,technical
+489,R,7,technical
+489,Networking,8,technical
+489,Conflict Resolution,9,soft
+489,Mentoring,5,soft
+489,Decision Making,9,soft
+489,Financial Modeling,6,business
+490,Computer Vision,9,technical
+490,AutoCAD,7,technical
+490,Statistics,9,technical
+490,Teamwork,9,soft
+490,Time Management,5,soft
+490,Strategic Thinking,8,soft
+490,Leadership,4,soft
+490,Supply Chain,5,business
+490,Business Analysis,3,business
+491,Unreal Engine,10,technical
+491,Kubernetes,5,technical
+491,AWS,5,technical
+491,Leadership,8,soft
+491,Presentation Skills,7,soft
+491,Conflict Resolution,5,soft
+491,Client Management,7,business
+491,Entrepreneurship,4,business
+491,Agile,6,business
+492,Terraform,6,technical
+492,Kubernetes,5,technical
+492,SQL,5,technical
+492,Jenkins,10,technical
+492,Node.js,8,technical
+492,Communication,8,soft
+492,Teamwork,9,soft
+492,Client Management,4,business
+492,Product Strategy,6,business
+492,Project Management,4,business
+493,Computer Vision,6,technical
+493,JavaScript,7,technical
+493,Terraform,10,technical
+493,R,10,technical
+493,Embedded Systems,9,technical
+493,Deep Learning,5,technical
+493,Conflict Resolution,8,soft
+493,Negotiation,9,soft
+493,Teamwork,6,soft
+493,Leadership,9,soft
+493,Sales,5,business
+493,Market Research,5,business
+493,Client Management,3,business
+494,Django,7,technical
+494,Unity,8,technical
+494,Cybersecurity,8,technical
+494,Blockchain,5,technical
+494,Embedded Systems,9,technical
+494,Deep Learning,6,technical
+494,Time Management,5,soft
+494,Creativity,4,soft
+494,Sales,6,business
+495,Excel,8,technical
+495,Docker,8,technical
+495,NLP,10,technical
+495,3D Modeling,10,technical
+495,Power BI,7,technical
+495,Java,5,technical
+495,Adaptability,5,soft
+495,Emotional Intelligence,8,soft
+495,Conflict Resolution,6,soft
+495,Leadership,9,soft
+495,Operations Management,3,business
+495,Scrum,5,business
+496,Data Analysis,6,technical
+496,Cybersecurity,5,technical
+496,C++,6,technical
+496,Python,5,technical
+496,GCP,7,technical
+496,Mentoring,7,soft
+496,Leadership,7,soft
+496,Operations Management,8,business
+496,Marketing Strategy,7,business
+496,Consulting,6,business
+497,Hadoop,8,technical
+497,C++,7,technical
+497,Statistics,5,technical
+497,Problem Solving,8,soft
+497,Critical Thinking,6,soft
+497,Consulting,7,business
+497,Risk Management,3,business
+497,Sales,5,business
+498,AutoCAD,10,technical
+498,IoT,10,technical
+498,Spark,5,technical
+498,TensorFlow,6,technical
+498,Power BI,5,technical
+498,Time Management,8,soft
+498,Creativity,4,soft
+498,Teamwork,5,soft
+498,Critical Thinking,7,soft
+498,Financial Modeling,3,business
+498,Market Research,5,business
+499,Jenkins,8,technical
+499,MATLAB,10,technical
+499,NLP,6,technical
+499,Power BI,7,technical
+499,Emotional Intelligence,8,soft
+499,Problem Solving,7,soft
+499,Critical Thinking,9,soft
+499,Client Management,6,business
+500,TypeScript,8,technical
+500,Terraform,8,technical
+500,Power BI,10,technical
+500,Figma,7,technical
+500,Cybersecurity,7,technical
+500,Teamwork,4,soft
+500,Problem Solving,8,soft
+500,Adaptability,9,soft
+500,Market Research,4,business
+500,Project Management,7,business

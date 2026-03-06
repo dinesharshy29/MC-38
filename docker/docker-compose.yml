@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.backend
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:///./pathfinder.db
+      - JWT_SECRET=${JWT_SECRET:-pathfinder-production-secret}
+      - CORS_ORIGINS=http://localhost:3000,http://localhost:80
+    volumes:
+      - backend_data:/app/backend
+
+  frontend:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+
+volumes:
+  backend_data:

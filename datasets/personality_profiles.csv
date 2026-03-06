@@ -1,0 +1,501 @@
+career_id,career_name,openness,conscientiousness,extraversion,agreeableness,neuroticism
+1,AI Engineer,0.86,0.81,0.63,0.98,0.33
+2,ML Engineer,0.45,0.96,0.9,0.52,0.49
+3,NLP Scientist,0.54,0.51,0.33,0.3,0.53
+4,Computer Vision Engineer,0.8,0.58,0.74,0.56,0.64
+5,AI Research Scientist,0.58,0.54,0.89,0.47,0.21
+6,Deep Learning Engineer,0.82,0.34,0.45,0.34,0.39
+7,MLOps Engineer,0.79,0.73,0.99,0.76,0.1
+8,AI Ethics Consultant,0.56,0.95,0.98,0.33,0.31
+9,Robotics AI Developer,0.75,0.58,0.98,0.68,0.66
+10,Conversational AI Designer,0.73,0.51,0.64,0.3,0.27
+11,Software Engineer,0.84,0.45,0.84,0.79,0.38
+12,Full Stack Developer,0.59,0.44,0.54,0.93,0.45
+13,Frontend Developer,0.62,0.54,0.9,0.49,0.67
+14,Backend Developer,0.58,0.8,0.26,0.78,0.48
+15,Mobile App Developer,0.55,0.48,0.42,0.72,0.63
+16,DevOps Engineer,0.98,0.67,0.43,0.37,0.22
+17,Site Reliability Engineer,0.85,0.46,0.62,0.62,0.37
+18,Software Architect,0.94,0.61,0.57,0.51,0.34
+19,QA Engineer,0.87,0.69,0.56,0.52,0.29
+20,Embedded Systems Developer,0.47,0.69,0.51,0.95,0.4
+21,Data Scientist,0.91,0.61,0.62,0.62,0.53
+22,Data Analyst,0.85,0.42,0.26,0.91,0.47
+23,Business Intelligence Analyst,0.73,0.77,0.78,0.76,0.6
+24,Data Engineer,0.77,0.63,0.7,0.96,0.3
+25,Statistician,0.76,0.75,0.68,0.31,0.57
+26,Quantitative Analyst,0.62,0.46,0.69,0.81,0.65
+27,Analytics Manager,0.52,0.52,0.4,0.97,0.51
+28,Research Data Scientist,0.32,0.49,0.81,0.95,0.31
+29,Decision Scientist,0.77,0.64,0.73,0.33,0.34
+30,Data Visualization Specialist,0.71,0.67,0.52,0.52,0.3
+31,Cybersecurity Analyst,0.52,0.62,0.25,0.88,0.15
+32,Penetration Tester,0.85,0.75,0.25,0.37,0.51
+33,Security Architect,0.56,0.41,0.87,0.84,0.59
+34,SOC Analyst,0.36,0.94,0.85,0.92,0.66
+35,Incident Response Specialist,0.31,0.66,0.39,0.4,0.36
+36,Cryptographer,0.33,0.44,0.83,0.92,0.29
+37,Security Consultant,0.73,0.6,0.71,0.85,0.13
+38,Threat Intelligence Analyst,0.39,0.9,0.56,0.93,0.37
+39,Cloud Security Engineer,0.63,0.66,0.3,0.88,0.43
+40,Digital Forensics Analyst,0.49,0.45,0.66,0.73,0.12
+41,Cloud Engineer,0.63,0.92,0.6,0.36,0.34
+42,Cloud Architect,0.58,0.33,0.23,0.8,0.58
+43,Cloud Solutions Consultant,0.88,0.47,0.66,0.79,0.21
+44,AWS Specialist,0.54,0.95,0.84,0.49,0.17
+45,Azure Administrator,0.52,0.75,0.93,0.36,0.44
+46,GCP Engineer,0.42,0.9,0.92,0.88,0.41
+47,Cloud DevOps Engineer,0.86,0.88,0.81,0.78,0.46
+48,Cloud Migration Specialist,0.68,0.34,0.92,0.99,0.38
+49,Serverless Developer,0.87,0.59,0.81,0.92,0.11
+50,Cloud Cost Analyst,0.52,0.59,0.32,0.56,0.55
+51,FinTech Developer,0.82,0.83,0.93,0.79,0.52
+52,Blockchain Developer,0.83,0.64,0.78,0.82,0.38
+53,Quantitative Trader,0.81,0.68,0.43,0.65,0.52
+54,Risk Analyst,0.49,0.95,0.75,0.5,0.43
+55,Payment Systems Engineer,0.36,0.73,0.84,0.8,0.15
+56,RegTech Specialist,0.4,0.42,0.42,0.51,0.57
+57,InsurTech Developer,0.96,0.45,0.84,0.88,0.14
+58,DeFi Developer,0.78,0.45,0.5,0.62,0.51
+59,Financial Data Analyst,0.43,0.75,0.55,0.32,0.47
+60,Algorithmic Trading Engineer,0.56,0.4,0.51,0.72,0.44
+61,Health Informatics Specialist,0.88,0.33,0.78,0.68,0.69
+62,Biomedical Engineer,0.83,0.77,0.59,0.7,0.26
+63,Clinical Data Analyst,0.39,0.9,0.55,0.3,0.67
+64,Telemedicine Developer,0.56,0.51,0.51,0.87,0.62
+65,Health AI Researcher,0.44,0.72,0.35,0.57,0.49
+66,Medical Device Engineer,0.94,0.98,0.32,0.53,0.45
+67,Genomics Data Scientist,0.74,0.65,0.61,0.34,0.62
+68,Digital Health Product Manager,0.53,0.69,0.21,0.44,0.44
+69,Pharmaceutical Data Scientist,0.71,0.34,0.73,0.39,0.28
+70,Healthcare UX Designer,0.32,0.58,0.56,0.82,0.25
+71,EdTech Developer,0.49,0.61,0.32,0.73,0.47
+72,Instructional Designer,0.67,0.85,0.79,0.83,0.67
+73,Learning Experience Designer,0.9,0.97,0.5,0.96,0.34
+74,Curriculum Technologist,0.47,0.99,0.33,0.92,0.15
+75,Education Data Analyst,0.6,0.76,0.69,0.6,0.13
+76,E-Learning Developer,0.68,0.43,0.91,0.56,0.37
+77,Gamification Specialist,0.39,0.6,0.99,0.6,0.7
+78,LMS Administrator,0.33,0.92,0.47,0.47,0.55
+79,Educational AI Developer,0.32,0.34,0.49,0.44,0.32
+80,Assessment Designer,0.48,0.86,0.44,0.98,0.49
+81,Solar Energy Engineer,0.82,0.71,1.0,0.87,0.31
+82,Wind Energy Engineer,0.51,0.34,0.88,0.4,0.22
+83,Energy Data Analyst,0.46,0.91,0.45,0.37,0.4
+84,Sustainability Consultant,0.33,0.38,0.56,0.39,0.25
+85,Green Building Designer,0.65,0.96,0.82,0.35,0.53
+86,Energy Storage Engineer,0.75,0.86,0.29,0.79,0.14
+87,Carbon Credit Analyst,0.76,0.75,0.32,0.88,0.64
+88,Clean Energy Policy Analyst,0.77,0.97,0.49,0.34,0.23
+89,Smart Grid Engineer,0.71,0.84,0.56,0.76,0.67
+90,Environmental Engineer,0.39,0.8,0.98,0.42,0.43
+91,Aerospace Engineer,0.91,0.82,0.65,0.47,0.57
+92,Satellite Systems Engineer,0.53,0.8,0.32,0.41,0.29
+93,Space Mission Analyst,0.68,0.5,0.93,0.88,0.32
+94,Rocket Propulsion Engineer,0.59,0.62,0.52,0.52,0.33
+95,Space Data Scientist,0.68,0.36,0.37,0.82,0.54
+96,Orbital Mechanics Engineer,0.42,0.52,0.83,0.8,0.48
+97,Space Policy Analyst,0.58,0.65,0.73,0.89,0.58
+98,Astrobiology Researcher,0.56,0.76,0.87,0.66,0.33
+99,Launch Operations Engineer,0.41,0.74,0.23,0.7,0.13
+100,Space Communication Engineer,0.88,0.72,0.34,0.93,0.46
+101,Blockchain Developer,0.78,0.52,0.49,0.41,0.49
+102,Smart Contract Engineer,0.36,0.48,0.5,0.73,0.53
+103,Web3 Frontend Developer,0.72,0.44,0.94,0.7,0.26
+104,Tokenomics Designer,0.35,0.95,0.58,0.55,0.64
+105,DAO Specialist,0.84,0.62,0.3,0.66,0.29
+106,NFT Platform Developer,0.39,0.93,0.7,0.67,0.29
+107,Crypto Security Analyst,0.87,0.54,0.71,0.7,0.61
+108,Protocol Engineer,0.52,0.47,0.43,0.74,0.18
+109,Consensus Algorithm Researcher,0.96,0.63,0.21,0.6,0.28
+110,Web3 Product Manager,0.49,0.8,0.78,0.46,0.19
+111,UI/UX Designer,0.39,0.64,0.44,0.55,0.13
+112,Graphic Designer,0.31,0.56,0.78,0.48,0.12
+113,Motion Graphics Artist,0.38,0.67,0.25,0.88,0.18
+114,3D Artist,0.37,0.81,0.63,0.43,0.42
+115,Video Game Designer,1.0,0.51,0.44,0.46,0.61
+116,Animation Director,0.89,0.95,0.71,0.74,0.13
+117,Creative Director,0.47,0.35,0.82,0.53,0.65
+118,Brand Strategist,0.68,0.83,0.64,0.74,0.7
+119,Visual Effects Artist,0.31,0.78,0.48,0.51,0.7
+120,Sound Designer,0.67,0.8,0.35,0.89,0.19
+121,Digital Marketing Manager,0.83,0.35,0.94,0.99,0.62
+122,SEO Specialist,0.93,0.62,0.72,0.36,0.4
+123,Content Strategist,0.5,0.43,0.92,0.97,0.1
+124,Social Media Manager,0.73,0.78,0.68,0.85,0.21
+125,Growth Hacker,0.66,0.74,0.59,0.43,0.47
+126,PPC Specialist,0.75,0.64,0.7,0.92,0.42
+127,Email Marketing Manager,0.45,0.51,0.29,0.85,0.57
+128,Influencer Marketing Manager,0.5,0.67,0.82,0.77,0.26
+129,Marketing Analytics Lead,0.35,0.95,0.81,0.7,0.16
+130,Conversion Rate Optimizer,0.73,0.68,0.98,0.57,0.3
+131,Product Manager,0.4,0.67,0.51,0.7,0.22
+132,Technical Product Manager,0.89,0.41,1.0,0.77,0.18
+133,Growth Product Manager,0.4,0.81,0.99,0.99,0.57
+134,Platform Product Manager,0.87,0.74,0.43,0.36,0.4
+135,AI Product Manager,0.62,0.63,0.58,0.96,0.65
+136,Product Analyst,0.55,0.81,0.4,0.32,0.47
+137,Product Design Lead,0.45,0.75,0.93,0.8,0.16
+138,Chief Product Officer,0.98,0.76,0.44,0.57,0.16
+139,Product Operations Manager,0.74,0.93,0.86,0.37,0.47
+140,Product Marketing Manager,0.84,0.31,0.59,0.3,0.21
+141,Management Consultant,0.41,0.95,0.24,0.55,0.23
+142,Strategy Analyst,0.62,0.44,0.49,0.49,0.3
+143,Business Analyst,0.6,0.58,0.85,0.79,0.16
+144,Operations Manager,0.36,0.92,0.79,0.34,0.67
+145,Business Development Manager,0.77,0.67,0.43,0.73,0.58
+146,Change Management Consultant,0.77,0.67,0.64,0.62,0.44
+147,Process Improvement Analyst,0.39,0.32,0.94,0.84,0.67
+148,Corporate Strategist,0.98,0.58,0.59,0.72,0.41
+149,Mergers & Acquisitions Analyst,0.69,0.33,0.86,0.88,0.28
+150,Organizational Development Specialist,0.4,0.62,0.75,0.55,0.13
+151,Investment Banker,0.59,0.94,0.29,0.39,0.11
+152,Financial Analyst,0.83,0.85,0.94,0.44,0.64
+153,Portfolio Manager,0.6,0.66,0.53,0.83,0.29
+154,Credit Analyst,0.89,0.58,0.39,0.6,0.4
+155,Equity Research Analyst,0.65,0.65,0.63,0.87,0.42
+156,Treasury Manager,0.39,0.56,0.85,0.71,0.56
+157,Wealth Manager,0.44,0.65,0.85,0.77,0.2
+158,Compliance Officer,0.43,0.31,0.76,0.9,0.45
+159,Actuarial Analyst,0.4,0.48,0.84,0.76,0.21
+160,Tax Consultant,0.98,0.61,0.4,0.71,0.39
+161,Doctor (MBBS),0.92,0.84,0.53,0.32,0.62
+162,Surgeon,0.48,0.78,0.86,0.86,0.22
+163,Dentist,0.9,0.72,1.0,0.5,0.51
+164,Pharmacist,0.98,0.69,0.66,0.48,0.4
+165,Clinical Psychologist,0.99,0.69,0.57,0.38,0.53
+166,Physiotherapist,0.76,0.53,0.24,0.74,0.37
+167,Radiologist,0.69,0.6,0.81,0.87,0.47
+168,Pathologist,0.38,0.76,0.34,0.43,0.34
+169,Pediatrician,0.79,0.43,0.22,0.64,0.19
+170,Dermatologist,0.8,0.67,0.54,0.52,0.14
+171,Corporate Lawyer,0.45,0.33,0.21,0.92,0.31
+172,Intellectual Property Lawyer,0.81,0.37,0.72,0.53,0.18
+173,Cyber Law Specialist,0.76,0.75,0.92,0.34,0.48
+174,Litigation Lawyer,0.32,0.86,0.67,0.47,0.56
+175,Legal Analyst,0.37,0.8,0.86,0.36,0.14
+176,Compliance Attorney,0.99,0.51,0.59,0.85,0.19
+177,Patent Attorney,0.36,0.42,0.22,0.74,0.56
+178,Tax Lawyer,0.99,0.68,0.43,0.43,0.56
+179,Criminal Defense Lawyer,0.94,0.31,0.64,0.71,0.16
+180,Legal Tech Developer,0.88,0.81,1.0,0.91,0.23
+181,Policy Analyst,0.39,0.56,0.35,0.31,0.55
+182,Public Administration Officer,0.9,0.92,0.78,0.49,0.61
+183,Urban Planner,0.6,0.32,0.84,0.95,0.6
+184,Diplomat,0.37,0.83,0.39,0.72,0.5
+185,Intelligence Analyst,0.4,0.52,0.47,0.56,0.1
+186,Government Data Scientist,0.35,0.32,0.29,0.5,0.22
+187,Public Health Administrator,0.52,0.6,0.71,0.94,0.56
+188,Defense Analyst,0.7,0.95,0.5,0.69,0.18
+189,Civil Services Officer,0.89,0.43,0.68,0.4,0.61
+190,Regulatory Affairs Specialist,0.4,0.91,0.44,0.82,0.4
+191,Robotics Engineer,0.5,0.67,0.56,0.56,0.11
+192,Automation Engineer,0.57,0.88,0.88,0.59,0.21
+193,Control Systems Engineer,0.33,0.48,0.77,0.4,0.5
+194,Mechatronics Engineer,0.3,0.84,0.81,0.95,0.32
+195,Industrial Robot Programmer,0.45,0.76,0.42,0.74,0.13
+196,Robot Perception Engineer,0.65,0.44,0.5,0.75,0.24
+197,Swarm Robotics Researcher,0.71,0.88,0.95,0.47,0.15
+198,Human-Robot Interaction Designer,0.35,0.4,0.58,0.41,0.21
+199,Drone Systems Engineer,0.75,0.48,0.56,0.78,0.25
+200,Robotic Process Automation Developer,0.76,0.81,0.34,0.56,0.52
+201,Telecom Engineer,0.66,0.97,0.41,0.64,0.55
+202,Network Architect,0.74,0.91,0.98,0.82,0.51
+203,5G Specialist,0.8,0.77,0.96,0.77,0.5
+204,RF Engineer,0.86,0.95,0.3,0.76,0.45
+205,Fiber Optics Engineer,0.68,0.54,0.74,0.99,0.55
+206,VoIP Engineer,0.76,0.72,0.98,0.74,0.34
+207,Telecom Project Manager,0.43,0.87,0.22,0.69,0.42
+208,Network Security Analyst,0.67,0.99,0.48,0.68,0.23
+209,Wireless Systems Designer,0.57,0.97,0.4,0.49,0.42
+210,Spectrum Management Analyst,0.86,0.77,0.83,0.69,0.63
+211,Manufacturing Engineer,0.69,0.64,0.9,0.97,0.35
+212,Quality Control Manager,0.5,0.64,0.41,0.3,0.48
+213,Supply Chain Analyst,0.4,0.82,0.2,0.92,0.53
+214,Lean Manufacturing Specialist,0.47,0.84,0.89,1.0,0.25
+215,CNC Programmer,0.47,0.93,0.35,0.3,0.5
+216,Industrial Designer,0.96,0.73,0.44,0.63,0.56
+217,Production Planner,0.57,0.85,0.52,0.49,0.21
+218,Plant Manager,0.45,0.98,0.34,0.98,0.42
+219,Packaging Engineer,0.98,0.37,0.62,0.81,0.58
+220,Process Engineer,0.68,0.37,0.91,0.59,0.1
+221,Automotive Engineer,0.74,0.5,0.9,0.49,0.4
+222,EV Battery Engineer,0.67,0.84,0.85,0.45,0.15
+223,Autonomous Vehicle Developer,0.35,0.7,0.85,0.4,0.21
+224,Vehicle Dynamics Engineer,0.72,0.35,0.75,0.63,0.49
+225,Automotive Software Developer,0.99,0.83,0.97,0.65,0.29
+226,Powertrain Engineer,0.33,0.8,0.75,0.47,0.7
+227,Connected Car Developer,0.39,0.56,0.88,0.97,0.32
+228,Automotive UX Designer,0.54,0.72,0.37,0.82,0.17
+229,EV Charging Infrastructure Engineer,0.93,0.6,0.97,0.51,0.22
+230,Vehicle Safety Engineer,0.84,0.72,0.37,0.45,0.21
+231,Real Estate Analyst,0.95,0.37,0.56,0.71,0.12
+232,Property Manager,0.75,0.88,0.84,0.7,0.18
+233,Real Estate Developer,0.89,0.81,0.85,0.56,0.26
+234,PropTech Developer,0.38,0.54,0.48,1.0,0.46
+235,Urban Development Consultant,0.52,0.86,0.96,0.64,0.63
+236,Real Estate Investment Analyst,0.5,0.45,0.37,0.69,0.53
+237,Construction Project Manager,0.33,0.51,0.99,0.65,0.48
+238,Interior Designer,0.67,0.7,0.73,0.98,0.29
+239,Landscape Architect,0.66,0.85,0.35,0.49,0.2
+240,Building Information Modeler,0.66,0.38,0.24,0.47,0.17
+241,Agricultural Scientist,0.77,0.6,0.22,0.98,0.63
+242,AgriTech Developer,0.38,0.78,0.78,0.31,0.69
+243,Precision Farming Specialist,0.41,0.98,0.7,0.77,0.28
+244,Agricultural Data Analyst,0.91,0.86,0.31,0.84,0.25
+245,Food Technologist,0.62,0.34,0.24,0.88,0.49
+246,Soil Scientist,0.34,0.39,0.52,0.99,0.59
+247,Agri-Business Manager,0.94,0.55,0.31,0.92,0.38
+248,Drone Agriculture Specialist,0.46,0.77,0.6,0.78,0.29
+249,Hydroponics Engineer,0.32,0.97,0.28,0.32,0.18
+250,Agricultural Economist,0.35,0.7,0.88,0.95,0.4
+251,Journalist,0.32,0.34,0.82,0.87,0.42
+252,News Producer,0.72,0.92,1.0,0.39,0.34
+253,Investigative Reporter,0.97,0.31,0.87,0.49,0.45
+254,Documentary Filmmaker,0.84,0.48,0.97,0.63,0.7
+255,Podcast Producer,0.48,0.65,0.38,0.42,0.62
+256,Media Analyst,0.53,0.59,0.72,0.63,0.68
+257,Video Journalist,0.44,0.7,0.93,0.53,0.58
+258,Photojournalist,0.38,0.48,0.64,0.95,0.55
+259,News Editor,0.77,0.62,0.46,0.42,0.53
+260,Media Relations Specialist,0.69,0.66,0.34,0.72,0.12
+261,Sports Analyst,0.92,0.33,0.28,0.79,0.41
+262,Sports Data Scientist,0.64,0.74,0.68,0.68,0.28
+263,Fitness Technology Developer,0.44,0.74,0.96,0.73,0.3
+264,Sports Marketing Manager,0.76,0.39,0.79,0.49,0.15
+265,Athletic Trainer,0.84,0.61,0.58,0.38,0.29
+266,Esports Manager,0.56,0.83,0.33,0.82,0.2
+267,Sports Psychologist,1.0,0.3,0.76,0.44,0.16
+268,Sports Medicine Doctor,0.94,0.45,0.2,0.46,0.23
+269,Performance Analyst,0.69,0.6,0.48,0.32,0.32
+270,Sports Event Manager,0.63,0.91,0.8,0.87,0.12
+271,E-Commerce Manager,0.42,0.82,0.87,0.3,0.26
+272,Marketplace Developer,0.46,0.43,0.91,0.42,0.28
+273,Supply Chain Optimizer,0.56,0.56,0.67,0.32,0.52
+274,Pricing Analyst,0.39,0.53,0.97,0.98,0.29
+275,E-Commerce Data Analyst,0.81,0.6,0.52,0.35,0.39
+276,Fulfillment Operations Manager,0.54,0.81,0.72,0.58,0.58
+277,Last-Mile Delivery Specialist,0.34,0.72,0.5,0.6,0.5
+278,Catalog Manager,0.57,0.99,0.26,0.95,0.55
+279,Customer Experience Manager,0.49,0.72,0.98,0.52,0.23
+280,Retail Technology Developer,0.63,0.41,0.67,0.74,0.44
+281,HR Manager,0.95,0.42,0.43,0.67,0.3
+282,Talent Acquisition Specialist,0.44,0.62,0.4,0.72,0.69
+283,HR Analytics Manager,0.89,0.83,0.66,0.85,0.53
+284,Compensation & Benefits Analyst,0.4,0.5,0.51,0.75,0.12
+285,Learning & Development Manager,0.93,0.82,0.49,0.32,0.48
+286,Employee Experience Designer,0.85,0.35,0.58,0.61,0.39
+287,HR Tech Developer,0.3,0.93,0.61,0.65,0.21
+288,Diversity & Inclusion Manager,0.88,0.52,0.45,0.69,0.56
+289,Organizational Psychologist,0.5,0.72,0.5,0.37,0.48
+290,HR Business Partner,0.44,0.98,0.41,0.72,0.66
+291,Game Developer,0.54,0.67,0.75,0.87,0.36
+292,Game Designer,0.4,0.93,0.55,0.88,0.33
+293,Game Producer,0.55,0.52,0.25,0.96,0.49
+294,Technical Artist,0.94,0.49,0.46,0.85,0.3
+295,Gameplay Programmer,0.86,0.4,0.73,0.82,0.53
+296,Level Designer,0.91,0.98,0.52,0.99,0.37
+297,Game QA Tester,0.44,0.82,0.62,0.85,0.44
+298,Game Narrative Designer,0.57,0.41,0.54,0.71,0.25
+299,Game Economy Designer,0.91,0.78,0.84,0.83,0.23
+300,Esports Commentator,0.97,0.7,0.29,0.83,0.32
+301,Hotel Manager,0.45,0.84,0.64,0.53,0.34
+302,Tourism Data Analyst,0.8,0.94,0.73,0.9,0.19
+303,Revenue Manager,1.0,0.43,0.35,0.66,0.34
+304,Hospitality Technology Manager,0.61,0.76,0.92,0.63,0.52
+305,Travel Product Manager,0.81,0.53,0.28,0.58,0.52
+306,Destination Marketing Manager,0.69,0.9,0.96,0.43,0.47
+307,Airline Operations Analyst,0.97,0.64,0.84,0.33,0.14
+308,Cruise Operations Manager,0.42,0.52,0.24,0.32,0.68
+309,Food & Beverage Director,0.74,0.48,0.94,0.78,0.53
+310,Resort Planner,0.88,0.92,0.96,0.69,0.4
+311,Fashion Designer,0.35,0.47,0.62,0.69,0.19
+312,Retail Data Analyst,0.99,0.75,0.58,0.93,0.37
+313,Fashion Technology Developer,0.55,0.62,0.89,0.85,0.32
+314,Visual Merchandiser,0.67,0.74,0.23,0.37,0.14
+315,Textile Engineer,0.42,0.31,0.75,0.87,0.66
+316,Fashion Marketing Manager,0.79,0.48,1.0,0.54,0.26
+317,Retail Operations Manager,0.41,0.86,0.82,0.9,0.11
+318,E-Commerce Fashion Manager,0.81,0.71,0.89,0.61,0.4
+319,Sustainable Fashion Consultant,0.84,0.94,0.76,0.72,0.68
+320,Apparel Supply Chain Manager,0.4,0.54,0.22,0.57,0.28
+321,Insurance Analyst,0.45,0.53,0.39,0.91,0.29
+322,Underwriter,0.55,0.73,0.65,0.85,0.67
+323,Claims Manager,0.49,0.79,0.56,0.41,0.18
+324,Insurance Technology Developer,0.64,0.68,0.62,0.75,0.34
+325,Risk Assessment Specialist,0.45,0.71,0.21,0.79,0.45
+326,Insurance Product Manager,0.87,0.55,0.24,0.74,0.44
+327,Actuarial Consultant,0.35,0.59,0.22,0.84,0.64
+328,Insurance Fraud Investigator,0.8,0.44,0.41,0.77,0.68
+329,Reinsurance Analyst,0.77,0.59,0.97,0.36,0.25
+330,Insurance Data Scientist,0.96,0.67,0.86,0.45,0.31
+331,Logistics Manager,0.56,0.51,0.7,0.94,0.48
+332,Supply Chain Data Analyst,0.78,0.72,0.74,0.32,0.4
+333,Warehouse Automation Engineer,0.89,0.46,0.56,0.79,0.65
+334,Fleet Manager,1.0,0.56,0.41,0.35,0.57
+335,Freight Analyst,0.63,0.99,0.26,0.42,0.48
+336,Procurement Specialist,0.86,0.94,0.44,0.67,0.3
+337,Demand Planning Analyst,0.43,0.78,0.77,0.69,0.22
+338,Logistics Technology Developer,0.4,0.39,0.81,1.0,0.12
+339,Cold Chain Specialist,0.39,0.47,0.53,0.47,0.47
+340,Import/Export Manager,0.85,0.44,0.45,0.58,0.25
+341,Environmental Scientist,0.67,0.48,0.32,0.4,0.36
+342,Climate Data Analyst,0.87,0.65,0.92,0.58,0.2
+343,Conservation Biologist,0.67,0.59,0.6,0.65,0.58
+344,Waste Management Specialist,0.55,0.94,0.91,0.91,0.15
+345,Water Resources Engineer,0.85,0.81,0.65,0.35,0.68
+346,Environmental Impact Assessor,0.87,0.54,0.78,0.56,0.38
+347,Pollution Control Engineer,0.96,0.76,0.82,0.95,0.13
+348,Ecology Researcher,0.78,0.94,0.76,0.77,0.15
+349,Carbon Footprint Analyst,0.59,0.95,0.84,0.89,0.5
+350,Sustainability Manager,0.76,0.58,0.77,0.53,0.18
+351,Biotech Researcher,0.62,0.8,0.64,0.68,0.55
+352,Pharmaceutical Scientist,0.91,0.81,0.81,0.85,0.56
+353,Clinical Research Associate,0.99,0.91,0.88,0.3,0.24
+354,Drug Safety Specialist,0.37,0.66,0.85,0.45,0.21
+355,Bioinformatics Analyst,0.87,0.85,0.71,0.47,0.42
+356,Bioprocess Engineer,0.46,0.49,0.87,0.69,0.42
+357,Regulatory Affairs Specialist,0.87,0.63,0.78,0.39,0.54
+358,Medical Science Liaison,0.8,0.46,0.4,0.33,0.14
+359,Vaccine Developer,0.34,0.92,0.25,0.62,0.27
+360,Pharmacovigilance Analyst,0.97,0.37,0.92,0.48,0.25
+361,Architect,0.46,0.91,0.36,0.59,0.7
+362,Structural Engineer,0.49,0.6,0.48,0.55,0.37
+363,Construction Manager,0.89,0.59,0.27,0.41,0.14
+364,BIM Specialist,0.86,0.39,0.24,0.82,0.42
+365,Green Building Consultant,0.8,0.68,0.79,0.53,0.2
+366,Quantity Surveyor,0.68,0.4,0.73,0.68,0.27
+367,Site Engineer,0.56,0.33,0.77,0.74,0.13
+368,Urban Designer,0.75,0.58,0.39,0.77,0.18
+369,Heritage Conservation Architect,0.9,0.66,0.97,0.67,0.65
+370,Fire Safety Engineer,0.68,0.72,0.36,0.72,0.48
+371,Professor,0.88,0.72,0.97,0.94,0.65
+372,Research Scientist,0.48,0.33,0.8,0.81,0.18
+373,Postdoctoral Fellow,0.66,0.43,0.66,0.64,0.61
+374,Lab Manager,0.71,0.42,0.8,0.79,0.47
+375,Academic Administrator,0.63,0.58,0.29,0.83,0.68
+376,Research Grant Writer,0.54,0.74,0.94,0.45,0.44
+377,Science Communicator,0.96,0.56,0.24,0.75,0.15
+378,Academic Editor,0.7,0.95,0.25,0.84,0.11
+379,Research Methodology Consultant,0.61,0.92,0.64,0.51,0.46
+380,University Librarian,0.7,0.54,0.86,0.85,0.51
+381,Pilot,0.41,0.99,0.74,0.76,0.11
+382,Air Traffic Controller,0.92,0.54,0.79,0.66,0.48
+383,Aviation Safety Inspector,0.52,0.7,0.6,0.82,0.57
+384,Aircraft Maintenance Engineer,0.78,0.82,0.88,0.85,0.6
+385,Airline Operations Manager,0.31,0.52,0.59,0.78,0.59
+386,Aviation Data Analyst,0.86,0.61,0.45,0.31,0.47
+387,Flight Dispatcher,0.4,0.79,0.61,0.99,0.64
+388,Aviation Meteorologist,0.6,0.82,0.75,0.5,0.27
+389,Airport Planner,0.51,0.36,0.5,0.31,0.15
+390,Avionics Engineer,0.91,0.8,0.97,0.75,0.21
+391,Social Impact Analyst,0.81,0.62,0.79,0.65,0.2
+392,NGO Program Manager,0.83,0.37,0.83,0.58,0.57
+393,Fundraising Manager,0.91,0.7,0.94,0.37,0.57
+394,Community Development Officer,0.36,0.38,0.52,0.39,0.21
+395,Impact Measurement Specialist,0.9,0.7,0.46,0.39,0.46
+396,Grant Writer,0.55,0.41,0.38,0.65,0.14
+397,Social Entrepreneur,0.6,0.42,0.4,0.64,0.16
+398,CSR Manager,0.62,0.44,0.23,0.62,0.25
+399,Development Economist,0.92,0.61,0.32,0.55,0.14
+400,Humanitarian Aid Worker,0.87,0.51,0.86,0.88,0.66
+401,Clinical Therapist,0.35,0.88,0.41,0.92,0.61
+402,Wellness Coach,0.95,0.93,0.44,0.4,0.55
+403,Mental Health App Developer,0.96,0.77,0.88,0.77,0.13
+404,Mindfulness Instructor,0.62,0.52,0.25,0.31,0.44
+405,Art Therapist,0.76,0.99,0.71,0.41,0.59
+406,Addiction Counselor,0.93,0.95,0.25,0.66,0.52
+407,Psychiatric Social Worker,0.33,0.39,0.31,0.72,0.21
+408,Behavioral Health Analyst,0.51,0.56,0.5,0.91,0.57
+409,Occupational Therapist,0.54,0.95,0.21,0.95,0.36
+410,Speech Language Pathologist,0.99,0.39,0.9,0.42,0.46
+411,Content Writer,0.65,0.92,0.49,0.83,0.67
+412,Technical Writer,0.8,0.76,0.25,0.89,0.46
+413,Copywriter,0.6,0.88,0.37,0.67,0.32
+414,UX Writer,0.68,0.97,0.77,0.42,0.18
+415,Scriptwriter,0.77,0.69,0.84,0.64,0.33
+416,Ghostwriter,0.97,0.71,0.55,0.35,0.11
+417,Blog Strategist,0.81,0.7,0.52,0.57,0.38
+418,Editorial Manager,0.56,0.4,0.26,0.62,0.3
+419,Grant Proposal Writer,0.51,0.64,0.87,0.52,0.57
+420,Localization Specialist,1.0,0.35,0.95,0.68,0.66
+421,Astrophysicist,0.69,0.53,0.43,0.87,0.18
+422,Particle Physicist,0.61,0.67,0.91,0.47,0.62
+423,Cosmologist,0.43,0.88,0.68,0.68,0.3
+424,Optical Engineer,0.55,0.97,0.21,0.9,0.56
+425,Plasma Physicist,0.45,0.51,0.78,0.44,0.64
+426,Observatory Technician,0.58,0.6,0.93,0.88,0.14
+427,Quantum Computing Researcher,0.43,0.34,0.35,0.96,0.52
+428,Physics Lab Manager,0.42,0.82,0.82,0.52,0.34
+429,Theoretical Physicist,0.56,0.37,0.29,0.38,0.36
+430,Geophysicist,0.4,0.81,0.58,0.3,0.21
+431,Marine Engineer,0.47,0.8,0.23,0.84,0.18
+432,Naval Architect,0.87,0.35,0.51,0.41,0.44
+433,Port Operations Manager,0.84,0.8,0.65,0.54,0.28
+434,Maritime Lawyer,0.72,0.78,0.41,0.44,0.3
+435,Oceanographer,0.81,0.96,0.93,0.53,0.22
+436,Ship Inspector,0.31,0.91,0.42,0.47,0.57
+437,Marine Biologist,0.61,0.94,0.65,0.52,0.23
+438,Fishing Industry Analyst,0.34,0.95,0.49,0.75,0.49
+439,Maritime Security Specialist,0.9,0.85,0.48,0.8,0.68
+440,Harbor Master,0.75,0.97,0.98,0.46,0.68
+441,Defense Analyst,1.0,0.54,0.5,0.33,0.33
+442,Weapons Systems Engineer,0.35,0.42,0.7,0.35,0.15
+443,Military Intelligence Analyst,0.58,0.67,0.72,0.58,0.44
+444,Cybersecurity Defense Specialist,0.43,0.39,0.24,0.38,0.14
+445,Defense Project Manager,0.33,0.82,0.98,0.7,0.47
+446,Ballistics Engineer,0.98,0.83,0.9,0.96,0.28
+447,Surveillance Systems Engineer,0.47,0.37,0.21,0.93,0.44
+448,Defense Data Scientist,0.91,0.67,0.68,0.43,0.45
+449,Military Logistics Manager,0.76,0.31,0.39,0.62,0.45
+450,Counter-Terrorism Analyst,0.57,0.43,0.8,0.81,0.55
+451,BPO Operations Manager,0.83,0.52,0.92,0.34,0.27
+452,KPO Analyst,0.62,0.84,0.28,0.94,0.49
+453,Customer Support Lead,0.86,0.37,0.27,0.99,0.17
+454,Process Automation Lead,0.47,0.69,0.35,0.32,0.61
+455,Shared Services Director,0.43,0.78,0.6,0.74,0.64
+456,Quality Assurance Manager,0.33,0.71,0.45,0.77,0.45
+457,Service Delivery Manager,0.56,0.51,0.73,0.92,0.53
+458,Transition Manager,0.43,0.73,0.77,0.61,0.19
+459,Business Process Analyst,0.31,0.78,0.33,0.3,0.1
+460,Workforce Management Analyst,0.93,0.77,0.91,0.44,0.59
+461,Food Scientist,0.58,0.93,0.59,0.37,0.13
+462,Chef/Culinary Director,0.7,0.37,0.46,0.44,0.47
+463,Food Safety Inspector,0.44,0.73,0.6,0.51,0.35
+464,Nutritionist,0.43,0.77,0.23,0.64,0.5
+465,Brewery Engineer,0.43,0.61,0.63,0.89,0.69
+466,Food Product Developer,0.61,0.63,0.45,0.6,0.21
+467,Restaurant Technology Manager,0.47,0.85,0.31,0.98,0.4
+468,Flavor Chemist,0.45,0.84,0.44,0.91,0.54
+469,Food Supply Chain Manager,0.43,0.78,0.45,0.39,0.51
+470,Dietitian,0.78,0.38,0.63,0.69,0.39
+471,Music Producer,0.43,0.35,0.8,0.62,0.42
+472,Sound Engineer,0.36,0.96,0.47,0.31,0.59
+473,Entertainment Manager,0.38,0.81,0.23,0.34,0.42
+474,Music Data Analyst,0.77,0.36,0.47,0.57,0.33
+475,Concert Promoter,0.91,0.74,0.44,0.88,0.13
+476,Music Licensing Manager,0.65,0.83,0.42,0.73,0.37
+477,Audio Software Developer,0.45,0.5,0.58,0.31,0.25
+478,Music Therapist,0.45,0.49,1.0,0.47,0.43
+479,Talent Agent,0.34,0.31,0.64,0.61,0.49
+480,Live Events Technician,0.62,0.41,0.29,0.68,0.33
+481,Executive Coach,0.54,0.45,0.67,0.83,0.19
+482,Corporate Trainer,0.37,0.7,0.29,0.97,0.42
+483,Life Coach,0.61,0.33,0.52,0.82,0.56
+484,Career Counselor,0.82,1.0,0.56,0.72,0.47
+485,Sales Trainer,0.49,0.45,0.55,0.92,0.53
+486,Leadership Development Consultant,0.61,0.8,0.28,0.69,0.26
+487,Public Speaking Coach,0.69,0.53,0.64,0.78,0.66
+488,Academic Tutor,0.76,0.49,0.63,0.56,0.4
+489,Skill Assessment Specialist,0.41,0.52,0.28,0.78,0.6
+490,Certification Program Manager,0.46,0.9,0.85,0.52,0.28
+491,Quantum Software Developer,0.65,0.9,0.85,0.81,0.42
+492,Quantum Algorithm Researcher,0.37,0.61,0.86,0.74,0.65
+493,Quantum Hardware Engineer,0.32,0.95,0.65,0.77,0.6
+494,Quantum Cryptographer,0.56,0.55,0.89,0.65,0.11
+495,Quantum ML Researcher,0.44,0.33,0.95,0.87,0.41
+496,Quantum Error Correction Specialist,0.3,0.31,0.29,0.83,0.65
+497,Quantum Applications Scientist,0.41,0.81,0.22,0.51,0.28
+498,Quantum Computing Consultant,0.48,0.83,0.75,0.58,0.19
+499,Quantum Network Engineer,0.46,0.34,0.47,0.56,0.24
+500,Quantum Simulation Specialist,0.43,0.79,0.34,0.75,0.39
